@@ -160,7 +160,7 @@ You can send messages to profiles who are not stored in the database, but in an 
 1. Select the file containing the recipients.
 1. When importing the recipients, click the **[!UICONTROL File format definition...]** link to select and configure the external file.
 
-   For more information on data import, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}.
+   For more information on data import, refer to [Use the import and export assistants](import.md#step-2---source-file-selection).
 
 1. Click **[!UICONTROL Finish]** and configure your delivery as a standard delivery.
 

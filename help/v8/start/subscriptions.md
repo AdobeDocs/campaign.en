@@ -53,7 +53,7 @@ To subscribe (opt-in) a profile to a service, available options are:
 
 * Import recipients and subscribe them automatically to an information service. To do this, select the service concerned in the last step of the import wizard. 
 
-   Learn more in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html#step-5---additional-step-when-importing-recipients){target="_blank"}.
+   Learn more in [Use the import and export assistants](import.md#step-5---additional-step-when-importing-recipients).
 
 * Use a web form so that recipients can subscribe to a service. 
 

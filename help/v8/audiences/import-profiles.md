@@ -59,4 +59,4 @@ Generic imports are managed from the **[!UICONTROL Profiles and Targets > Jobs]*
 
 ![](assets/new-import-job.png)
 
-The steps to perform a generic import are detailed in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/about-generic-imports-exports.html){target="_blank"}.
+The steps to perform a generic import are detailed in [Use the import and export assistants](../start/import.md).
