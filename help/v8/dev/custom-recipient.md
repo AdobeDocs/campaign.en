@@ -2,6 +2,7 @@
 title: Change your default recipient table
 description: Learn how to use a custom recipient table
 feature: Custom Resources, Profiles, Configuration
+version: Campaign v8, Campaign Classic v7
 role: User, Developer
 level: Intermediate, Experienced
 exl-id: 0b71c76b-03d9-4023-84fc-3ecc0df9261b
@@ -42,4 +43,58 @@ Adobe Campaign comes with a built-in profile table: **nmsRecipient**. This table
 
 Built-in table extension offers flexibility, but it does not allow to remove some unused fields or links. As a consequence, using a custom recipient table can be a good option when your data model differs drastically from Campaign built-in recipient table structure, or if you have a large number of profiles.  However, this method requires certain precautions when implementing it.
 
-Learn how to configure your instance to use a custom recipient table in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/configuring-campaign-classic/use-a-custom-recipient-table/about-custom-recipient-table.html){target="_blank"}.
+Using a custom (or external) recipient table lets Campaign process data from an external database as a set of profiles for deliveries. It allows you to:
+
+* Avoid any update stream to and from the Campaign database: the data of this table can be updated directly through the database engine that hosts it.
+* Leave the processes that operate on the existing database unchanged.
+* Use a profile database with a non-standard structure, and deliver to profiles saved in various tables with various structures, using a single instance.
+* Avoid any change or maintenance when the Campaign database is updated.
+* Avoid the built-in recipient table when you do not need most of its fields, or when your database model is not centered on the recipients. With a large number of profiles, a table with few fields is also more efficient.
+
+To understand the material presented in this section, good knowledge of the principles of screen and schema design is required.
+
+## Configure your instance {#configure-custom-recipient}
+
+The following pages describe the key points to map your tables in Campaign, the configuration to apply to run deliveries based on any table, and how to give users querying interfaces as practical as those available with the built-in recipient table:
+
+* [Schema characteristics](../configuration/schema-characteristics.md)
+* [Target mapping](../configuration/target-mapping.md)
+* [Configuring the interface](../configuration/configuring-the-interface.md)
+* [Seed addresses](../configuration/seed-addresses.md)
+* [Create filters](../configuration/creating-filters.md)
+* [Create a profile list with a workflow](../configuration/creating-a-profile-list-with-a-workflow.md)
+* [Manage workflows](../configuration/managing-workflows.md)
+* [Manage reports](../configuration/managing-reports.md)
+
+## Recommendations and limitations {#recommendations-and-limitations}
+
+Using a custom recipient table has the following limitations:
+
+* Campaign does not support multiple recipient schemas, known as targeting schemas, linked to the same broadlog and/or trackinglog schemas. This can otherwise lead to anomalies in data reconciliation afterwards.
+
+  The graphic below details the required relational structure for each custom recipient schema:
+
+  ![](assets/custom_recipient_limitation.png)
+
+  We recommend:
+
+  * Dedicating the **[!UICONTROL nms:BroadLogRcp]** and **[!UICONTROL nms:TrackingLogRcp]** schemas to the out-of-the-box **[!UICONTROL nms:Recipientschema]**. Those two log tables should not be linked to any additional custom recipient table.
+  * Defining dedicated custom broadlog and trackinglog schemas for each new custom recipient schema. This can be done automatically when you set up the target mapping. See [Target mapping](../configuration/target-mapping.md).
+
+* You cannot use the standard **[!UICONTROL Services and Subscriptions]** offered in the product. The overall operation detailed in [this section](../start/subscriptions.md) is therefore not applicable.
+
+* The link with the **[!UICONTROL visitor]** table does not work. To use the **[!UICONTROL Social Marketing]** module, you must configure the storage step to reference the correct table. Similarly, when you use referral functions, you must adapt the standard initial message transfer template.
+
+* You cannot manually add profiles in a list. The procedure detailed in [this section](../audiences/create-audiences.md) is therefore not applicable without an additional configuration.
+
+  >[!NOTE]
+  >
+  >You can still create recipient lists using workflows. See [Create a profile list with a workflow](../configuration/creating-a-profile-list-with-a-workflow.md).
+
+Also check the default values used in the different out-of-the-box configurations: depending on the functionalities you use, several adaptations must be carried out. For example:
+
+* Certain standard reports, particularly those offered by **Interaction** and the **Mobile Applications**, must be redeveloped. See [Manage reports](../configuration/managing-reports.md).
+* The default configurations of certain workflow activities reference the standard recipients table (**[!UICONTROL nms:recipient]**). Change these configurations when you use an external recipients table. See [Manage workflows](../configuration/managing-workflows.md).
+* The standard **[!UICONTROL Unsubscription link]** personalization block must be adapted.
+* The target mapping of the standard delivery templates must be modified.
+* V4 forms are not compatible with an external recipients table: you must use web applications.
