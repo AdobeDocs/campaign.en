@@ -75,7 +75,7 @@ In Adobe Campaign v8, Coworker provides skills to discover campaigns, workflows 
 
 ## Access Coworker {#access-coworker}
 
-Coworker is available for Adobe Campaign v8 from the Campaign Web user interface. It is not available in the Campaign client console. You can access it in two ways:
+Coworker is available for Adobe Campaign v8 from the Campaign Web user interface. It is not available in the Campaign Client Console. You can access it in two ways:
 
 * **Directly in Campaign Web:** Click the **[!UICONTROL Ask Coworker]** icon in the top bar of Campaign Web. Coworker opens in a panel on the right side of the interface, so you can ask questions without leaving the page you are working on.
 * **In the Coworker application:** Open Coworker from the **[!UICONTROL Quick access]** section of Adobe CX Enterprise, or from the application menu. Coworker opens as a full-page experience, with your conversation history, artifacts and customizations.
