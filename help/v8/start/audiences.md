@@ -74,5 +74,5 @@ The following guardrails and limitations apply:
 
 Adobe Campaign is a powerful tool for collecting and processing large volumes of data, including personal information and sensitive data. Adobe Campaign enables you to collect data, including personal and sensitive information. It is therefore essential that you receive and monitor consent from your recipients.
 
-Learn how to manage privacy and consent in [Adobe Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html){target="_blank"}.
+Learn how to manage privacy and consent in [Campaign security best practices](../config/security.md#privacy-management).
 

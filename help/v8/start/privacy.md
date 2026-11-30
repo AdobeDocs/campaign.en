@@ -38,12 +38,12 @@ topic_v2:
 
 Depending on the nature of your business and the jurisdictions it operates under, your data operations may be subject to legal privacy regulations. These regulations often give your customers the right to request access to the data you collect from them, and the right to request the deletion of that stored data. These customer requests for their personal data are referred to as "Privacy requests" throughout the documentation.
 
-Adobe offers Data Controllers the tools to create and process Privacy requests for data stored in Campaign. However, it is your responsibility as a Data Controller to verify the identity of the Data Subject making the request, and to confirm that the data returned to the requester is about the Data Subject. Learn more on personal data and the different entities that manage data in [Adobe Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html#personal-data){target="_blank"}.
+Adobe offers Data Controllers the tools to create and process Privacy requests for data stored in Campaign. However, it is your responsibility as a Data Controller to verify the identity of the Data Subject making the request, and to confirm that the data returned to the requester is about the Data Subject. Learn more on personal data and the different entities that manage data in [Personal Data and Personas](../config/security.md#personal-data).
 
 
 To manage Privacy requests in Campaign, you must first [define a namespace](#namespaces). You are then able to create and manage Privacy requests. To perform privacy requests, use the **Adobe Privacy Service** integration. Privacy requests pushed from the Privacy Service to all [!DNL Adobe CX Enterprise] solutions are automatically handled by Campaign via a dedicated workflow. [Learn more](#create-privacy-request)
 
-Learn about the **Right to Access** and the **Right to be Forgotten** (delete request) in [Adobe Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html#right-access-forgotten){target="_blank"}.
+Learn about the **Right to Access** and the **Right to be Forgotten** (delete request) in [Privacy requests](../config/security.md#privacy-requests).
 
 
 >[!NOTE]
@@ -174,12 +174,10 @@ You can find below the different statuses for Privacy requests in Adobe Campaign
 * **[!UICONTROL Complete]**: the processing of the request has finished without an error.
 * **[!UICONTROL Error]**: the workflow has encountered an error. The reason is displayed in the list of Privacy requests in the **[!UICONTROL Request status]** column. For example, **[!UICONTROL Error data not found]** means that no recipient data matching the Data Subject's **[!UICONTROL Reconciliation value]** has been found in the database.
 
-**Related topics in Campaign Classic v7 documentation:**
+**Related topics:**
 
-* [Privacy and consent](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html){target="_blank"}
+* [Campaign security best practices](../config/security.md)
 
-* [Getting started with Privacy Management](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html){target="_blank"}
+* [Regulations on Privacy management](../config/security.md#privacy-regulations) (GDPR, CCPA, PDPA, and LGPD)
 
-* [Regulations on Privacy management](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html#privacy-management-regulations){target="_blank"} (GDPR, CCPA, PDPA, and LGPD)
-
-* [Opt-out for the Sale of Personal Information](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-requests/privacy-requests-ccpa.html){target="_blank"} (specific to CCPA)
+* [Opt-out for the Sale of Personal Information](privacy-ccpa.md) (specific to CCPA)

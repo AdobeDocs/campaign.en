@@ -166,9 +166,26 @@ Privacy management refers to all the processes and tools that can help you compl
 Adobe Campaign provides you with various sets of features dedicated to privacy management:
 * Consent management, data Retention and user Roles. See [Consent, Retention and Roles](#consent).
 * Privacy requests (Right to Access and Right to be Forgotten). See [Privacy requests](#privacy-requests).
-* Opt-out for the Sale of Personal Information (CCPA-specific).
+* Opt-out for the Sale of Personal Information (CCPA-specific). See [Opt-out for the Sale of Personal Information (CCPA)](../start/privacy-ccpa.md).
+
+The five main capabilities offered by Adobe Campaign to ensure privacy regulations readiness are **Right to Access**, **Right to Delete**, **Consent management**, **Data retention** and **Rights management**.
+
+![Diagram of the five main privacy capabilities of Adobe Campaign: Right to Access, Right to Delete, Consent management, Data retention and Rights management.](assets/privacy-gdpr-use-cases.png)
 
 The main Privacy capabilities in Campaign and an example of the personas involved are presented in [Personal Data and Personas](#personal-data).
+
+### Regulations on privacy management {#privacy-regulations}
+
+Adobe Campaign's capabilities help you comply with the following regulations:
+
+* **GDPR** (General Data Protection Regulation) is the European Union's (EU) privacy law that harmonizes and modernizes data protection requirements for EU's countries.
+* **CCPA** (California Consumer Privacy Act) provides California residents new rights in regards to their personal information and imposes data protection responsibilities on certain entities whom conduct business in California.
+* **PDPA** (Personal Data Protection Act) is the privacy law that harmonizes and modernizes data protection requirements for Thailand.
+* **LGPD** (Lei Geral de Proteção de Dados) applies to all companies collecting or processing personal data in Brazil.
+* **CASL** (Canadian Anti-Spam Law) covers all messages sent into or out of Canada but does not include messages routed through Canada.
+* **VCDPA** (Virginia Consumer Data Protection Act) and **CPA** (Colorado Privacy Act) apply to all companies that conduct business or target residents within those states.
+
+All of these regulations apply to Adobe Campaign customers who hold data for Data Subjects residing in the respective regions or countries mentioned above.
 
 ### Consent, Retention and Roles {#consent}
 
@@ -176,7 +193,28 @@ Originally, Adobe Campaign offers important features that are essential to Priva
 
 * **Consent management**: Through the subscription management process, you can manage your recipients' preferences and track which recipients have opted-in to which type of subscriptions. For more on this, see [About subscriptions](../../automation/workflow/subscription-services.md).
 * **Data retention**: All built-in standard log tables have pre-set retention periods, generally limiting their data storage to 6 months or less. Additional retention periods can be set up with workflows. For more on this, reach out to the Adobe consultants or technical administrators.
+
+    The following are the default retention values for built-in tables. The retention configuration is set by Adobe technical administrators during implementation and values may vary for each implementation, based on customer requirements.
+
+    * **Consolidated tracking**: 1 year
+    * **Delivery logs**: 6 months
+    * **Tracking logs**: 1 year
+    * **Deleted deliveries**: 1 week
+    * **Import rejects**: 6 months
+    * **Visitor profiles**: 1 month
+    * **Offer propositions**: 1 year
+    * **Events**: 1 month
+    * **Statistics of event processing**: 1 year
+    * **Archived events**: 1 year
+    * **Pipeline events ignored**: 1 month
+    * **Dynamic reporting**: 13 months
+
+    Using standard workflow functionality, you can also set up retention periods for any custom table.
 * **Rights management**: Adobe Campaign provides you with the ability to manage the rights assigned to the various Campaign operators via different pre-built or custom roles. This allows you to manage who within your company can access, modify or export different types of data. For more on this, see [About access management](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/security-privacy/access-management){target=_blank}.
+
+![Subscription management: recipients opt in to the subscriptions you manage in Adobe Campaign.](assets/privacy-consent-management.png)
+
+![Rights management: operators are assigned pre-built or custom roles that control who can access, modify or export data.](assets/privacy-user-management.png)
 
 ### Privacy requests {#privacy-requests}
 
