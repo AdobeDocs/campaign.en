@@ -280,6 +280,7 @@ breadcrumb-title: Campaign v8 Documentation
   + [Control Panel](config/self-service.md)
 + Privacy & security {#privacy}
   + [Manage Privacy requests](start/privacy.md)
+  + [Opt-out for the Sale of Personal Information (CCPA)](start/privacy-ccpa.md)
   + [Security guidelines](config/security.md)
   + [Enhanced security add-on](config/enhanced-security.md)
 + Architecture {#architecture}

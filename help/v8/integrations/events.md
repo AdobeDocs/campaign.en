@@ -246,7 +246,7 @@ The events can be displayed with a simple form based on the events schema.
 
 >[!NOTE]
 >
->The Pipeline Event node is not built-in and needs to be added, as well as the related form needs to be created in Campaign. These operations are restricted to expert users only. For more on this, refer to [Editing forms](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
+>The Pipeline Event node is not built-in and needs to be added, as well as the related form needs to be created in Campaign. These operations are restricted to expert users only. For more on this, refer to [Edit forms](../configuration/editing-forms.md).
 
 ![](assets/triggers_7.png)
 
