@@ -53,9 +53,9 @@ Campaign v8 can connect with the following Adobe solutions. Browse the links to 
 
 You can also combine your **audiences** and **assets** across [!DNL CX Enterprise] solutions with Asset sharing and Audience sharing capabilities.
 
-Learn more about **Audience sharing** between Campaign and [!DNL CX Enterprise] solutions in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/audience-sharing/sharing-audiences-with-adobe-experience-cloud.html#integrating-with-adobe-experience-cloud){target="_blank"}.
+Learn more about **Audience sharing** between Campaign and [!DNL CX Enterprise] solutions in [Share audiences with Adobe CX Enterprise solutions](../start/shared-audiences.md).
 
-Learn more about **Asset sharing** between Campaign and [!DNL CX Enterprise] solutions in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html#integrating-with-adobe-experience-cloud){target="_blank"}.
+Learn more about **Asset sharing** between Campaign and [!DNL CX Enterprise] solutions in [Share assets with Adobe CX Enterprise](../integrations/sharing-assets-with-adobe-experience-cloud.md).
 
 >[!NOTE]
 >

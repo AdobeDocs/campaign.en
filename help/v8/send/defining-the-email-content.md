@@ -186,7 +186,7 @@ Images can be:
 
   Public resources are accessible via the **[!UICONTROL Resources > Online]** node of the Adobe Campaign hierarchy. They are grouped in a library and can be included in email messages, but can also be used for campaigns or tasks, or for content management.
 
-* An asset shared with Adobe Experience Cloud. Refer to the [Campaign Classic documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html).
+* An asset shared with Adobe Experience Cloud. Refer to [Share assets with Adobe CX Enterprise](../integrations/sharing-assets-with-adobe-experience-cloud.md).
 
 ### Insert and manage images {#manage-images}
 
