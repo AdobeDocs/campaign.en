@@ -72,11 +72,11 @@ In an [Enterprise (FFDA) deployment](../architecture/enterprise-deployment.md), 
 
 Campaign v8 Enterprise brings the concept of **Full Federated Data Access** (FFDA): all data is now remote on the Cloud Database. 
 
-Specific APIs are available to manage data between the local and the cloud database. Learn how these new APIs work and how to use them in [this page](new-apis.md).
+Specific APIs are available to manage data between the local and the cloud database. Learn how these new APIs work and how to use them in [New Campaign v8 APIs](new-apis.md).
 
 General communication between servers and processes is carried out according to the following schema:
 
-![](assets/architecture.png) 
+![Marketing instance with Snowflake and PgSQL, Message Center and Mid Sourcing instances, consumers, tracking, steps 1 to 4](assets/architecture.png) 
 
 * The execution and bounce management modules are disabled on the instance.
 * The application is configured to perform message execution on a remote "mid-sourced" server that is driven using SOAP calls (over HTTP or HTTPS).

@@ -36,11 +36,11 @@ To learn how to create and send a delivery based on a custom channel, refer to t
 
 Here are the steps to configure a new custom channel in the Client Console. These steps are common to custom external and API channels:
 
-1. Configure the schema, [read more](#configure-schema)
-1. Create a new external account, [read more](#create-ext-account)
-1. Create a new delivery template, [read more](#create-template)
+1. Configure the schema, [Configure the schema](#configure-schema)
+1. Create a new external account, [Create a new external account](#create-ext-account)
+1. Create a new delivery template, [Create a new delivery template](#create-template)
 
-Custom API channels require additional configuration. [Read more](#api-additional)
+Custom API channels require additional configuration. [Custom API additional configuration](#api-additional)
 
 ## Configure the schema{#configure-schema}
 
@@ -52,14 +52,14 @@ First, you need to configure the schema to add the new channel to the list of av
 
     For example:
 
-    ```
+    ```xml
     <enumeration basetype="byte" default="mail" label="Channel" name="messageType">
     <value desc="My Webpush" img="ncm:channels.png" label="My Webpush" name="webpush"
            value="122"/>
     </enumeration>
     ```
 
-    ![](assets/cus-schema.png){zoomable="yes"}
+    ![Deliveries (cus) source schema with the messageType enumeration for the custom channel highlighted](assets/cus-schema.png){zoomable="yes"}
 
 ## Create a new external account{#create-ext-account}
 
@@ -71,7 +71,7 @@ Then, you need to create a new routing external account.
 
 1. Select the channel and change the delivery mode. Choose **External** for custom external channels, and **Bulk** for custom API channels.
 
-    ![](assets/cus-ext-account.png){zoomable="yes"}
+    ![External account of type Routing with the custom channel selected and the Delivery mode set to External](assets/cus-ext-account.png){zoomable="yes"}
 
 ## Create a new delivery template{#create-template}
 
@@ -83,7 +83,7 @@ Now, let's create the new template associated to the new channel.
 
 1. Click on **Properties** and select the right folder and routing.
 
-    ![](assets/cus-template.png){zoomable="yes"}
+    ![Delivery template properties, General tab, with the Folder and Routing fields set to the custom channel external account](assets/cus-template.png){zoomable="yes"}
 
 The new channel is now available. You can create and execute deliveries based on this channel.
 
@@ -103,13 +103,13 @@ From the Campaign Web UI, set up the custom screen definition:
 
 1. Open the **Delivery** schema and click **Screen edition**. 
 
-    ![](assets/cus-schema2.png){zoomable="yes"}
+    ![Deliveries (nms) schema page with the Screen edition button at the top right](assets/cus-schema2.png){zoomable="yes"}
 
 1. Select the tab that corresponds to your channel and define how the fields will be displayed in the content screen of the delivery. For more information on screen edition, refer to this [page](https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas.html#fields){target="_blank"}.
 
-    ![](assets/cus-schema3.png){zoomable="yes"}
+    ![Screen definition dialog, custom channel tab, listing custom fields with label, attribute, type and mandatory option](assets/cus-schema3.png){zoomable="yes"}
 
-1. In the **Preview for simulate content** section, select the dedicated JSPP. This is optional. This will activate the preview in the delivery simulation screen. [Read more](#api-additional-preview)
+1. In the **Preview for simulate content** section, select the dedicated JSPP. This is optional. This will activate the preview in the delivery simulation screen. [Configure the preview](#api-additional-preview)
 
 ### Configure the preview{#api-additional-preview}
 
@@ -124,7 +124,7 @@ When you click on **Open preview** in the delivery simulation screen in the Web 
 
 In the Client Console, select **Administration** > **Configuration** > **Dynamic JavaScript pages** and create a new JSSP. Here is an example with the parameters that need to be retrieved. 
 
-```
+```html
 <%@ page import="xtk:shared/nl.js"
 %><%
   NL.require("/nl/core/shared/core.js")

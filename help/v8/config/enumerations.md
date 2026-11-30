@@ -38,7 +38,7 @@ An enumeration (also called an itemized list) is a predefined list of values you
 
 When defined, values are displayed in a drop-down list. A value can be selected directly or entered using predictive input, which suggests and completes matching entries. Some fields include predefined enumerations, and additional enumerations can be created if required.
 
-![](assets/enum_values.png)
+![Recipient form with the Language drop-down open, listing the enumeration values English, French, Italian, Russian and Spanish](assets/enum_values.png)
 
 
 ## Types of enumerations {#types-of-enum}
@@ -79,7 +79,7 @@ When a user enters a value which does not exist in an Alias cleansing enumeratio
 
 To create an alias, follow these steps:
 
-1. Click **[!UICONTROL Add]** button of the **[!UICONTROL Alias]** tab.
+1. Click the **[!UICONTROL Add]** button of the **[!UICONTROL Alias]** tab.
 1. Enter the alias you want to convert and select the value to be applied in the drop-down list. 
 
     ![Create a new alias](assets/new-alias.png)

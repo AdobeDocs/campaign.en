@@ -36,9 +36,9 @@ Campaigns include actions (deliveries) and processes (importing or extracting fi
 
 ## Cross-channel campaign orchestration{#cross-channel-orchestration}
 
-Adobe Campaign lets you design and orchestrate targeted and personalized campaigns on multiple channels: email, direct mail, SMS, push notification. A single interface provides you with all the functions required to schedule, orchestrate, configure, personalize, automate, execute, and measure all your campaigns and communications.
+Adobe Campaign lets you design and orchestrate targeted and personalized campaigns on multiple channels: email, direct mail, SMS, push notification, LINE, and custom channels. A single interface provides you with all the functions required to schedule, orchestrate, configure, personalize, automate, execute, and measure all your campaigns and communications.
 
-![](assets/campaign-tab.png) 
+![Campaigns tab of the home page listing marketing campaigns with status, dates and the Create button](assets/campaign-tab.png) 
 
 ### Core concepts{#ac-core-concepts}
 
@@ -60,7 +60,7 @@ Before starting implementing marketing campaigns, you need to be familiar with t
 
 Adobe Campaign lets you create, configure, execute and analyze all marketing campaigns from a unified control center.
 
-![](assets/calendar.png) 
+![Campaign calendar showing campaigns and deliveries on a timeline, with a Loyalty program detail popup](assets/calendar.png) 
 
 Discover how to access and implement marketing campaigns in [this section](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html){target="_blank"}.
 
@@ -84,7 +84,7 @@ Key steps to create a cross-channel marketing campaign are:
     
     You can build the audience in a workflow or select an existing group, such as a recipient list, subscribers of a newsletter, recipients of a previous delivery, or any filtering condition.
 
-    ![](assets/campaign-wf.png) 
+    ![Campaign workflow: Query and Read list feed a Summer offers delivery, then a Wait and a Mobile delivery](assets/campaign-wf.png) 
     
     Learn how to define the audience of your messages in [this page](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html){target="_blank"}.
     
@@ -92,11 +92,11 @@ Key steps to create a cross-channel marketing campaign are:
 
     Select channel(s), define the message content and start deliveries.
 
-    ![](assets/campaign-dashboard.png) 
+    ![Campaign dashboard with status, schedule, documents, actions and the list of deliveries with their statuses](assets/campaign-dashboard.png) 
     
-    Learn how to create and start marketing campaign deliveries in [this page](../../automation/campaigns/marketing-campaign-deliveries.md).
+    Learn how to create and start marketing campaign deliveries in [Create deliveries](../../automation/campaigns/marketing-campaign-deliveries.md#create-deliveries) and [Start a delivery](../../automation/campaigns/marketing-campaign-deliveries.md#start-a-delivery).
 
-    You can associate various documents with a campaign: report, photo, web page, diagram, etc. Learn more about associated documents in [this page](../../automation/campaigns/marketing-campaign-assets.md).
+    You can associate various documents with a campaign: report, photo, web page, diagram, etc. Learn more about associated documents in [Marketing campaign assets, documents and delivery outlines](../../automation/campaigns/marketing-campaign-assets.md).
     
 1. **Set up the approval process**
 
@@ -111,7 +111,7 @@ Adobe Campaign offers a **Distributed Marketing** add-on for implementing cooper
 
 >[!NOTE]
 >
->This capability is available starting Campaign v8.3. To check your version, refer to [this section](compatibility-matrix.md)
+>This capability is available starting Campaign v8.3. To check your version, refer to [Campaign v8 compatibility matrix](compatibility-matrix.md)
 
 Learn how to configure and use Campaign Distributed Marketing capabilities in [this page](https://experienceleague.adobe.com/docs/campaign/automation/distributed-marketing/about-distributed-marketing.html){target="_blank"}.
 
@@ -121,6 +121,6 @@ Adobe Campaign offers a **Response Management** add-on that lets you measure the
 
 >[!NOTE]
 >
->This capability is available starting Campaign v8.3. To check your version, refer to [this section](compatibility-matrix.md)
+>This capability is available starting Campaign v8.3. To check your version, refer to [Campaign v8 compatibility matrix](compatibility-matrix.md)
 
 [](../assets/do-not-localize/book.png) Learn how to configure and use Campaign Response Manager in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/response-manager/about-response-manager.html){target="_blank"}.

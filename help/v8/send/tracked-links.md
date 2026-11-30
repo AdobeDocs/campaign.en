@@ -35,17 +35,17 @@ For each delivery, you can track the reception of messages and the activation of
 
 >[!NOTE]
 >
->The links in email content that contain personalization need specific syntax to be tracked. Learn more about how to add links in emails that can be personalized and that support tracking in [this section](personalized-links.md).
+>The links in email content that contain personalization need specific syntax to be tracked. Learn more about how to add links in emails that can be personalized and that support tracking in [Track personalized links](personalized-links.md).
 
 Message tracking is enabled by default. To personalize how URLs are tracked, follow the steps below:
 
 1. Select the **[!UICONTROL Display URLs]** option in the lower section of the delivery assistant, under the message content.
 
-   ![](assets/s_ncs_user_email_del_display_urls.png)
+   ![Delivery HTML content with the Display URLs option below the content, not yet selected](assets/s_ncs_user_email_del_display_urls.png)
 
    When you select a URL from the tracked URLs list, it is highlighted in the delivery content - except for the link in the mirror page and the unsubscription link that are provided by default.
 
-   ![](assets/s_ncs_user_email_del_show_urls.png)
+   ![Tracked URLs list with a selected URL and its matching link highlighted in the delivery content](assets/s_ncs_user_email_del_show_urls.png)
 
 1. For each URL of the message, select whether or not to activate tracking.
 
@@ -63,7 +63,7 @@ Message tracking is enabled by default. To personalize how URLs are tracked, fol
 
 1. If needed, change the tracking mode, select a new mode in the **[!UICONTROL Tracking]** column which matches the targeted link, as shown below:
 
-   ![](assets/s_ncs_user_select_tracking_mode.png)
+   ![Tracking column drop-down listing the tracking modes for a URL, from Enabled to Mirror page](assets/s_ncs_user_select_tracking_mode.png)
 
    For each individual URL, you can set tracking mode to one of these values:
 
@@ -74,7 +74,7 @@ Message tracking is enabled by default. To personalize how URLs are tracked, fol
    * **[!UICONTROL Opt-out]**: considers this URL as an opt-out or unsubscription URL.
    * **[!UICONTROL Mirror page]**: considers this URL to be a mirror page URL.
 
-1. In addition, you can select a category for each tracked URL in the drop-down list of the **[!UICONTROL Category]** column. These categories can be displayed in reports, as for example in the **[!UICONTROL URLs and click streams]** report (see [this section](../reporting/delivery-reports.md#urls-and-click-streams)). Categories are defined in a specific enumeration: **[!UICONTROL urlCategory]**. Learn more about how to work with enumerations in [this section](../config/enumerations.md).
+1. In addition, you can select a category for each tracked URL in the drop-down list of the **[!UICONTROL Category]** column. These categories can be displayed in reports, as for example in the **[!UICONTROL URLs and click streams]** report (see [URLs and click streams](../reporting/delivery-reports.md#urls-and-click-streams)). Categories are defined in a specific enumeration: **[!UICONTROL urlCategory]**. Learn more about how to work with enumerations in [Manage enumerations](../config/enumerations.md).
 
 ## Best practices for URL delimiters {#url-delimiters}
 

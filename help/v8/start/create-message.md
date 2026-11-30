@@ -38,15 +38,15 @@ topic_v2:
 ---
 # Create your first delivery {#create-a-msg}
 
-In this page, learn how to create a one-shot single delivery. You can create other types of deliveries to build your use cases. Learn more about the different types of deliveries and how to create them in [this page](gs-message.md).
+In this page, learn how to create a one-shot single delivery. You can create other types of deliveries to build your use cases. Learn more about the different types of deliveries and how to create them in [Get started with messages](gs-message.md).
 
 The key steps when creating a one-shot delivery are:
 
-1. **Create a new delivery**. [Read more](#create-the-delivery)
+1. **Create a new delivery**. [Create the delivery](#create-the-delivery)
 
-1. **Define the delivery content**. [Read more](#content-of-the-delivery)
+1. **Define the delivery content**. [Define the delivery content](#content-of-the-delivery)
 
-1. **Select the target population**. [Read more](#target-population)
+1. **Select the target population**. [Define the target audience](#target-population)
 
 You can then prepare, test, send, and monitor your messages with Adobe Campaign. 
 
@@ -61,7 +61,7 @@ To create a delivery, follow these steps:
 1. Browse to the list of deliveries and click **[!UICONTROL Create]**. 
 1. Select the delivery channel. To do this, choose the appropriate delivery template from the drop-down list. 
 
-   ![](../send/assets/select-the-new-template.png)
+   ![Delivery template drop-down listing email, SMS, Tweet and other delivery templates to choose from](../send/assets/select-the-new-template.png)
 
    A built-in template is provided for each channel you have installed: email, telephone, mobile channels (push / SMS), direct mail, X (Twitter), etc. The channels available in the list depend on your license agreement.
 
@@ -106,32 +106,32 @@ To select the recipients of a delivery, follow the steps below:
 1. In the delivery editor, select **[!UICONTROL To]**.
 1. If the recipients are stored in the database, choose the first option.
 
-   ![](../send/sms/assets/audience_to.png){zoomable="yes"}
+   ![Select target dialog with the To link and Defined in the database option selected](../send/sms/assets/audience_to.png){zoomable="yes"}
 
 1. Select the [target mapping](../audiences/target-mappings.md) in the **[!UICONTROL Target mapping]** drop-down list.
 1. Click the **[!UICONTROL Add]** button to define restriction filters.
 
-   ![](assets/target-type.png){width="60%" zoomable="yes"}
+   ![Target Type dialog listing restriction filters such as Recipients included in a folder](assets/target-type.png){width="60%" zoomable="yes"}
 
    Select a type of filter and click **[!UICONTROL Next]** to define the conditions. You can display the filtered recipients from the **[!UICONTROL Preview]** tab. Depending on the type of target, the **[!UICONTROL Refine target]** button lets you combine several targeting criteria.
 
    The following target types are available:
 
-    * **[!UICONTROL Filtering conditions]**: use this option to define a custom query to retrieve the recipients. Learn how to design a query in [this section](../start/query-editor.md).
-    * **[!UICONTROL A list of recipients]**: use this option to target a list of profiles. Learn more about lists in [this section](../audiences/create-audiences.md).
+    * **[!UICONTROL Filtering conditions]**: use this option to define a custom query to retrieve the recipients. Learn how to design a query in [Work with the query editor](../start/query-editor.md).
+    * **[!UICONTROL A list of recipients]**: use this option to target a list of profiles. Learn more about lists in [Create profile audiences in Campaign](../audiences/create-audiences.md).
     * **[!UICONTROL A recipient]**: use this option to select a specific profile in the database.
     * **[!UICONTROL Recipients included in a folder]**: use this option to target all the profiles contained in a specific folder.
     * **[!UICONTROL Recipients of a delivery]**: use this option to build the target from the recipients of a delivery. You must then select the delivery in the list:
 
-      ![](assets/target-recipient-delivery.png)
+      ![Target element dialog for selecting a delivery whose recipients are targeted, with a Behavior filter](assets/target-recipient-delivery.png)
 
     * **[!UICONTROL Delivery recipients belonging to a folder]**: use this option to build the target from the recipients of deliveries included in a specific folder.
     
-      ![](assets/target-delivery-folder.png)
+      ![Target element dialog for selecting a delivery folder, with Behavior and Include sub-folders options](assets/target-delivery-folder.png)
       
       You can filter the behavior of recipients by selecting from the drop-down list:
       
-      ![](assets/target-filter-behavior.png)
+      ![Behavior drop-down listing recipient filters such as opened or clicked, not opened, and failed messages](assets/target-filter-behavior.png)
 
       >[!NOTE]
       >
@@ -139,9 +139,9 @@ To select the recipients of a delivery, follow the steps below:
 
     * **[!UICONTROL Subscribers of an information service]** : this option lets you select a newsletter to which the recipients must be subscribed to be targeted by the delivery being created.
 
-      ![](assets/target-service.png)
+      ![Target element dialog listing information services, such as Newsletter, to target subscribers](assets/target-service.png)
 
-    * **[!UICONTROL User filters]**: this option lets you access the preconfigured filters to use them as filtering criteria for profiles in the database. Preconfigured filters are presented in [this section](../audiences/create-filters.md#default-filters).
+    * **[!UICONTROL User filters]**: this option lets you access the preconfigured filters to use them as filtering criteria for profiles in the database. Preconfigured filters are presented in [Default filters](../audiences/create-filters.md#default-filters).
     * The **[!UICONTROL Exclude recipients from this segment]** option lets you target recipients who do not satisfy the defined target criteria. To use this option, select the appropriate box and then apply targeting, as defined earlier, to exclude the resulting profiles.
 
 1. Enter a name for this targeting in the **[!UICONTROL Label]** field. By default, the label is the label of the first targeting criterion. When combining filtering criteria, it is recommended to use an explicit name.
@@ -149,7 +149,7 @@ To select the recipients of a delivery, follow the steps below:
 
    The targeting criteria defined are summarized in the central section of the main target configuration tab. Click a criterion to view its contents (configuration and preview). To delete a criterion, click the cross located after its label.
 
-   ![](assets/target-remove-criterion.png)
+   ![Main target tab with the Delete cross after a targeting criterion in the target population](assets/target-remove-criterion.png)
 
 ### Select external recipients {#selecting-external-recipients}
 
@@ -180,13 +180,13 @@ You can exclude addresses that have reached a certain number of consecutive erro
 
 To modify the default configuration, click the **[!UICONTROL Edit...]** link.
 
-![](assets/target-exclusion-settings.png)
+![Exclusion settings options, including excluding blocklisted and quarantined recipients and keeping duplicates](assets/target-exclusion-settings.png)
 
 +++ See available options
 
 * **[!UICONTROL Exclude duplicate addresses during delivery]**: this option is active by default and removes duplicate email addresses during delivery. The strategy applied can vary according to how Adobe Campaign is used and the type of data in the database. The value of the option can be configured for each delivery template.
 * **[!UICONTROL Exclude recipients who no longer want to be contacted]** , i.e. recipients whose email addresses are on denylist ('opt out'). This option must remain selected in order to observe the professional ethics of e-marketing.
-* **[!UICONTROL Exclude quarantined recipients]**: this option lets you exclude from the target any profiles with an address which is quarantined. We strongly recommend keeping this option selected. Learn more about quarantine management in [this section](../send/quarantines.md).
+* **[!UICONTROL Exclude quarantined recipients]**: this option lets you exclude from the target any profiles with an address which is quarantined. We strongly recommend keeping this option selected. Learn more about quarantine management in [Quarantine management in Campaign](../send/quarantines.md).
 * **[!UICONTROL Limit delivery]** to a given number of messages. This option lets you enter the maximum number of messages to be sent. If the target audience exceeds the number of messages indicated, a random selection is applied to the target. To send all messages, keep this value to '0'.
 * **[!UICONTROL Keep duplicate records (same identifier)]**: this option allows sending multiple deliveries to recipients who satisfy several targeting criteria.
 +++
@@ -198,7 +198,7 @@ For email deliveries, you can send proofs to validate your message content. Send
 
 A proof is a specific message that allows you to test a message before sending it to the main audience. Recipients of the proof are in charge of approving the message: rendering, content, personalization settings, configuration.
 
-For more on proof recipients and sending, refer to [this section](../send/preview-and-proof.md#send-proofs).
+For more on proof recipients and sending, refer to [Send proofs](../send/preview-and-proof.md#send-proofs).
 
 
 #### Tutorial video {#seeds-and-proofs-video}
@@ -228,4 +228,4 @@ To do this:
 
 Access the delivery parameters to configure more settings and define how to send your messages. You can define delivery priority, set up sending waves, configure the retry settings, and test your delivery sending. Once this configuration is done, you can confirm the sending. Messages are then sent immediately, or based on the delivery schedule.
 
-Learn how to configure your delivery settings in [this page](../send/configure-and-send.md).
+Learn how to configure your delivery settings in [Configure emails with Adobe Campaign](../send/configure-and-send.md).

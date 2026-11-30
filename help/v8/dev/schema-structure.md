@@ -44,7 +44,7 @@ topic_v2:
 
 The basic structure of an `<srcschema>` is as follows:
 
-```
+```xml
 
 <srcSchema>
     <enumeration>
@@ -86,7 +86,7 @@ The basic structure of an `<srcschema>` is as follows:
 
 The XML document of a data schema must contain the **`<srcschema>`** root element with the **name** and **namespace** attributes to populate the schema name and its namespace.
 
-```
+```xml
 <srcSchema name="schema_name" namespace="namespace">
 ...
 </srcSchema>
@@ -94,7 +94,7 @@ The XML document of a data schema must contain the **`<srcschema>`** root elemen
 
 Let us use the following XML content to illustrate the structure of a data schema:
 
-```
+```xml
 <recipient email="John.doe@aol.com" created="AAAA/DD/MM" gender="1"> 
   <location city="London"/>
 </recipient>
@@ -102,7 +102,7 @@ Let us use the following XML content to illustrate the structure of a data schem
 
 With its corresponding data schema:
 
-```
+```xml
 <srcSchema name="recipient" namespace="cus">
   <element name="recipient">
     <attribute name="email"/>
@@ -122,7 +122,7 @@ The point of entry of the schema is its main element. It is easy to identify bec
 
 In our example, the main element is represented by the following line:
 
-```
+```xml
 <element name="recipient">
 ```
 
@@ -130,7 +130,7 @@ The elements **`<attribute>`** and **`<element>`** that follow the main element 
 
 In our sample schema, these are:
 
-```
+```xml
 <attribute name="email"/>
 <attribute name="created"/>
 <attribute name="gender"/>
@@ -180,7 +180,7 @@ The following data types are supported in schemas:
 
 Here is our example schema with the types entered:
 
-```
+```xml
 <srcSchema name="recipient" namespace="cus">
   <element name="recipient">
     <attribute name="email" type="string" length="80"/>
@@ -208,14 +208,14 @@ The **`<elements>`** and **`<attributes>`** elements of the data schema can be e
 
   **Example**:
 
-  ```
+  ```xml
   <attribute name="email" type="string" length="80" label="Email"/>
   
   ```
 
   The label can be seen from the Adobe Campaign Client Console input form:
 
-  ![](assets/schema_label.png)
+  ![Email input field in the console, labeled Email with an email address entered.](assets/schema_label.png)
 
 * The **desc** property lets you enter a long description.
 
@@ -227,7 +227,7 @@ The **`<elements>`** and **`<attributes>`** elements of the data schema can be e
 
   **Example**:
 
-  ```
+  ```xml
   <attribute name="email" type="string" length="80" label="Email" desc="Email of recipient"/>
   
   ```
@@ -236,7 +236,7 @@ The **`<elements>`** and **`<attributes>`** elements of the data schema can be e
 
 The **default** property lets you define an expression returning a default value on content creation.
 
-The value must be an expression compliant with XPath language. For more on this, refer to [this section](#reference-with-xpath).
+The value must be an expression compliant with XPath language. For more on this, refer to [Reference with XPath](#reference-with-xpath).
 
 **Example**:
 
@@ -269,7 +269,7 @@ The name given to the enumeration can be chosen freely and shared with other fie
 
 These values are shown in a drop-down list from the input form:
 
-![](assets/schema_user_enum.png)
+![City field in the input form showing a drop-down list of values from a user enumeration.](assets/schema_user_enum.png)
 
 >[!NOTE]
 >
@@ -283,11 +283,11 @@ The **enum** attribute refers to the definition of an enumeration class populate
 
 Enumerations allow the user to select a value from a drop-down list instead of entering the value in a regular input field:
 
-![](assets/schema_enum.png)
+![Gender drop-down list showing the values None specified, Male and Female.](assets/schema_enum.png)
 
 Example of an enumeration declaration in the data schema:
 
-```
+```xml
 <enumeration name="gender" basetype="byte" default="0">    
   <value name="unknown" label="Not specified" value="0"/>    
   <value name="male" label="male" value="1"/>   
@@ -320,13 +320,13 @@ The enumeration values are declared in the **`<value>`** element with the follow
 
   This enumeration is used for specifying the nature of campaigns, for example.
 
-  ![](assets/schema_dbenum.png)
+  ![New marketing campaign dialog with the Nature drop-down open, showing None specified and Re-marketing.](assets/schema_dbenum.png)
 
 ### Example {#example}
 
 Here is our example schema with the properties filled in:
 
-```
+```xml
 <srcSchema name="recipient" namespace="cus">
   <enumeration name="gender" basetype="byte">    
     <value name="unknown" label="Not specified" value="0"/>    
@@ -354,7 +354,7 @@ The **unbound** attribute with the value "true" lets you populate a collection e
 
 **Example**: definition of the **`<group>`** collection element in the schema.
 
-```
+```xml
 <element name="group" unbound="true" label="List of groups">
   <attribute name="label" type="string" label="Label"/>
 </element>
@@ -363,7 +363,7 @@ The **unbound** attribute with the value "true" lets you populate a collection e
 
 With projection of the XML content:
 
-```
+```xml
 <group label="Group1"/>
 <group label="Group2"/>
 
@@ -402,7 +402,7 @@ High-level functions have been added to the expressions in order to enrich the p
 
 You can access the list of available functions via any expression editor in the Adobe Campaign Client Console:
 
-![](assets/schema_function.png)
+![Expression editor function tree with Aggregate, String, Date and Numerical groups, such as Abs, Ceil and Round.](assets/schema_function.png)
 
 **Example**:
 
@@ -418,7 +418,7 @@ The **Compute string** is defined via the **`<compute-string>`** element under t
 
 **Example**: compute string of the recipient table.
 
-```
+```xml
 <srcSchema name="recipient" namespace="nms">  
   <element name="recipient">
     <compute-string expr="@lastName + ' ' + @firstName +' (' + @email + ')' "/>

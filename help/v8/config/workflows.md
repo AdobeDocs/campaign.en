@@ -122,7 +122,7 @@ Learn more about **Workflow properties** in [this page](https://experienceleague
 
 From the **[!UICONTROL Execution]** tab of your workflow's **[!UICONTROL Properties]**, you can choose to link your workflow to different warehouses and optimize your workload management. For more information on **Warehouses**, refer to the [Snowflake documentation](https://docs.snowflake.com/en/user-guide/warehouses-overview.html){target="_blank"}.
 
-![](assets/warehouse.png)
+![Workflow properties Execution tab with the Warehouse drop-down open: Default, Campaign, Import / Export and Campaign Burst](assets/warehouse.png)
 
 Depending on your workflow's purpose, you can choose between the following three warehouses from the **[!UICONTROL Warehouse]** drop-down:
 
@@ -147,11 +147,11 @@ Learn how to create a recurring campaign in [this page](https://experienceleague
 
 Use Campaign Transactional messaging to automate messages generated from events triggered from information systems. These transactional messages can be invoice, order confirmation, shipping confirmation, password change, product unavailability notification, account statement or website account creation for instance. These messages can be sent individually or in batch via email, SMS or push notifications.
 
-Learn more about transactional messaging capabilities in [this section](../send/transactional.md).
+Learn more about transactional messaging capabilities in [Campaign Transactional messaging](../send/transactional.md).
 
 Connect Adobe Campaign and Adobe Analytics to retrieve user actions and send near real-time personalized messages. 
 
-Learn how to integrate Campaign with other solutions in [this section](../start/connect.md)
+Learn how to integrate Campaign with other solutions in [Connect to Campaign v8](../start/connect.md)
 
 
 ## Workflow end-to-end use cases{#end-to-end-uc}

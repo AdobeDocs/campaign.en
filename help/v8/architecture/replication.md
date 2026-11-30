@@ -83,25 +83,25 @@ Technical workflows ensuring data replication are as follows:
 
 If needed, you can launch data synchronization manually. To do this, right-click on the **Scheduler** activity and select **Execute pending task(s) now**.
 
-In addition to the built-in **Replicate Reference tables** technical workflow, you can force data replication in your workflows using one of these methods
+In addition to the built-in **Replicate Reference tables** technical workflow, you can force data replication in your workflows using one of these methods:
 
 +++How to force data replication
 
 * Add a specific **Javascript code** activity with the following code:
 
-    ```
+    ```javascript
     nms.replicationStrategy.StartReplicateStagingData("dem:sampleTable")
     ```
 
-    ![](assets/jscode.png)
+    ![JavaScript code activity with the script nms.replicationStrategy.StartReplicateStagingData for dem:sampleTable](assets/jscode.png)
 
 * Add a specific **nlmodule** activity with the following command:
 
-    ```
+    ```bash
     nlserver ffdaReplicateStaging -stagingSchema -instance:acc1
     ```
 
-    ![](assets/nlmodule.png)
+    ![nlserver module activity with the parameter ffdaReplicateStaging -stagingSchema -instance:acc1](assets/nlmodule.png)
 
 +++
 
@@ -117,7 +117,7 @@ APIs enable replication of both custom and out-of-the-box data from Campaign loc
 
 Example:
 
-```
+```javascript
 var dataSource = "nms:extAccount:ffda";
 var xml = xtk.builder.CopyXxlData(
     <params dataSource={dataSource} policy="xs">

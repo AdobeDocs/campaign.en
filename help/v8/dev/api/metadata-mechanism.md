@@ -45,7 +45,7 @@ The response returns the main metadata from the resource (all other fields are d
         If "type" is completed with the value "link" or "collection", the resTarget value is the name of the resource targeted by the link.
         If "type" is completed with the value "enumeration", a "values" field is added and each enumeration value is detailed in the **values** node.
 
-* The **Filters** node returns the URL to retrieve the associated filters. For more on filters, refer to [this section](sorting.md#filtering).
+* The **Filters** node returns the URL to retrieve the associated filters. For more on filters, refer to [Filtering](sorting.md#filtering).
 
 <!-- créer une section au même niveau sur les liens -->
 <!--
@@ -60,7 +60,7 @@ si on prend l'exemple de l'org unit, on aura un bon exemple lien
 
 Perform a GET request on the resource.
 
-```
+```bash
 
 -X GET https://mc.adobe.io/<ORGANIZATION>/campaign/profileAndServices/resourceType/profile \
 -H 'Content-Type: application/json' \
@@ -72,7 +72,7 @@ Perform a GET request on the resource.
 
 It returns the complete description of the profile resource.
 
-```
+```json
 
 {
 ...

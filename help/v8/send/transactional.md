@@ -45,9 +45,9 @@ Transactional messages are used to send:
 * an individual real-time response to a customer action
 * non-promotional content
 
-Transactional messaging settings are detailed in [this section](../config/transactional-msg-settings.md).
+Transactional messaging settings are detailed in [Campaign Transactional messaging settings](../config/transactional-msg-settings.md).
 
-Understand transactional messaging architecture on [this page](../architecture/architecture.md#transac-msg-archi).
+Understand transactional messaging architecture on [Message Center architecture](../architecture/architecture.md#transac-msg-archi).
 
 ## Transactional messaging operating principle {#transactional-messaging-operating-principle}
 
@@ -82,7 +82,7 @@ To create event types that will be processed by Adobe Campaign, follow the steps
 1. Select the **[!UICONTROL Event type]** enumeration from the list.
 1. Click **[!UICONTROL Add]** to create an enumeration value. This can be an order confirmation, password change, order delivery change, etc.
 
-   ![](assets/messagecenter_eventtype_enum_001.png)
+   ![Event type enumeration under Administration > Platform > Enumerations, with Add and the Enumeration value dialog](assets/messagecenter_eventtype_enum_001.png)
 
    >[!CAUTION]
    >

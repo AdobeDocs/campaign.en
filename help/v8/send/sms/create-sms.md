@@ -33,28 +33,28 @@ To create a new SMS delivery, follow the steps below:
 
 1. Create a new delivery and select the [SMS delivery template](sms-mid-sourcing.md#sms-delivery-template) you created for your SMS sendings.
 
-    ![](assets/sms_create.png){zoomable="yes"}
+    ![Delivery template list for a new delivery, with the SMS template Send to mobiles (SMPP) highlighted](assets/sms_create.png){zoomable="yes"}
 
-    Delivery creation steps are detailed in [this page](../../start/create-message.md).
+    Delivery creation steps are detailed in [Create your first delivery](../../start/create-message.md).
 
 <!--
  * For standalone instance,  [learn more here](sms-standalone-instance.md#sms-delivery-template).
 * For mid-sourcing infrastructure,
 --> 
   
-1. Rename your delivery in the **[!UICONTROL Label]** field and add information in **[!UICONTROL Delivery code]** field and **[!UICONTROL Nature]** list if needed for the tracking. You can also add a **[!UICONTROL Description]** to your delivery.
+1. Rename your delivery in the **[!UICONTROL Label]** field and add information in the **[!UICONTROL Delivery code]** field and **[!UICONTROL Nature]** list if needed for the tracking. You can also add a **[!UICONTROL Description]** to your delivery.
 
-1. Click on **[!UICONTROL Continue]** button. Now, you have all the settings of your template in your delivery.
+1. Click the **[!UICONTROL Continue]** button. Now, you have all the settings of your template in your delivery.
 
 1. You can check in the **[!UICONTROL Properties]** button that all is set up as needed. [Learn more about SMS tab](sms-delivery-settings.md#sms-tab)
     
-    ![](assets/sms_settings.png){zoomable="yes"}
+    ![Delivery properties of the SMS delivery with the General tab, Routing field and SMS tab highlighted](assets/sms_settings.png){zoomable="yes"}
 
 1. [Define the content](sms-content.md) of your delivery.
 
 1. [Select the audience](sms-audience.md).
 
-Steps to define an audience are detailed on [this page](../../audiences/create-audiences.md).
+Steps to define an audience are detailed on [Create profile audiences in Campaign](../../audiences/create-audiences.md).
 
 ## Validate and send SMS {#sms-validate}
 

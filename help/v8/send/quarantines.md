@@ -44,7 +44,7 @@ Adobe Campaign manages a list of quarantined addresses for online channels (emai
 
 When their address or phone number is quarantined, recipients are excluded from the target during delivery analysis: you will not be able to send marketing messages, including automated workflow emails, to those contacts. If those quarantined addresses are also present in lists, they will be excluded when sending to those lists. An email address can be quarantined, for example, when the mailbox is full, if the address does not exist, or if the email server is unavailable.
 
-<!--For more on best practices to secure and optimize your deliveries, refer to [this page](delivery-best-practices.md).-->
+<!--For more on best practices to secure and optimize your deliveries, refer to [this page](../start/delivery-best-practices.md).-->
 
 ## Quarantine versus denylist
 
@@ -54,7 +54,7 @@ When their address or phone number is quarantined, recipients are excluded from 
 >
 >When recipients report your message as spam or reply to an SMS message with a keyword such as "STOP", their address or phone number is quarantined as **[!UICONTROL Denylisted]**. Their profile is updated accordingly.
 
-On the other hand, **profiles** can be on the **denylist** as after an unsubscription (opt-out), for a given channel: this implies that they are no longer targeted by any delivery. As a consequence, if a profile on the denylist for the email channel has two email addresses, both addresses will be excluded from delivery. You can check if a profile is on the denylist for one or more channels in the **[!UICONTROL No longer contact]** section of the profile's **[!UICONTROL General]** tab. [Learn more](../audiences/view-profiles.md)
+On the other hand, **profiles** can be on the **denylist**, such as after an unsubscription (opt-out), for a given channel: this implies that they are no longer targeted by any delivery. As a consequence, if a profile on the denylist for the email channel has two email addresses, both addresses will be excluded from delivery. You can check if a profile is on the denylist for one or more channels in the **[!UICONTROL No longer contact]** section of the profile's **[!UICONTROL General]** tab. [Learn more](../audiences/view-profiles.md)
 
 >[!NOTE]
 >
@@ -99,13 +99,13 @@ For each delivery, you can also check the **[!UICONTROL Delivery summary]** repo
 * The number of addresses placed in quarantine during the delivery analysis,
 * The number of addresses placed in quarantine following the delivery action.
 
-Learn more about delivery reports in [this section](../reporting/gs-reporting.md).
+Learn more about delivery reports in [Get started with Adobe Campaign reporting tools](../reporting/gs-reporting.md).
 
 ### Non deliverable and bounce addresses{#non-deliverable-bounces}
 
 To view the list of quarantined addresses **for the entire platform**, Campaign Administrators can browse to  **[!UICONTROL Administration > Campaign Management > Non deliverables Management > Non deliverables and addresses]**. This section lists quarantined elements for **email**, **SMS** and **Push notification** channels.  
 
-![](assets/tech-quarantine.png) 
+![Quarantined address record with Quarantine status, error reason, error text and the delivery action](assets/tech-quarantine.png) 
 
 >[!NOTE]
 >
@@ -127,7 +127,7 @@ To do this, select the recipient profile and click the **[!UICONTROL Deliveries]
 
 For each folder, you can display only the recipients whose email address is in quarantine, with the **[!UICONTROL Quarantined email address]** built-in filter, as below:
 
-![](assets/quarantine-filter.png) 
+![Recipient list Filters menu with the Quarantined email address built-in filter highlighted](assets/quarantine-filter.png) 
 
 
 ## Remove a quarantined address {#remove-a-quarantined-address}
@@ -139,7 +139,7 @@ Addresses that match specific conditions are automatically deleted from the quar
 The addresses are automatically removed from the quarantine list in the following cases:
 
 * Addresses in a **[!UICONTROL With errors]** status will be removed from the quarantine list after a successful delivery.
-* Addresses in a **[!UICONTROL With errors]** status will be removed from the quarantine list if the last soft bounce occurred more than 10 days ago. For more on soft error management, see [this section](#soft-error-management).
+* Addresses in a **[!UICONTROL With errors]** status will be removed from the quarantine list if the last soft bounce occurred more than 10 days ago. For more on soft error management, see [Soft error management](#soft-error-management).
 * Addresses in a **[!UICONTROL With errors]** status that bounced with the **[!UICONTROL Mailbox full]** error will be removed from the quarantine list after 30 days.
 
 Their status then changes to **[!UICONTROL Valid]**.
@@ -152,7 +152,7 @@ Their status then changes to **[!UICONTROL Valid]**.
 
 You can also manually remove an address from the quarantine list. To manually remove an address from quarantine, you can change its status to **[!UICONTROL Valid]** from the **[!UICONTROL Administration > Campaign Management > Non deliverables Management > Non deliverables and addresses]** node.
 
-![](assets/tech-quarantine-status.png)
+![Address record with the Status drop-down list open and the Valid status selected to remove it from quarantine](assets/tech-quarantine-status.png)
 
 ### Bulk updates {#unquarantine-bulk}
 

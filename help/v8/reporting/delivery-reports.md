@@ -34,7 +34,7 @@ To access reports, follow the steps below:
 1. Click the name of the delivery whose reports you want to access. 
 1. Select the **[!UICONTROL Summary]** tab and click the **[!UICONTROL Reports]** link to access the reports specific to the delivery.
 
-   ![](assets/detailed-report-2.png)
+   ![Delivery Summary tab with the Reports link highlighted, listing the available delivery reports.](assets/detailed-report-2.png)
 
    By default, the following reports are available:
 
@@ -60,7 +60,7 @@ This report combines the key indicators for tracking the behavior of recipients 
 >
 >Values calculated based on message opens are always estimates, due to the margin of error linked to emails in text format. The **[!UICONTROL Distinct opens/Sum of opens for the population reached]** indicators take this margin of error into account. [Learn more](metrics-calculation.md#tracking-opens-).
 
-![](assets/tracking-report-synthesis.png)
+![Tracking indicators report with four numbered sections, from Delivery statistics to Generated click streams.](assets/tracking-report-synthesis.png)
 
 **[!UICONTROL 1. Delivery statistics]**
 
@@ -97,7 +97,7 @@ This table of values shows the breakdown of deliveries, opens, clicks and raw re
 >
 >The domain names displayed in this report are defined in the itemized list used at cube level. To change, add or remove default domains, edit the **[!UICONTROL Domains]** itemized list and modify values and aliases. The **[!UICONTROL Others]** category includes domain names that don't belong to any value of the itemized list.
 >
->Learn how to access and configure your enumerations in [this page](../config/enumerations.md).
+>Learn how to access and configure your enumerations in [Manage enumerations](../config/enumerations.md).
 
 
 **[!UICONTROL 4. Generated click streams]**
@@ -127,7 +127,7 @@ This table of values shows the breakdown of deliveries, opens, clicks and raw re
 
 **[!UICONTROL 6. Sharing activities to email and social networks]**
 
-This section shows the number of messages shared on each social network. For more on this, refer to [Sharing to social networks](../../reporting/using/global-reports.md#sharing-to-social-networks).
+This section shows the number of messages shared on each social network. For more on this, refer to [Sharing to social networks](global-reports.md#sharing-to-social-networks).
 
 ## URLs and click streams {#urls-and-click-streams}
 
@@ -164,7 +164,7 @@ This chart shows the breakdown of cumulated clicks per day.
 
 This report provides all the main information on the delivery. 
 
-![](assets/user-report-summary.png)
+![Summary of the delivery report with Initial target population, Causes of exclusion and Delivery statistics sections.](assets/user-report-summary.png)
 
 **[!UICONTROL Target population]**
 

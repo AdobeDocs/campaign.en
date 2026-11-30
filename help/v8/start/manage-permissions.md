@@ -58,16 +58,16 @@ To add a user, follow the steps below:
 
 1. In the [Admin Console](https://adminconsole.adobe.com/enterprise){target="_blank"} home page, select **Add Users**.
 
-    ![](assets/add-a-user.png)
+    ![Admin Console home page with the Add users quick link highlighted](assets/add-a-user.png)
 
 1. Enter the email address of the user. 
 1. Use the '+' sign to select the product profiles or user groups to assign to the user. 
     
-    ![](assets/add-a-product-profile.png)
+    ![Add users form with the Adobe Campaign product profiles list to select for the user](assets/add-a-product-profile.png)
 
-    Campaign built-in product profiles are listed in [this section](#ootb-productprofiles).
+    Campaign built-in product profiles are listed in [Default product profiles and operator groups](#ootb-productprofiles).
     
-    Learn how to create user groups in [this section](#user-groups)
+    Learn how to create user groups in [Work with user groups](#user-groups)
 
 1. Click **Save**. The user is added, and displays in the Users list. If you assign an admin role or a Product Profile to users, they receive an email notification. Users must follow the link to complete their profile.
 
@@ -105,21 +105,21 @@ For example to create a 'reviewers' product profile, follow the steps below.
 
 1. Connect to Campaign, open the Explorer, and browse to **[!UICONTROL Administration > Access management > Operator groups]**.
 1. Click **[!UICONTROL New]**, and define the name of the operator group and set its internal name ('reviewers').
-    ![](assets/new-op-group.png)
-1. Define the associated permissions by selecting named rights. Named rights are detailed in [this section](#use-named-rights)
+    ![Operator groups list in the Explorer with a new Reviewers operator group being created](assets/new-op-group.png)
+1. Define the associated permissions by selecting named rights. Named rights are detailed in [Named rights](#use-named-rights)
 1. Save the new operator group.
 
 #### Create the product profile in the Admin Console{#create-profile-in-admin-console}
 
 1. Connect to the [Admin Console](https://adminconsole.adobe.com/enterprise){target="_blank"}.
 1. From the **Product and services** section of the home page, open Campaign product.
-1. Click **New profile** and enter the name of the product profile to create, with the exact correct syntax as explained [here](#product-profiles). For our example, we enter: campaign - `<your-instance-name>` - reviewers
+1. Click **New profile** and enter the name of the product profile to create, with the exact correct syntax as explained [Work with product profiles](#product-profiles). For our example, we enter: campaign - `<your-instance-name>` - reviewers
 
-    ![](assets/new-product-profile-ui.png)
+    ![Create a new product profile page with the Product profile name field filled in](assets/new-product-profile-ui.png)
     
 1. Save your changes.
 
-You can now add users to this new product profile, as explained in [this section](#add-users).
+You can now add users to this new product profile, as explained in [Add users](#add-users).
 
 Best practice is to assign product profiles to user groups. Managing permissions by user is not a sustainable model.
 
@@ -128,7 +128,7 @@ Best practice is to assign product profiles to user groups. Managing permissions
 
 Adobe Campaign comes with built-in **product profiles** which are defined when Adobe enables your environment. 
 
-![](assets/ootb-product-profiles.png)
+![Admin Console Product Profiles tab listing the built-in Campaign product profiles such as admin and operation](assets/ootb-product-profiles.png)
 
 These product profiles match with Campaign **operator groups**. The default operator groups and their [named rights](#use-named-rights) are listed below:
 
@@ -209,7 +209,7 @@ These product profiles match with Campaign **operator groups**. The default oper
     >
     >**Offer managers** can only approve an offer if no reviewer is specified, or if they have been set as reviewers in the offer template.
 
-    Offer manager permission matrix per environment is available in [this page](../interaction/interaction-operators.md#recap-of-rights-according-to-operator).
+    Offer manager permission matrix per environment is available in [Permission matrix per Interaction operator](../interaction/interaction-operators.md#recap-of-rights-according-to-operator).
 
 ## Work with user groups{#user-groups}
 
@@ -235,7 +235,7 @@ Named Rights grant permissions to:
 
 Default named rights in Adobe Campaign are:
 
-* **[!UICONTROL ADMINISTRATION]**: Operators with the **[!UICONTROL ADMINISTRATION]** right has full access on the instance. Admin users can execute/create/edit/delete any object such as workflow, delivery, scripts, etc. **Note:** Product Profiles in the Adobe Admin Console containing the word "admin" grant access to Campaign Control Panel.
+* **[!UICONTROL ADMINISTRATION]**: Operators with the **[!UICONTROL ADMINISTRATION]** right have full access on the instance. Admin users can execute/create/edit/delete any object such as workflow, delivery, scripts, etc. **Note:** Product Profiles in the Adobe Admin Console containing the word "admin" grant access to Campaign Control Panel.
 
 * **[!UICONTROL APPROVAL ADMINISTRATION]**: You can set multiple approval steps within workflows and deliveries to ensure that the current state has been approved by an assigned operator or group. Users with the **[!UICONTROL APPROVAL ADMINISTRATION]** right can set approval steps and also assign an operator or operator group who should approve those steps. **Note:** Product Profiles containing the word "admin" (such as "approval admin") grant access to Campaign Control Panel.
 

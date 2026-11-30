@@ -49,7 +49,7 @@ The **xtk.session.ingest** API is dedicated to Data Insert only. No update/delet
 
 Use the following code in a **Javascript code** activity to insert data in the Cloud database without reconciliation:
 
-```
+```javascript
 var xmlStagingSampleTable = <sampleTableStg
                                 testcol1="testValue1"
                                 testcol2="testValue2"
@@ -66,7 +66,7 @@ Once the workflow is executed, the staging table is fed as expected.
 1. Get the authentication token. 
 1. Trigger the API. The payload is:
     
-    ```
+    ```xml
     <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:xtk:session">
     <soapenv:Header/>
     <soapenv:Body>
@@ -86,7 +86,7 @@ Once the workflow is executed, the staging table is fed as expected.
 
 1. The UUID is sent back in the SOAP response:
 
-    ```
+    ```xml
     <SOAP-ENV:Envelope xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns="urn:wpp:default" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
     <SOAP-ENV:Body>
         <IngestResponse SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" xmlns="urn:wpp:default">
@@ -98,7 +98,7 @@ Once the workflow is executed, the staging table is fed as expected.
 
 As a result, the staging table is fed as expected.
 
-![](assets/no-reconciliation.png)
+![Staging schema Sample Table (Staging) content listing four records with Test Col 1 and Test Col 2 values](assets/no-reconciliation.png)
 
 ### Insert with reconciliation
 
@@ -106,7 +106,7 @@ As a result, the staging table is fed as expected.
 
 Use the following code in a **Javascript code** activity to insert data in the Cloud database with reconciliation:
 
-```
+```javascript
 var xmlStagingSampleTable = <sampleTableStg  _key="@id" id="ABC12345"
                               testcol1="testValue1"
                               testcol2="testValue2"
@@ -118,7 +118,7 @@ logInfo(strUuid);
 
 Once the workflow is executed, the staging table is fed as expected.
 
-![](assets/with-reconciliation.png)
+![Staging schema Sample Table (Staging) content now listing six records, including ABC12345 and ABDCD321](assets/with-reconciliation.png)
 
 
 **From a SOAP call**
@@ -126,7 +126,7 @@ Once the workflow is executed, the staging table is fed as expected.
 1. Get the authentication token. 
 1. Trigger the API. The payload is:
     
-    ```
+    ```xml
     <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:xtk:session">
     <soapenv:Header/>
     <soapenv:Body>
@@ -146,7 +146,7 @@ Once the workflow is executed, the staging table is fed as expected.
 
 1. In this case the UUID is not provided back to the response because it has been provided in the payload. The response is:
 
-    ```
+    ```xml
     <SOAP-ENV:Envelope xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns="urn:wpp:default" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
     <SOAP-ENV:Body>
         <IngestResponse SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" xmlns="urn:wpp:default">
@@ -168,7 +168,7 @@ The **xtk.session.IngestExt** API is optimized for data update/delete. For inser
 
 Use the following code in a **Javascript code** activity to update data in the Cloud database:
 
-```
+```javascript
 var xmlStagingRecipient = <sampleTableStg  _key="@id" id="ABC12345"
                               testcol1="testValue A (updated)"
                               testcol2="testValue B (updated)"
@@ -179,14 +179,14 @@ xtk.session.IngestExt(xmlStagingRecipient);
 
 Once the workflow is executed, the staging table is updated as expected.
 
-![](assets/updated-data.png)
+![Staging table content where record ABC12345 now shows testValue A (updated) and testValue B (updated)](assets/updated-data.png)
 
 **From a SOAP call**
 
 1. Get the authentication token. 
 1. Trigger the API. The payload is:
     
-    ```
+    ```xml
     <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:xtk:session">
     <soapenv:Header/>
     <soapenv:Body>
@@ -206,7 +206,7 @@ Once the workflow is executed, the staging table is updated as expected.
 
 1. The SOAP response is:
 
-    ```
+    ```xml
     <SOAP-ENV:Envelope xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns="urn:wpp:default" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
     <SOAP-ENV:Body>
         <IngestExtResponse SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" xmlns="urn:wpp:default"/>
@@ -218,7 +218,7 @@ As a result, the staging table is updated as expected.
 
 ## Subscription management {#sub-apis}
 
-Subscription management in Campaign is described in [this page](../start/subscriptions.md).
+Subscription management in Campaign is described in [Manage subscriptions and unsubscriptions in Campaign](../start/subscriptions.md).
 
 Insertion of subscription and unsubscription data relies on the [Staging mechanism](staging.md) in Campaign local database. Subscriber information is temporarily stored in staging tables in the local database, and the synchronization workflow sends this data from the local database to the Cloud database. As a consequence, subscription and unsubscription processes are **asynchronous**. Opt-in and opt-out requests are processed each hour through a specific technical workflow. [Learn more](replication.md#workflows)
 

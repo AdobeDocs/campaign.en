@@ -41,13 +41,13 @@ topic_v2:
 
 Adobe Campaign is a cross channel marketing solution that automates email, mobile, social and offline campaigns. Adobe Campaign provides a central place to access your customer data and profiles. Use Adobe Campaign to orchestrate consistent experiences to your customers, design, execute, and personalize your marketing across channels, while improving customer experiences on every device and touchpoint. With Adobe Campaign, you can manage multiple data sources, define your audience segments, and plan and execute multi-step, cross-channel campaigns through a drag-and-drop visual workflow interface.
 
-Learn more about Campaign key capabilities in [this page](../start/get-started.md).
+Learn more about Campaign key capabilities in [Get started with Campaign v8](../start/get-started.md).
 
 ## Campaign components {#ac-components}
 
 Adobe Campaign components and global architecture are described below. 
 
-![](assets/do-not-localize//ac-components.png) 
+![Architecture: integration, presentation, logical application and persistence layers, plus email, mail and SMS execution](assets/do-not-localize//ac-components.png) 
 
 ### Presentation layer{#presentation-layer}
 
@@ -67,7 +67,7 @@ You can access Adobe Campaign through a Rich client, a Thin client or API integr
 
 ### Persistence layer{#persistance-layer}
 
-Campaign databases are used as a persistence layer, and contains almost all the information and data managed by Adobe Campaign. This includes: functional data, such as profiles, subscriptions, content; technical data, such as delivery jobs and logs, tracking logs; and work data (purchases, leads).
+Campaign databases are used as a persistence layer, and contain almost all the information and data managed by Adobe Campaign. This includes: functional data, such as profiles, subscriptions, content; technical data, such as delivery jobs and logs, tracking logs; and work data (purchases, leads).
 
 The reliability of the database is of utmost importance because the majority of Adobe Campaign components require access to the database in order to perform their tasks (with the exception of the redirection module).
 
@@ -83,7 +83,7 @@ Adobe Campaign v8 is deployed as a Managed Service: all components of Adobe Camp
 
 Campaign Web server controls the access to Campaign Web processes. Javascript is the server-side language used for core product features and customization. Tomcat is the back-end engine and is embedded in the Campaign product as part of the Web process. Javascript is used for example in JSP or JSSP pages to render dynamic content.
 
-![](assets/do-not-localize/ac-processes.png) 
+![Client Console and other applications call the web server and web process, which access the database through SQL](assets/do-not-localize/ac-processes.png) 
 
 Campaign Client Console connects to the Web server using SOAP XML over HTTP. The Web server provides the security layer, passes the requests to the Application layer using Javascript and the Campaign internal processes access the database using SQL.
 

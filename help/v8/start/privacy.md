@@ -48,7 +48,7 @@ Learn about the **Right to Access** and the **Right to be Forgotten** (delete re
 
 >[!NOTE]
 >
->This capability is available starting Campaign v8.3. To check your version, refer to [this section](compatibility-matrix.md)
+>This capability is available starting Campaign v8.3. To check your version, refer to [Campaign v8 compatibility matrix](compatibility-matrix.md)
 
 ## Define a namespace {#namespaces}
 
@@ -73,7 +73,7 @@ Three namespaces are available out-of-the-box: email, phone and mobile phone. If
 
 1. When [listing the identity namespaces](https://developer.adobe.com/experience-platform-apis/references/identity-service/#operation/getIdNamespaces){target="_blank"} available for your organization, you get the following namespace details, for example:
 
-    ```
+    ```json
     {
             "updateTime": 1632903236731,
             "code": "lumanamespace",
@@ -90,7 +90,7 @@ Three namespaces are available out-of-the-box: email, phone and mobile phone. If
 
 1. In Adobe Campaign, browse to **[!UICONTROL Administration]** > **[!UICONTROL Platform]** > **[!UICONTROL Namespaces]** and select **[!UICONTROL New]**.
 
-    ![](assets/privacy-namespaces-new.png)
+    ![Explorer path Administration > Platform > Namespaces with the New button highlighted](assets/privacy-namespaces-new.png)
 
 1. Enter a **[!UICONTROL Label]**.
 
@@ -100,7 +100,7 @@ Three namespaces are available out-of-the-box: email, phone and mobile phone. If
     * the **[!UICONTROL Internal name]** must match the "code" attribute
     * the **[!UICONTROL Reconciliation key]** must match the "idType" attribute
 
-    ![](assets/privacy-namespaces-details.png)
+    ![New namespace form with AEC Namespace ID, Internal name and Reconciliation key fields highlighted](assets/privacy-namespaces-details.png)
 
     The **[!UICONTROL Reconciliation key]** field will be used to identify the Data Subject in the Adobe Campaign database.
 
@@ -140,7 +140,7 @@ The pattern for a file name is: `<InstanceName>-<NamespaceId>-<ReconciliationKey
 
 When performing a Delete or Access Privacy request, Adobe Campaign searches all the Data Subject's data based on the **[!UICONTROL Reconciliation value]** in all the tables that have a link to the recipient table (own type).
 
-The list of built-in tables taken into account when performing Privacy requests are:
+The list of built-in tables taken into account when performing Privacy requests is:
 
 * Recipients (recipient)
 * Recipient delivery log (broadLogRcp)

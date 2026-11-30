@@ -67,7 +67,7 @@ Before creating a mobile application, you first need to make sure that you have 
 
 >[!CAUTION]
 >
->Push configuration must be performed by an expert user. Depending on your implementation model and personas involved in this implementation, you might need to assign the full set of permissions to a single product profile or share permissions between the app developer and the **Adobe Campaign** administrator. 
+>Push configuration must be performed by an expert user. Depending on your implementation model and the personas involved, you might need to assign the full set of permissions to a single product profile. Alternatively, share the permissions between the app developer and the **Adobe Campaign** administrator. 
 
 To assign **Property** and **Company** rights, follow the steps below:
 
@@ -178,7 +178,7 @@ Once created, open the new tag property and create a library. To do this:
 
 ## Configure your mobile services in Campaign {#push-service}
 
-Once your mobile app has been set up in [!DNL Adobe Experience Platform Data Collection], you need to create two services (one for iOS devices, one for Android devices) to be able to send push notifications from **[!DNL Adobe Campaign]**.
+Once your mobile app has been set up in [!DNL Adobe Experience Platform Data Collection], create two services: one for iOS devices and one for Android devices. These services let you send push notifications from **[!DNL Adobe Campaign]**.
 
 Push notifications are sent to your app users through a dedicated service. When users install your app, they subscribe to this service: Adobe Campaign relies on this service to target only the subscribers of your app. In this service, you need to add your iOS and Android apps to send on iOS and Android devices.
 
@@ -186,13 +186,13 @@ To create a service to send push notifications, follow the steps below:
 
 1. Browse to **[!UICONTROL Profiles and Targets > Services and Subscriptions]** tab, and click **[!UICONTROL Create]**.
 
-   ![](assets/new-service-push.png){width="800"}
+   ![New service dialog with the Mobile application type and the Subscriber applications target mapping](assets/new-service-push.png){width="800"}
 
 1. Enter a **[!UICONTROL Label]** and an **[!UICONTROL Internal name]**, and select a **[!UICONTROL Mobile application]** type.
 
    >[!NOTE]
    >
-   >The default **[!UICONTROL Subscriber applications (nms:appSubscriptionRcp)]** target mapping is linked to the recipients table. If you want to use a different target mapping, you need to create a new target mapping and enter it in the **[!UICONTROL Target mapping]** field of the service. Learn more about target mappings in [this page](../audiences/target-mappings.md).
+   >The default **[!UICONTROL Subscriber applications (nms:appSubscriptionRcp)]** target mapping is linked to the recipients table. If you want to use a different target mapping, you need to create a new target mapping and enter it in the **[!UICONTROL Target mapping]** field of the service. Learn more about target mappings in [Work with target mappings](../audiences/target-mappings.md).
 
 1. Then use the **[!UICONTROL Add]** icon on the right to define the mobile applications that use this service.
 
@@ -204,18 +204,18 @@ To create an app for iOS devices, follow these steps:
 
 1. Select **[!UICONTROL Create an iOS application]** and click **[!UICONTROL Next]**.
 
-   ![](assets/new-ios-app.png){width="600"}
+   ![Mobile application creation wizard with Create an iOS application selected and the Next button](assets/new-ios-app.png){width="600"}
 
 1. Enter the name of your app in the **[!UICONTROL Label]** field.
 1. (optional) You can enrich a push message content with some **[!UICONTROL Application variables]**. These are fully customizable and a part of the message payload sent to the mobile device.
 
    In the example below, the **mediaURl** and **mediaExt** variables are added to create rich push notifications and then provide the application with the image to display within the notification.
 
-   ![](assets/ios-app-parameters.png){width="600"}
+   ![General parameters step of the iOS app wizard with mediaURL and mediaExt listed as application variables](assets/ios-app-parameters.png){width="600"}
 
 1. Browse to the **[!UICONTROL Subscription parameters]** tab to define the mapping with an extension of the **[!UICONTROL Subscriber applications (nms:appsubscriptionRcp)]** schema.
 
-1. Browse to the **[!UICONTROL Sounds]** tab to define a sound to play. Click **[!UICONTROL Add]** and fill **[!UICONTROL Internal name]** field which must contain the name of the file embedded in the application or the name of the system sound.
+1. Browse to the **[!UICONTROL Sounds]** tab to define a sound to play. Click **[!UICONTROL Add]** and fill in the **[!UICONTROL Internal name]** field which must contain the name of the file embedded in the application or the name of the system sound.
 
 1. Click **[!UICONTROL Next]** to start configuring the development application.
 
@@ -254,7 +254,7 @@ To create an app for Android devices, follow these steps:
 
 1. Select **[!UICONTROL Create an Android application]** and click **[!UICONTROL Next]**.
 
-   ![](assets/new-android-app.png){width="600"}
+   ![Mobile application creation wizard with Create an Android application selected and the Next button](assets/new-android-app.png){width="600"}
 
 1. Enter the name of your app in the **[!UICONTROL Label]** field.
 1. The integration key is specific to each application. It links the mobile application to Adobe Campaign.
@@ -270,7 +270,7 @@ To create an app for Android devices, follow these steps:
     >
 
 1. Select the icon from the **[!UICONTROL Application icon]** field to personalize mobile application in your service.
-1. Select **HTTP v1** in  **[!UICONTROL API version]** drop-down list. 
+1. Select **HTTP v1** in the **[!UICONTROL API version]** drop-down list. 
 1. Click **[!UICONTROL Load project json file to extract project details...]** link to load your JSON key file. For more information on how to extract your JSON file, refer to [Google Firebase documentation](https://firebase.google.com/docs/admin/setup#initialize-sdk){target="_blank"}.
 
    You can also enter manually the following details:

@@ -41,13 +41,13 @@ In Adobe Campaign, for fields which express a duration (e.g. validity period of 
 
 You can add folders to Campaign Explorer, create views and assign permissions.
 
-Learn how to manage folders and views in [this page](../audiences/folders-and-views.md)
+Learn how to manage folders and views in [Folders and views](../audiences/folders-and-views.md)
 
 ## Manage and customize lists {#customize-lists}
 
 In Campaign Client Console, data is displayed in lists. You can adapt these lists to your needs. For example, you can add columns, filter data, count records, save and share your settings.
 
-In addition, you can create and save filters.  Learn more about filters in [this page](../audiences/create-filters.md).
+In addition, you can create and save filters.  Learn more about filters in [Work with filters in Adobe Campaign](../audiences/create-filters.md).
 
 ### Number of records {#number-of-records}
 
@@ -82,7 +82,7 @@ The column is added to the right of the existing columns.
 
 You can also use the list configuration screen to add and remove columns:
 
-1. From a list of records, click **[!UICONTROL Configure list]** icon on the lower right section.
+1. From a list of records, click the **[!UICONTROL Configure list]** icon in the lower right section.
 1. Double-click the fields to be added in the **[!UICONTROL Available fields]** list: they are added to the **[!UICONTROL Output columns]** list. 
 
     ![List configuration screen](assets/list-config-screen.png)
@@ -103,7 +103,7 @@ If you need to remove a column, select it and click the **Trash** icon.
 
 You can use the **[!UICONTROL Distribution of values]** icon to view the repartition of values for the selected field in the current folder.
 
-![](assets/value-distribution.png)
+![Distribution of values dialog listing each Type with its Count and Percentage for the Services and Subscriptions folder](assets/value-distribution.png)
 
 
 ### Create a new column {#create-a-new-column}
@@ -112,7 +112,7 @@ You can create new columns to display additional fields in the list.
 
 To create a column, follow these steps:
 
-1. From a list of records, click **[!UICONTROL Configure list]** icon on the lower right section.
+1. From a list of records, click the **[!UICONTROL Configure list]** icon in the lower right section.
 1. Click the **[!UICONTROL Add]** icon to display a new field in the list.
 1. Configure the field to add in the column.
 
@@ -141,7 +141,7 @@ To save a list configuration so that it can be reused, follow the steps below:
 1. Click **[!UICONTROL Advanced settings]** and then specify a name in the **[!UICONTROL Configuration]** field. 
 1. Click **[!UICONTROL OK]** and then click **[!UICONTROL Save]**.
 
-You can then apply this configuration to another folder of the same type. Learn more about folders in [this page](../audiences/folders-and-views.md).
+You can then apply this configuration to another folder of the same type. Learn more about folders in [Folders and views](../audiences/folders-and-views.md).
 
 ### Export a list {#exporting-a-list}
 

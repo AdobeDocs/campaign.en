@@ -62,7 +62,7 @@ To implement Campaign staging mechanism on a specific table, follow the steps be
 
 1. Create a sample custom schema on Campaign Cloud database. No staging enabled at this step.
 
-    ```
+    ```xml
     <srcSchema _cs="Sample Table (dem)" created="YYYY-DD-MM"
             entitySchema="xtk:srcSchema" img="xtk:schema.png" label="Sample Table"
             lastModified="YYYY-DD-MM HH:MM:SS.TZ" mappingType="sql" md5="XXX"
@@ -75,13 +75,13 @@ To implement Campaign staging mechanism on a specific table, follow the steps be
     </srcSchema>
     ```
 
-    Learn more about custom schema creation in [this page](../dev/create-schema.md).
+    Learn more about custom schema creation in [Create a new schema in Campaign](../dev/create-schema.md).
 
 1. Save and update the database structure.  [Learn more](../dev/update-database-structure.md)
 
 1. Enable the staging mechanism in the schema definition by adding the **autoStg="true"** parameter.
 
-    ```
+    ```xml
     <srcSchema _cs="Sample Table (dem)" "YYYY-DD-MM"
             entitySchema="xtk:srcSchema" img="xtk:schema.png" label="Sample Table"
             lastModified="YYYY-DD-MM HH:MM:SS.TZ" mappingType="sql" md5="XXX"
@@ -96,6 +96,6 @@ To implement Campaign staging mechanism on a specific table, follow the steps be
 
 1. Save the modification. A new staging schema is available, which is a local copy of the initial schema.
 
-    ![](assets/staging-mechanism.png)
+    ![XML source of the generated staging schema dem:sampleTableStg for Sample Table (Staging), a local copy of the initial schema](assets/staging-mechanism.png)
 
 1. Update the database structure. The staging table will be created on Campaign local database.

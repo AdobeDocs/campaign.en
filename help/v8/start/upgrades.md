@@ -39,7 +39,7 @@ As a Managed Cloud Services user:
 
 * Your Campaign server instance is upgraded by Adobe with every new version, automatically and without requiring any action on your part.
 * Your Adobe representative contacts you ahead of an upgrade that affects your environment.
-* **Your client console is the one component you are responsible for keeping current.** It must be upgraded to the same version as your Campaign server. Learn how to upgrade your client console in [this page](../start/connect.md#upgrade-ac-console).
+* **Your client console is the one component you are responsible for keeping current.** It must be upgraded to the same version as your Campaign server. Learn how to upgrade your client console in [Upgrade your Client Console](../start/connect.md#upgrade-ac-console).
 
 In addition, as a customer, ensure that you are using the latest supported versions of the systems listed in the [Compatibility matrix](compatibility-matrix.md).
 
@@ -59,7 +59,7 @@ These upgrades can be:
 
 Detailed information about each new version is available in the [Release notes](release-notes.md). Security-related fixes are called out within each release's notes. For more information about security notifications, see [Staying informed](#security-staying-informed).
 
-To ensure a stable configuration, Adobe recommends that you install **the exact same version** on all your Campaign servers. In addition, except mentioned otherwise in the [Release notes](release-notes.md), the client console must be on **the exact same version** as the server instance. Learn how to upgrade your client console [in this page](../start/connect.md#upgrade-ac-console).
+To ensure a stable configuration, Adobe recommends that you install **the exact same version** on all your Campaign servers. In addition, unless mentioned otherwise in the [Release notes](release-notes.md), the client console must be on **the exact same version** as the server instance. Learn how to upgrade your client console [in this page](../start/connect.md#upgrade-ac-console).
 
 ### Hotfixes {#hotflixes}
 
@@ -88,7 +88,7 @@ Note that, as a customer, you must also ensure that you are using the latest sup
 
 To check your Campaign version, access the **Help > About…** menu from the client console.
 
-![](assets/ac-version.png)
+![About dialog of the client console showing the client console and application server versions](assets/ac-version.png)
 
 You access the following information:
 

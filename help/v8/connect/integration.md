@@ -45,7 +45,7 @@ Campaign v8 can connect with the following Adobe solutions. Browse the links to 
 
 * Adobe Analytics. [Learn more](../connect/ac-aa.md)
 * Adobe Experience Cloud triggers. [Learn more](../connect/ac-triggers.md)
-* Adobe Experience Manager. [Learn more](../connect/ac-aem.md)
+* Adobe Experience Manager, including Adobe Experience Manager as a Cloud Service assets and templates in the Campaign Web user interface. [Learn more](../connect/ac-aem.md)
 * Adobe Experience Platform. [Learn more](../connect/ac-aep.md)
 * Adobe Journey Optimizer. [Learn more](../connect/ac-ajo.md)    
 * Adobe Target. [Learn more](../connect/ac-at.md)
@@ -53,9 +53,9 @@ Campaign v8 can connect with the following Adobe solutions. Browse the links to 
 
 You can also combine your **audiences** and **assets** across [!DNL CX Enterprise] solutions with Asset sharing and Audience sharing capabilities.
 
-Learn more about **Audience sharing** between Campaign and [!DNL CX Enterprise] solutions in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/audience-sharing/sharing-audiences-with-adobe-experience-cloud.html#integrating-with-adobe-experience-cloud){target="_blank"}.
+Learn more about **Audience sharing** between Campaign and [!DNL CX Enterprise] solutions in [Share audiences with Adobe CX Enterprise solutions](../start/shared-audiences.md).
 
-Learn more about **Asset sharing** between Campaign and [!DNL CX Enterprise] solutions in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html#integrating-with-adobe-experience-cloud){target="_blank"}.
+Learn more about **Asset sharing** between Campaign and [!DNL CX Enterprise] solutions in [Share assets with Adobe CX Enterprise](../integrations/sharing-assets-with-adobe-experience-cloud.md).
 
 >[!NOTE]
 >
@@ -69,13 +69,13 @@ You can connect your Adobe Campaign platform to your **CRM third-party systems**
 Activate your CRM data on cross-channel communication: learn how to pass on contacts from your CRM system to Adobe Campaign, and share campaign data back from Adobe Campaign to your CRM system.
 CRM connectors enable quick and easy data integration: Adobe Campaign provides a dedicated assistant for collecting and selecting from the tables available in the CRM. This guarantees two-directional synchronization to make sure data is up-to-date at all times throughout the systems.
 
-Learn how to integrate Campaign with Microsoft Dynamics 365 and Salesforce.com in [this page](crm.md)
+Learn how to integrate Campaign with Microsoft Dynamics 365 and Salesforce.com in [Work with Campaign and your CRM](crm.md).
 
 ## Connect third-parties with Federated Data Access{#gs-fda}
 
 Use the FDA Connector (Federated Data Access) to connect Campaign to one or more **external databases** and process information stored into them without affecting your Campaign Cloud Database data.
 
-Learn more in [this page](fda.md)
+Learn more in [Work with Campaign and External databases (FDA)](fda.md).
 
 ## Work with social media{#gs-social}
 
@@ -87,6 +87,6 @@ You can:
 * Post on your X account
 * Collect new contacts
 
-Learn how to set up and use X integration in [this page](../connect/ac-tw.md).
+Learn how to set up and use X integration in [Work with Campaign and X (Twitter)](../connect/ac-tw.md).
 
-Learn how to create X posts and send direct messages to your followers in [this page](../send/twitter.md).
+Learn how to create X posts and send direct messages to your followers in [Post messages on X (Twitter) with Adobe Campaign](../send/twitter.md).

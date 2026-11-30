@@ -28,11 +28,11 @@ role_v2:
 
 ## Email formats for Japanese mobiles {#email-formats-for-japanese-mobiles}
 
-Adobe Campaign manages three specific Japanese formats for email on mobiles: **Deco-mail** (DoCoMo mobiles), **Decore Mail** (Softbank mobiles) and **Decoration Mail** (KDDI AU mobiles). These formats impose particular coding, structure, and size constraints. Learn more about limitations and recommendations in [this section](#limitations-and-recommendations).
+Adobe Campaign manages three specific Japanese formats for email on mobiles: **Deco-mail** (DoCoMo mobiles), **Decore Mail** (Softbank mobiles) and **Decoration Mail** (KDDI AU mobiles). These formats impose particular coding, structure, and size constraints. Learn more about limitations and recommendations in [Limitations and recommendations](#limitations-and-recommendations).
 
 In order for the recipient to correctly receive messages in one of these formats, we recommend selecting **[!UICONTROL Deco-mail (DoCoMo)]**, **[!UICONTROL Decore Mail (Softbank)]** or **[!UICONTROL Decoration Mail (KDDI AU)]** in the corresponding profile:
 
-![](assets/deco-mail_03.png)
+![Recipient General tab with the Email format list open: Unknown, Text, HTML, Deco-mail, Decoration Mail, Decore Mail](assets/deco-mail_03.png)
 
 However, if you leave the **[!UICONTROL Email format]** option as **[!UICONTROL Unknown]**, **[!UICONTROL HTML]** or **[!UICONTROL Text]**, Adobe Campaign will automatically detect (when sending the email) the Japanese format to use so that the message is correctly displayed.
 
@@ -69,7 +69,7 @@ In the **[!UICONTROL Preview]** tab of the content editing window, clicking **[!
 * Check that the number of images in the message does not exceed the limit imposed by the format (20 images)
 * Check the total message size (less than 100kB)
 
-  ![](assets/deco-mail_06.png)
+  ![Preview results window with the Deco-mail diagnostic tab listing warnings for unsupported tags and the 100 kB size limit](assets/deco-mail_06.png)
 
 ### Run typology rule {#running-typology-rule}
 
@@ -87,14 +87,14 @@ You can send proofs to test your delivery. When you send the proof, if you are u
 
 For example, you can replace a profile's address by test@softbank.ne.jp if the email format for this profile was defined beforehand on **[!UICONTROL Decore Mail (Softbank)]**.
 
-![](assets/deco-mail_05.png)
+![Send a proof dialog in Substitution of the address mode with a softbank.ne.jp test address mapped to a profile](assets/deco-mail_05.png)
 
 ## Send messages {#sending-messages}
 
 To send an email to recipients with Japanese email formats with Campaign, two options are possible:
 
-* Create two deliveries: one only for Japanese recipients and another for other recipients - refer to [this section](#designing-a-specific-delivery-for-japanese-formats).
-* Create a single delivery and Adobe Campaign will automatically detect the format to use - refer to [this section](#designing-a-delivery-for-all-formats).
+* Create two deliveries: one only for Japanese recipients and another for other recipients - refer to [Design a specific delivery for Japanese formats](#designing-a-specific-delivery-for-japanese-formats).
+* Create a single delivery and Adobe Campaign will automatically detect the format to use - refer to [Design a delivery for all formats](#designing-a-delivery-for-all-formats).
 
 ### Design a specific delivery for Japanese formats {#designing-a-specific-delivery-for-japanese-formats}
 
@@ -102,9 +102,9 @@ You can create a workflow that contains two deliveries: one to be read on a Japa
 
 To do this, use the **[!UICONTROL Split]** activity in your workflow and define the Japanese email formats (Deco-mail, Decoration Mail and Decore Mail) as filtering conditions.
 
-![](assets/deco-mail_08.png)
+![Filter dialog with three Email format conditions combined by Or: Deco-mail, Decoration Mail and Decore Mail](assets/deco-mail_08.png)
 
-![](assets/deco-mail_07.png)
+![Workflow: Query, Deduplication, then a split by email format to a Japanese mobiles delivery and a standard delivery](assets/deco-mail_07.png)
 
 ### Design a delivery for all formats {#designing-a-delivery-for-all-formats}
 
@@ -114,4 +114,4 @@ The message content will display correctly for the users on Japanese mobiles, ju
 
 >[!IMPORTANT]
 >
->Make sure to respect the special features associated with each Japanese email format (Deco-mail, Decoration Mail, and Decore Mail). For more information on limitations, refer to [this section](#limitations-and-recommendations).
+>Make sure to respect the special features associated with each Japanese email format (Deco-mail, Decoration Mail, and Decore Mail). For more information on limitations, refer to [Limitations and recommendations](#limitations-and-recommendations).

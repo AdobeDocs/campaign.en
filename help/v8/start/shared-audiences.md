@@ -28,15 +28,17 @@ level_v2:
 # Share audiences with [!DNL Adobe CX Enterprise] solutions{#shared-audiences}
 
 
-Option 1: AEP Sources and Destinations
+>[!CAUTION]
+>
+>To share audiences with Adobe CX Enterprise solutions, you need to implement the Adobe Identity Management System (IMS). [Learn more about connecting with an Adobe ID](connect.md).
 
-Option 2: Adobe People/AAM
+With Adobe Campaign, you can share audiences and segments with Adobe CX Enterprise services. Two options are available:
 
-You can integrate **Adobe Campaign** with **People core service** or Adobe Audience Manager. You will then be able to:
+* **Option 1: Adobe Experience Platform Sources and Destinations.** Send Adobe Experience Platform segment data to Adobe Campaign. To implement this integration, you need to connect your Real-Time Customer Data Platform (RTCDP) to Campaign. [Learn more in this section](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html){target="_blank"}
+* **Option 2: Adobe People core service or Adobe Audience Manager.** Integrate **Adobe Campaign** with **People core service** or Adobe Audience Manager. You will then be able to:
 
-* Import shared audiences/segments from different [!DNL CX Enterprise] solutions into Adobe Campaign. Audiences can be imported via lists in Adobe Campaign.
-
-* Export lists in the form of [!DNL CX Enterprise] shared audiences. These audiences can be used in the different [!DNL CX Enterprise] solutions that you use. Audiences can be exported after targeting in a workflow, using a dedicated **[!UICONTROL Update shared audience]** activity.
+    * Import shared audiences/segments from different [!DNL CX Enterprise] solutions into Adobe Campaign. Audiences can be imported via lists in Adobe Campaign.
+    * Export lists in the form of [!DNL CX Enterprise] shared audiences. These audiences can be used in the different [!DNL CX Enterprise] solutions that you use. Audiences can be exported after targeting in a workflow, using a dedicated **[!UICONTROL Update shared audience]** activity.
 
 This integration supports two types of Adobe Experience Cloud IDs:
 

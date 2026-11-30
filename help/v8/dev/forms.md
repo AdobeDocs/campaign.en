@@ -47,15 +47,15 @@ The identification key of a form is a string made up of the namespace and the na
 
 Create and configure input forms from the **[!UICONTROL Administration] > [!UICONTROL Configuration] > [!UICONTROL Input forms]** folder of the Client Console:
 
-![](assets/form_arbo.png)
+![Explorer tree under Configuration with the Input forms folder selected](assets/form_arbo.png)
 
 The editing zone lets you enter the XML content of the input form:
 
-![](assets/form_edit.png)
+![Input form editor Edit tab showing the XML of the Recipient (cus) form with birthDate, gender and email inputs](assets/form_edit.png)
 
 The preview generates a display of the input form:
 
-![](assets/form_preview.png)
+![Preview tab of the Recipient (cus) form showing Date of birth, Gender and Email fields](assets/form_preview.png)
 
 ## Form structure
 
@@ -63,7 +63,7 @@ The description of a form is a structured XML document that observes the grammar
 
 The XML document of the input form must contain the `<form>` root element with the  **name** and  **namespace** attributes to populate the form name and namespace.
 
-```
+```xml
 <form name="form_name" namespace="name_space">
 ...
 </form>
@@ -71,7 +71,7 @@ The XML document of the input form must contain the `<form>` root element with t
 
 By default, a form is associated with the data schema with the same name and namespace. To associate a form with a different name, set the **entity-schema** attribute of the `<form>` element to the name of the schema key. To illustrate the structure of an input form, let us describe an interface using the "cus:recipient" example schema:
 
-```
+```xml
 <srcSchema name="recipient" namespace="cus">
   <enumeration name="gender" basetype="byte">    
     <value name="unknown" label="Not specified" value="0"/>    
@@ -89,9 +89,9 @@ By default, a form is associated with the data schema with the same name and nam
 
 The input form based on the example schema:
 
-![](assets/do-not-localize/form_exemple1.png)
+![Input form rendering Gender, Birth date and Email as three stacked fields](assets/do-not-localize/form_exemple1.png)
 
-```
+```xml
 <form name="recipient" namespace="cus">
   <input xpath="@gender"/>
   <input xpath="@birthDate"/>
@@ -118,9 +118,9 @@ The layout of the controls looks like the layout used in HTML tables, with the p
 
 To display the controls of the above example in two columns:
 
-![](assets/do-not-localize/form_exemple2.png)
+![Input form with Gender and Birth date side by side in two columns and Email below](assets/do-not-localize/form_exemple2.png)
 
-```
+```xml
 <form name="recipient" namespace="cus">
   <container colcount="2">
     <input xpath="@gender"/>
@@ -134,9 +134,9 @@ The **`<container>`** element with the **colcount** attribute lets you force the
 
 The **colspan** attribute on a control extends the control by the number of columns entered in its value:
 
-![](assets/do-not-localize/form_exemple3.png)
+![Two-column input form with the Email field extended across both columns](assets/do-not-localize/form_exemple3.png)
 
-```
+```xml
 <form name="recipient" namespace="cus">
   <container colcount="2">
     <input xpath="@gender"/>
@@ -148,9 +148,9 @@ The **colspan** attribute on a control extends the control by the number of colu
 
 By populating the **type="frame"** attribute, the container adds a frame around the child controls with the label contained in the **label** attribute:
 
-![](assets/do-not-localize/form_exemple4.png)
+![Two-column input form with Gender, Birth date and a full-width Email field, without a visible frame](assets/do-not-localize/form_exemple4.png)
 
-```
+```xml
 <form name="recipient" namespace="cus">
   <container colcount="2" type="frame" label="General">
     <input xpath="@gender"/>
@@ -162,9 +162,9 @@ By populating the **type="frame"** attribute, the container adds a frame around 
 
 A **`<static>`** element can be used to format the input form:
 
-![](assets/do-not-localize/form_exemple5.png)
+![Input form with Gender, Date and Email fields and a static help text line below them](assets/do-not-localize/form_exemple5.png)
 
-```
+```xml
 <form name="recipient" namespace="cus">
   <static type="separator" colspan="2" label="General"/>
   <input xpath="@gender"/>
@@ -186,7 +186,7 @@ The **xpath** attribute on a `<container>` lets you simplify the referencing of 
 
 Example of a container without "xpath":
 
-```
+```xml
 <container colcount="2">
   <input xpath="location/@zipCode"/>
   <input xpath="location/@city"/>
@@ -195,7 +195,7 @@ Example of a container without "xpath":
 
 Example with the addition of "xpath" to the element called "location":
 
-```
+```xml
 <container colcount="2" xpath="location">
   <input xpath="@zipCode"/>
   <input xpath="@city"/>
@@ -208,9 +208,9 @@ Containers are used to construct complex controls using a set of fields formatte
 
 Use a **notebook** container to format data in pages that are accessible from tabs.
 
-![](assets/do-not-localize/form_exemple6.png)
+![Input form with General and Location tabs above the Gender, Date and Email fields](assets/do-not-localize/form_exemple6.png)
 
-```
+```xml
 <container type="notebook">
   <container colcount="2" label="General">
     <input xpath="@gender"/>
@@ -227,7 +227,7 @@ The main container is defined by the **type="notebook"** attribute. Tabs are dec
 
 Add the **style="down"** attribute to force the vertical positioning of tab labels below the control. This attribute is optional. Default value is **"up"**.
 
-![](assets/do-not-localize/form_exemple7.png) 
+![Input form with the General and Location tab labels placed below the Gender, Date and Email fields](assets/do-not-localize/form_exemple7.png) 
 
 `<container style="down" type="notebook">  ... </container>`
 
@@ -235,9 +235,9 @@ Add the **style="down"** attribute to force the vertical positioning of tab labe
 
 Use this container to display a vertical icon bar that lets you select the pages to be displayed.
 
-![](assets/do-not-localize/form_exemple8.png)
+![Input form with a vertical icon bar offering General and Location pages beside the Gender, Date and Email fields](assets/do-not-localize/form_exemple8.png)
 
-```
+```xml
 <container type="iconbox">
   <container colcount="2" label="General" img="xtk:properties.png">
     <input xpath="@gender"/>
@@ -262,7 +262,7 @@ You can hide a set of controls via a dynamic condition.
 
 This example illustrates the visibility of controls on the value of the "Gender" field:
 
-```
+```xml
 <container type="visibleGroup" visibleIf="@gender=1">
   ...
 </container>
@@ -283,7 +283,7 @@ Examples of condition syntax:
 
 This container lets you enable or disable a set of data from a dynamic condition. Disabling a control prevents it from being edited. The following example illustrates the enabling of controls from the value of the "Gender" field:
 
-```
+```xml
 <container type="enabledGroup" enabledIf="@gender=1">
   ...
 </container>
@@ -298,15 +298,15 @@ An enabling container is defined by the **type="enabledGroup"** attribute. The *
 
 Remember that a link is declared in the data schema as follows:
 
-```
+```xml
 <element label="Company" name="company" target="cus:company" type="link"/>
 ```
 
 The edit control of the link in its input form is as follows:
 
-![](assets/do-not-localize/form_exemple9.png)
+![Company field showing a drop-down edit control for a link, with Adobe selected](assets/do-not-localize/form_exemple9.png)
 
-```
+```xml
 <input xpath="company"/>
 ```
 
@@ -320,7 +320,7 @@ The **[!UICONTROL Edit link]** (magnifier) icon launches the edit form of the li
 
 You can restrict the choice of target elements by adding the **`<sysfilter>`** element from the link definition in the input form:
 
-```
+```xml
 <input xpath="company">
   <sysFilter>
     <condition expr="[location/@city] =  'Newton"/>
@@ -330,7 +330,7 @@ You can restrict the choice of target elements by adding the **`<sysfilter>`** e
 
 You can also sort the list with the **`<orderby>`** element:
 
-```
+```xml
 <input xpath="company">
   <orderBy>
     <node expr="[location/@zipCode]"/>
@@ -358,7 +358,7 @@ The principle consists in displaying the list of linked elements with optimized 
 
 Example of a collection link in a schema:
 
-```
+```xml
 <element label="Events" name="rcpEvent" target="cus:event" type="link" unbound="true">
 ...
 </element>
@@ -366,7 +366,7 @@ Example of a collection link in a schema:
 
 The list in its input form:
 
-```
+```xml
  <input xpath="rcpEvent" type="linklist">
   <input xpath="@label"/>
   <input xpath="@date"/>
@@ -387,7 +387,7 @@ The **[!UICONTROL Detail]** button is automatically added when the **zoom="true"
 
 Filtering and sorting can be applied when the list is being loaded:
 
-```
+```xml
  <input xpath="rcpEvent" type="linklist">
   <input xpath="@label"/>
   <input xpath="@date"/>
@@ -408,7 +408,7 @@ Adding an element to the list should therefore let you complete a list from one 
 
 Example of a relationship table in a schema:
 
-```
+```xml
 <srcSchema name="subscription" namespace="cus">
   <element name="recipient" type="link" target="cus:recipient" label="Recipient"/>
   <element name="service" type="link" target="cus:service" label="Subscription service"/>
@@ -417,9 +417,9 @@ Example of a relationship table in a schema:
 
 For our example, we start with the input form of the "cus:recipient" schema. The list must display the associations with subscriptions to services and must allow you to add a subscription by selecting an existing service.
 
-![](assets/do-not-localize/form_exemple12.png)
+![Select the services dialog listing Black listed, MobApp, Newsletter and other services to add a subscription](assets/do-not-localize/form_exemple12.png)
 
-```
+```xml
 <input type="linklist" xpath="subscription" xpathChoiceTarget="service" xpathEditTarget="service" zoom="true">
   <input xpath="recipient"/>
   <input xpath="service"/>
@@ -453,7 +453,7 @@ These lists are used on XML mapped collection elements or on low-volume links.
 
 This control displays an editable column list with a toolbar containing Add and Delete buttons.
 
-```
+```xml
 <input xpath="rcpEvent" type="list">
   <input xpath="@label"/>
   <input xpath="@date"/>
@@ -470,7 +470,7 @@ The columns are declared in the child **`<input>`** tags of the list. Column lab
 
 The toolbar buttons can be aligned horizontally:
 
-```
+```xml
 <input nolabel="true" toolbarCaption="List of events" type="list" xpath="rcpEvent" zoom="true">
   <input xpath="@label"/>
   <input xpath="@date"/>
@@ -483,7 +483,7 @@ The **toolbarCaption** attribute forces the horizontal alignment of the toolbar 
 
 Insertion and editing of the data in a list can be entered in a separate edit form.
 
-```
+```xml
 <input nolabel="true" toolbarCaption="List of events" type="list" xpath="rcpEvent" zoom="true" zoomOnAdd="true">
   <input xpath="@label"/>
   <input xpath="@date"/>
@@ -518,9 +518,9 @@ To display a field and prevent it from being edited, use the **`<value>`** tag o
 
 Example on the "Gender" field:
 
-![](assets/do-not-localize/form_exemple16.png)
+![Gender field displayed as a drop-down with the value Male](assets/do-not-localize/form_exemple16.png)
 
-```
+```xml
 <value value="@gender"/>
 <input xpath="@gender" readOnly="true"/>
 
@@ -532,24 +532,24 @@ A radio button lets you choose from several options. The **`<input>`** tags are 
 
 Example on the "Gender" field:
 
-```
+```xml
 <input type="RadioButton" xpath="@gender" checkedValue="0" label="Choice 1"/>
 <input type="RadioButton" xpath="@gender" checkedValue="1" label="Choice 2"/>
 <input type="RadioButton" xpath="@gender" checkedValue="2" label="Choice 3"/>
 ```
 
-![](assets/do-not-localize/form_exemple17.png)
+![Gender field displayed as radio buttons Choice 1, Choice 2 and Choice 3, with Choice 1 selected](assets/do-not-localize/form_exemple17.png)
 
 ## Add a checkbox {#checkbox}
 
 A checkbox reflects a Boolean state (selected or not). By default, this control is used by "Boolean" (true/false) fields. A variable taking a default value of 0 or 1 can be associated with this button. This value can be overloaded via the **checkValue** attributes.
 
-```
+```xml
 <input xpath="@boolean1"/>
 <input xpath="@field1" type="checkbox" checkedValue="Y"/>
 ```
 
-![](assets/do-not-localize/form_exemple20.png)
+![Two unchecked check boxes labeled Boolean1 and field1](assets/do-not-localize/form_exemple20.png)
 
 ## Edit navigation hierarchy {#navigation-hierarchy-edit}
 
@@ -557,7 +557,7 @@ This control builds a tree on a set of fields to be edited.
 
 The controls to be edited are grouped in a **`<container>`** entered under the **`<input>`** tag of the tree control:
 
-```
+```xml
 <input nolabel="true" type="treeEdit">
   <container label="Text fields">
     <input xpath="@text1"/>
@@ -570,13 +570,13 @@ The controls to be edited are grouped in a **`<container>`** entered under the *
 </input>
 ```
 
-![](assets/do-not-localize/form_exemple18.png)
+![Tree edit control with Text fields and Boolean fields groups, listing text1 to text3 and Boolean1 to Boolean3](assets/do-not-localize/form_exemple18.png)
 
 ## Add an expression field {#expression-field}
 
 An expression field updates a field dynamically from an expression; the **`<input>`** tag is used with an **xpath** attribute to enter the path of the field to be updated and an **expr** attribute containing the update expression.
 
-```
+```xml
 <!-- Example: updating the boolean1 field from the value contained in the field with path /tmp/@flag -->
 <input expr="Iif([/tmp/@flag]=='On', true, false)" type="expr" xpath="@boolean1"/>
 <input expr="[/ignored/@action] == 'FCP'" type="expr" xpath="@launchFCP"/>
@@ -599,7 +599,7 @@ Examples of use of the `<set>` tag:
 
 The context of the form can be updated when initializing and closing the form via the **`<enter>`** and **`<leave>`** tags.
 
-```
+```xml
 <form name="recipient" namespace="cus">
   <enter>
     <set...
@@ -621,7 +621,7 @@ A macro-language can be used in form definition in order to perform conditional 
 
 The **`<if expr="<expression>" />`** tag executes the instructions specified under the tag if the expression is verified:
 
-```
+```xml
 <if expr="([/tmp/@test] == 'Test' or @lastName != 'Doe') and @boolean2 == true">
   <set xpath="@boolean1" expr="true"/>
 </if>
@@ -629,7 +629,7 @@ The **`<if expr="<expression>" />`** tag executes the instructions specified und
 
 The **`<check expr="<condition>" />`** tag combined with the **`<error>`** tag prevents validation of the form and displays an error message if the condition is not satisfied:
 
-```
+```xml
 <leave>
   <check expr="/tmp/@test != ''">
     <error>You must populate the 'Test' field!</error> 
@@ -643,7 +643,7 @@ An assistant guides you through a set of data entry steps in the form of pages. 
 
 To add an assistant, use the following type of structure:
 
-```
+```xml
 <form type="wizard" name="example" namespace="cus" img="nms:rcpgroup32.png" label="Wizard example" entity-schema="nms:recipient">
   <container title="Title of page 1" desc="Long description of page 1">
     <input xpath="@lastName"/>
@@ -667,7 +667,7 @@ SOAP method execution can be launched from a populated **`<leave>`** tag at the 
 
 The **`<soapcall>`** tag contains the call for the method with the following input parameters:
 
-```
+```xml
 <soapCall name="<name>" service="<schema>">
   <param type="<type>" exprIn="<xpath>"/>  
   ...
@@ -693,7 +693,7 @@ The **exprIn** attribute contains the location of the data to be passed as a par
 
 **Example**:
 
-```
+```xml
 <leave>
   <soapCall name="RegisterGroup" service="nms:recipient">         
     <param type="DOMElement" exprIn="/tmp/entityList"/>         

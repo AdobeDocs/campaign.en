@@ -62,11 +62,11 @@ If the Web tracking is activated, you can either have:
 * No banner.
 * Configure the banner manually on each page: check this option and select the banner in each page in the page properties.
 
-  ![](assets/pageproperties.png)
+  ![Page properties dialog header with the Enable outbound transitions option checked.](assets/pageproperties.png)
 
 * Automatically add the banner to all pages: select the banner directly in the Web application properties.
 
-  ![](assets/optoutconfig.png)
+  ![Web application Properties General tab with the Opt-out banner options: No banner, manual per page, or automatic.](assets/optoutconfig.png)
 
 >[!NOTE]
 >
@@ -74,7 +74,7 @@ If the Web tracking is activated, you can either have:
 
 The default banner has the following structure:
 
-```
+```xml
 
 <div onClick="NL.ClientWebTracking.closeOptOutBanner(this);" id="defaultOptOutBanner">
   <p>Please insert your message here
@@ -87,7 +87,7 @@ The default banner has the following structure:
 
 You must replace the **Please insert your message here** with the block containing your tracking information. This replacement should be executed in your new personalization block related to the Opt-out banner.
 
-The banner is delivered with a specific CSS. However, you can overwrite the styles when creating and configuring a webpage. Refer to [this page](content-editor-interface.md).
+The banner is delivered with a specific CSS. However, you can overwrite the styles when creating and configuring a webpage. Refer to [Content editor interface](content-editor-interface.md).
 
 ## Setting the opt-out cookie using API {#setting-the-opt-out-cookie-using-api}
 
@@ -134,7 +134,7 @@ If you have to write a JSSP, Server-Side APIs are available:
 
 JSSP example:
 
-```
+```html
 <%@ page import="/nl/core/shared/nl.js" %>
 <!doctype html>
 <%
