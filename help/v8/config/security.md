@@ -155,7 +155,7 @@ Here is the general flow for this use case:
 Adobe Campaign enables you to collect data, including personal and sensitive information. It is therefore essential that you receive and monitor consent from your recipients.
 
 * Always have recipients agree to receive communications. To do this, keep honoring opt-out requests as quickly as possible and verify consent through a double opt-in process. For more on this, see [Create a subscription form with double opt-in](../dev/web/use-cases-web-forms.md).
-* Do not import fraudulent lists and use seed addresses to check that your client file is not being used fraudulently. For more on this, see [About seed addresses](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/using-seed-addresses/about-seed-addresses){target=_blank}.
+* Do not import fraudulent lists and use seed addresses to check that your client file is not being used fraudulently. For more on this, see [Seed addresses](../configuration/seed-addresses.md).
 * Through consent and rights management, you can track your recipients' preferences as well as manage who within your organization can access which data. For more on this, see [Consent, Retention and Roles](#consent).
 * Facilitate and manage Privacy requests from your recipients. For more on this, see [Privacy requests](#privacy-requests).
 
@@ -210,7 +210,7 @@ Originally, Adobe Campaign offers important features that are essential to Priva
     * **Dynamic reporting**: 13 months
 
     Using standard workflow functionality, you can also set up retention periods for any custom table.
-* **Rights management**: Adobe Campaign provides you with the ability to manage the rights assigned to the various Campaign operators via different pre-built or custom roles. This allows you to manage who within your company can access, modify or export different types of data. For more on this, see [About access management](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/security-privacy/access-management){target=_blank}.
+* **Rights management**: Adobe Campaign provides you with the ability to manage the rights assigned to the various Campaign operators via different pre-built or custom roles. This allows you to manage who within your company can access, modify or export different types of data. For more on this, see [Get started with permissions](../start/gs-permissions.md).
 
 ![Subscription management: recipients opt in to the subscriptions you manage in Adobe Campaign.](assets/privacy-consent-management.png)
 
