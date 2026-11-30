@@ -1,6 +1,6 @@
 ---
-title: Get started with profiles
-description: Get started with profiles
+title: Use the import and export assistants
+description: Learn how to configure and run imports and exports of data in Campaign with the import and export assistants
 feature: Profiles, Data Management
 role: User
 level: Beginner
@@ -30,7 +30,9 @@ topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
 ---
-# Import data into Campaign {#ootb-profiles}
+# Use the import and export assistants {#ootb-profiles}
+
+This page is part of [Import and export data](../platform/import-and-export-data.md).
 
 Campaign helps you add contacts to the database. You can load a file, schedule and automate multiple contact updates, collect data on the Web, or enter profile information directly into the recipient table. 
 
@@ -51,7 +53,7 @@ Adobe Campaign lets you import data into the database from one or more files in 
 
 The import assistant lets you configure an import, define its options (such as data transformation), and launch execution. It is a series of screens whose content depends on the type of import (simple or multiple) and the operator's rights.
 
-The import assistant displays after creating a new import job.
+The import assistant displays after creating a new import job. For worked examples, see [Import examples](../platform/import-operations-samples.md).
 
 ![Jobs list with the Create menu showing New import and New export, and the File to import dialog of the import assistant.](assets/new-import.png) 
 
@@ -327,7 +329,7 @@ The last step of the assistant lets you launch data import. To do this, click th
 
 ![Data import execution screen with the Start button, execution logs, processed count and a 100 percent progress bar.](assets/s_ncs_user_import_wizard06_1.png)
 
-You can then monitor the execution of the import job (see [Monitor workflow execution](../../automation/workflow/monitor-workflow-execution.md)).
+You can then monitor the execution of the import job (see [Monitor jobs execution](../platform/monitoring-jobs-execution.md) and [Monitor workflow execution](../../automation/workflow/monitor-workflow-execution.md)).
 
 ## Export data
 
@@ -449,7 +451,7 @@ Click **[!UICONTROL Start]** to launch data export.
 
 ![Data export execution screen with the Start button, execution logs and a 100 percent progress bar.](assets/s_ncs_user_export_wizard08.png)
 
-You can then monitor the execution of the export job.
+You can then monitor the execution of the export job (see [Monitor jobs execution](../platform/monitoring-jobs-execution.md)).
 
 
 ## Collect profiles through web apps
@@ -462,6 +464,8 @@ Learn how to create web forms in [Get started with web forms](../dev/web/about-w
 
 **Related topics**
 
+* [Import and export best practices](../platform/import-export-best-practices.md)
+* [Compress and encrypt files](../platform/compress-encrypt-files.md)
 * [Create audiences](audiences.md)
 * [Deduplicate profiles](../../automation/workflow/deduplication-merge.md)
 * [Enrich profile data](../../automation/workflow/enrich-data.md)

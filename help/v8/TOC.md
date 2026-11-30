@@ -216,7 +216,14 @@ breadcrumb-title: Campaign v8 Documentation
     + [Work with the query editor](start/query-editor.md)
     + [Design queries](start/design-queries.md)
     + [Define filter conditions](start/filter-conditions.md)
-  + [Import data](start/import.md)
+  + Import and export {#import-export}
+    + [Import and export data](platform/import-and-export-data.md)
+    + [Use the import and export assistants](start/import.md)
+    + [Import examples](platform/import-operations-samples.md)
+    + [Monitor jobs execution](platform/monitoring-jobs-execution.md)
+    + [Compress and encrypt files](platform/compress-encrypt-files.md)
+    + [SFTP server best practices](platform/sftp-server-usage.md)
+    + [Import and export best practices](platform/import-export-best-practices.md)
 + Reporting & tracking {#analytics}
   + Message tracking {#tracking}
     + [Get started with tracking](send/tracking.md)

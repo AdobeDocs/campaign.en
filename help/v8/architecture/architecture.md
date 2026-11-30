@@ -47,7 +47,7 @@ Two types of environments are available:
 
 You can export and import packages from one environment to another.
 
-Learn more about packages in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/administration-basics/working-with-data-packages.html){target="_blank"}
+Learn more about packages in [Work with data packages](../dev/packages.md)
 
 ## Deployment models {#ac-deployment}
 
