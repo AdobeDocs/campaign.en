@@ -27,6 +27,7 @@ breadcrumb-title: Campaign v8 Documentation
 + Get started {#new}
   + [Get started with Adobe Campaign](start/get-started.md)
   + [Key capabilities](start/whats-new.md)
+  + [Work with AI](start/ai-features.md)
   + [Discover the user interface](start/campaign-ui.md)
   + [Connect to Campaign](start/connect.md)
   + [Components and processes](start/ac-components.md)
