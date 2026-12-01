@@ -5,6 +5,7 @@ feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
+hide: true
 exl-id: 8d7645bf-1896-4175-b42a-b9ee9a159cc9
 version: Campaign v8
 product_v2:
