@@ -44,7 +44,7 @@ You can access built-in reports from the Campaign home page, the dedicated repor
 
 A list of key reports is available on the home page and lets you access delivery data quickly. This list can be changed to suit your needs. You can also learn how to add your own reports to the **[!UICONTROL Reports]** tab. 
 
-For more information about these custom configurations, refer to this [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html){target="_blank"}.
+For more information about these custom configurations, refer to [Configure access to the report](configuring-access-to-the-report.md). Other possible actions on a report being edited are detailed in [Actions on reports](actions-on-reports.md).
 
 
 ## Access built-in reports {#access-ootb-reports}
@@ -73,6 +73,13 @@ The principle is the same for lists, services, offers, etc. as shown below:
 
 ![List dashboard with the Reports link highlighted to access the list reports.](assets/reporting-on-offer.png)
 
+
+## Data freshness and email delivery rates {#data-freshness}
+
+Delivery reports are based on the delivery logs and on counters, which are not refreshed at the same time:
+
+* The delivery logs are copied from the mid-sourcing instance to the marketing instance every hour, and the counters are updated every 10 minutes. The data displayed in a report can therefore be slightly delayed, depending on its source.
+* When email feedback is handled by the [Email Feedback Service (EFS)](../send/send.md#email-feedback-service), the **[!UICONTROL Success]** rate of an email delivery starts at 0% and can be hidden at first. It increases as the email service provider reports the status of the messages. A hard bounce does not change the rate immediately (the log is **Failed**), a temporary bounce does not change it either, and a successful retry increases it (the log is **Sent**).
 
 ## Reports on deliveries {#reports-on-deliveries}
 

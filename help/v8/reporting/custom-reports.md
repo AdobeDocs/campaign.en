@@ -31,13 +31,13 @@ To produce statistics on the data in your Campaign database, you can create repo
 
 >[!NOTE]
 >
->Custom reports are restricted to advanced users. Detailed creation and configuration steps are described in Adobe Campaign Classic v7 documentation.
+>Custom reports are restricted to advanced users. Detailed creation and configuration steps are described in the pages listed below.
 
 To create, publish and deliver an analysis report on your data, apply the following steps:
 
-1. Create a new report: refer to [Create a new report](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-new-report.html){target="_blank"},
-1. Collect the data to analyze: refer to [Collect data to analyze](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html){target="_blank"}, and [Use the context](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html){target="_blank"},
-1. Define the content of the report with the activities and their containers: refer to [Create a table](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-table.html){target="_blank"}, [Creating a chart](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html){target="_blank"} and [Element layout](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/element-layout.html){target="_blank"},
-1. Configure the display options: display type, shared reports: refer to [Define a conditional content](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/defining-a-conditional-content.html){target="_blank"} and [Configure access to the report](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html){target="_blank"},
-1. Publish the report (publication wizard): refer to [Publish the report](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html#publishing-the-report){target="_blank"},
-1. Convert the report: export, history, display in a browser: refer to [Actions on reports](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/actions-on-reports.html){target="_blank"}.
+1. Create a new report: refer to [Create a new report](creating-a-new-report.md),
+1. Collect the data to analyze: refer to [Collect data to analyze](collecting-data-to-analyze.md), and [Use the context](using-the-context.md),
+1. Define the content of the report with the activities and their containers: refer to [Create a table](creating-a-table.md), [Creating a chart](creating-a-chart.md) and [Element layout](element-layout.md),
+1. Configure the display options: display type, shared reports: refer to [Report display context](configuring-access-to-the-report.md#report-display-context), [Define a conditional content](defining-a-conditional-content.md) and [Configure access to the report](configuring-access-to-the-report.md),
+1. Publish the report (publication wizard): refer to [Publish the report](configuring-access-to-the-report.md#publishing-the-report),
+1. Convert the report: export, history, display in a browser: refer to [Actions on reports](actions-on-reports.md).

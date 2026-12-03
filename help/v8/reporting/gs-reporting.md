@@ -71,10 +71,10 @@ Adobe Campaign provides a set of reporting tools listed in this page.
 
     ![Descriptive analysis wizard Table configuration with the Variable definition dialog opened from Add](assets/desc-analysis-report.png)
 
-    Campaign Descriptive analysis reporting is presented in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html){target="_blank"}.
+    Campaign Descriptive analysis reporting is presented in [this section](about-descriptive-analysis.md).
 
 * **Custom reports** 
 
     Use Adobe Campaign to create reports on the data in the database. Once these have been created, make them accessible in the appropriate contexts.
 
-    Steps to create a report are detailed in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign.html){target="_blank"}. Personalized report creation is reserved to advanced users.
+    Steps to create a report are detailed in [Key steps to create a custom report](custom-reports.md). Personalized report creation is reserved to advanced users.

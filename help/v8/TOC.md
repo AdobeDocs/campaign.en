@@ -237,6 +237,7 @@ breadcrumb-title: Campaign v8 Documentation
   + [Audit trail](reporting/audit-trail.md)
   + Work with reports{#reports}
     + [Get started with reports](reporting/gs-reporting.md)
+    + [Best practices for reporting](reporting/best-practices.md)
     + Create cubes{#cubes}
       + [Get started with cubes](reporting/gs-cubes.md)
       + [Create a cube](reporting/cube-indicators.md)
@@ -248,6 +249,23 @@ breadcrumb-title: Campaign v8 Documentation
       + [Delivery reports](reporting/delivery-reports.md)
       + [Built-in metrics calculation](reporting/metrics-calculation.md)
     + [Custom reports](reporting/custom-reports.md)
+    + Analyze populations {#analyzing-populations}
+      + [What is descriptive analysis](reporting/about-descriptive-analysis.md)
+      + [Create your first descriptive analysis report](reporting/using-the-descriptive-analysis-wizard.md)
+      + [Manage and configure your analysis report](reporting/processing-a-report.md)
+      + [Analysis reporting use cases](reporting/use-cases.md)
+    + Create new reports {#creating-new-reports}
+      + [Create a new report](reporting/creating-a-new-report.md)
+      + [Collect data to analyze](reporting/collecting-data-to-analyze.md)
+      + [Use the context](reporting/using-the-context.md)
+      + [Create a table](reporting/creating-a-table.md)
+      + [Create a chart](reporting/creating-a-chart.md)
+      + [Element layout](reporting/element-layout.md)
+      + [Define a conditional content](reporting/defining-a-conditional-content.md)
+      + [Advanced capabilities](reporting/advanced-functionalities.md)
+      + [Properties of the report](reporting/properties-of-the-report.md)
+      + [Configure access to the report](reporting/configuring-access-to-the-report.md)
+      + [Actions on reports](reporting/actions-on-reports.md)
 + Integrations {#connect}
   + [Connect Campaign with other solutions](connect/integration.md)
   + Campaign + Experience Platform {#ac-aep}
