@@ -99,7 +99,7 @@ Answers to a survey can be exported in an external file to be processed later. T
 
    To export report data, click the **[!UICONTROL Export]** button and choose the export format.
 
-   For more on exporting report data, refer to [this section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign){target="_blank"}.
+   For more on exporting report data, refer to [Export a report](../../reporting/actions-on-reports.md#exporting-a-report).
 
 1. Exporting answers
 

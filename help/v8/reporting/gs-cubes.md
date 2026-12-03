@@ -37,6 +37,11 @@ You can extend the database exploration and analysis capacities while making it 
 
 Cubes are used for generating certain built-in reports, including [delivery reports](delivery-reports.md) (delivery tracking, clicks, opens, etc.). 
 
+>[!NOTE]
+>
+>Depending on your data topology (FDA or FFDA), a cube can be stored in Snowflake, which can improve the performance of analytical queries. A single cube cannot combine data from the local database and from Snowflake.
+
+
 Once they have been created and configured, cubes are used in report query boxes and Web applications. They can be used and manipulated within pivot tables.
 
 Use the Campaign Marketing Analytics module to:

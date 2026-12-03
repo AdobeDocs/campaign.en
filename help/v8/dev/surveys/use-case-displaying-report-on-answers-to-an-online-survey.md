@@ -89,7 +89,7 @@ To collect the answers to the survey, apply the following steps:
 
 ## Step 2 - Creating the cube, its measures and its indicators {#step-2---creating-the-cube--its-measures-and-its-indicators}
 
-You may then create the cube and configure its measures: they will be used to create the indicators that will be shown in the report. For more on creating and configuring cubes, refer to [About cubes](https://experienceleague.adobe.com/en/docs/campaign-classic/using/reporting/ac-cubes){target="_blank"}.
+You may then create the cube and configure its measures: they will be used to create the indicators that will be shown in the report. For more on creating and configuring cubes, refer to [Get started with cubes](../../reporting/gs-cubes.md).
 
 In this example, the cube is based on the data in the list fed by the workflow created previously.
 
