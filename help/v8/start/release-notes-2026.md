@@ -28,7 +28,7 @@ topic_v2:
 ---
 # 2026 release notes {#2026-rn}
 
-This page lists new capabilities, improvements, and fixes coming with **2026 Campaign v8 Releases**. For the latest release, refer to [this page](release-notes.md).
+This page lists new capabilities, improvements, and fixes coming with **2026 Campaign v8 Releases**. For the latest release, refer to [this page](release-notes.md). 
 
 For any new implementation or upgrade to an existing environment, install [the latest release](release-notes.md). 
 
