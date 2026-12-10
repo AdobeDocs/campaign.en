@@ -30,7 +30,7 @@ topic_v2:
 
 This page lists new capabilities, improvements, and fixes coming with **2026 Campaign v8 Releases**. For the latest release, refer to [this page](release-notes.md).
 
-For any new implementation or upgrade to an existing environment, install [the latest release](release-notes.md).
+For any new implementation or upgrade to an existing environment, install [the latest release](release-notes.md). 
 
 ## Release 8.9.4 {#release-8-9-4}
 
