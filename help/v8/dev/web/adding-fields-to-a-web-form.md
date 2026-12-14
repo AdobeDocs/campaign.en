@@ -328,7 +328,7 @@ Indicate the label for the checkbox and select the information service concerned
 
 >[!NOTE]
 >
->Information services are detailed in [this page](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
+>Information services are detailed in [this page](../../delivery/managing-subscriptions.md).
 
 The user subscribes to the service by checking the relevant option.
 

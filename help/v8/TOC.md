@@ -89,6 +89,23 @@ breadcrumb-title: Campaign v8 Documentation
     + [Personalized coupons](send/personalized-coupons.md)
     + [Generate personalized PDF documents](send/generating-personalized-pdf-documents.md)
     + [Customize the emoticon list](send/customizing-emoticon-list.md)
+    + {hide-from-toc} [Pre-processing instructions](delivery/pre-processing-instructions.md)
+  + Use seed addresses {#using-seed-addresses}
+    + [Use case: select seed addresses on criteria](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [Use case: configure the field substitution](delivery/use-case-configuring-the-field-substitution.md)
+  + A/B testing {#a-b-testing}
+    + [Get started with A/B testing](delivery/get-started-a-b-testing.md)
+    + [Configure A/B testing](delivery/configuring-a-b-testing.md)
+    + Use case {#use-case}
+      + [About this use case](delivery/a-b-testing-use-case.md)
+      + [Create a targeting workflow](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [Configure population samples](delivery/a-b-testing-uc-population-samples.md)
+      + [Create the delivery templates](delivery/a-b-testing-uc-delivery-templates.md)
+      + [Configure the deliveries](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [Create the script](delivery/a-b-testing-uc-script.md)
+      + [Define the final delivery](delivery/a-b-testing-uc-final-delivery.md)
+      + [Start the workflow](delivery/a-b-testing-uc-start-workflow.md)
+      + [Analyze the result](delivery/a-b-testing-uc-analyzing.md)
   + Validate & send your delivery {#validate}
     + [Preview and proofs](send/preview-and-proof.md)
     + [Delivery analysis](send/delivery-analysis.md)
@@ -112,6 +129,20 @@ breadcrumb-title: Campaign v8 Documentation
       + [Collect and process events](send/event-processing.md)
       + [Understand event description](send/event-description.md)
       + [Send and monitor messages](send/delivery-execution.md)
+  + Services and subscriptions {#subscriptions-and-referrals}
+    + [Manage subscriptions](delivery/managing-subscriptions.md)
+    + [Viral and social marketing](delivery/viral-and-social-marketing.md)
+  + Content management module {#content-management}
+    + [About content management](delivery/about-content-management.md)
+    + [Content manager resources and principles](delivery/content-manager-resources-and-principles.md)
+    + [Use case: creating content management](delivery/use-case-creating-content-management.md)
+    + [Data schemas](delivery/data-schemas.md)
+    + [Input forms](delivery/input-forms.md)
+    + [Formatting](delivery/formatting.md)
+    + [Publication templates](delivery/publication-templates.md)
+    + [Use a content template](delivery/using-a-content-template.md)
+    + [Enrich content](delivery/enriching-content.md)
+    + [Automate via workflows](delivery/automating-via-workflows.md)
 + Profiles & audiences {#audience}
   + [Get started with profiles and audiences](audiences/gs-audiences.md)
   + [Work with audiences](start/audiences.md)

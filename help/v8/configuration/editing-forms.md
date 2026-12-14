@@ -72,7 +72,7 @@ You can create different types of input forms. The form type determines how user
 
 * Content Management
 
-  Use this form type for content management. See this [use case](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Use this form type for content management. See this [use case](../delivery/use-case-creating-content-management.md).
 
   ![](assets/d_ncs_content_form13.png)
 

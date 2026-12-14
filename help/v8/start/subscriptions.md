@@ -30,7 +30,7 @@ level_v2:
 
 Use Adobe Campaign to create and monitor your information services such as newsletters and to manage the subscriptions/unsubscriptions to these services. Several services can be defined in parallel, for example: specialist newsletters for certain product categories, themes or areas of a web site, subscriptions to various types of alert messages and real-time notifications.
 
-Learn how to create an information service, send newsletters and manage opt-in and opt-out in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html){target="_blank"}
+Learn how to create an information service, send newsletters and manage opt-in and opt-out in [this section](../delivery/managing-subscriptions.md)
 
 To subscribe (opt-in) a profile to a service, available options are:
 
@@ -85,7 +85,7 @@ To unsubscribe (opt-out) a profile from a service, available options are:
 * Specify a duration limit of the information service: recipients will be unsubscribed automatically when the period of validity has expired. This period is specified in the Edit tab of the service properties. It is expressed in days.
 * Set up an unsubscription workflow for a population.
 
-Learn more in [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html#unsubscribing-a-recipient-from-a-service){target="_blank"}.
+Learn more in [this section](../delivery/managing-subscriptions.md#unsubscribing-a-recipient-from-a-service).
 
 
 >[!CAUTION]
@@ -95,5 +95,5 @@ Learn more in [Campaign Classic v7 documentation](https://experienceleague.adobe
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [this section](../delivery/viral-and-social-marketing.md#viral-marketing--forward-to-a-friend)
 -->
