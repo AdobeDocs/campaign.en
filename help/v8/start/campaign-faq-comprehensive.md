@@ -1086,7 +1086,7 @@ Use **[!UICONTROL Split]** activity to divide populations: Filtering conditions 
 
 **Related topics:**
 
-[Split activity](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html){target="_blank"} | [A/B testing guide](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/a-b-testing.html){target="_blank"}
+[Split activity](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html){target="_blank"} | [A/B testing guide](../delivery/get-started-a-b-testing.md)
 
 +++
 
