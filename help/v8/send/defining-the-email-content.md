@@ -151,7 +151,7 @@ An additional tab lets you enter content that will automatically be integrated a
 
 >[!NOTE]
 >
->For further information about content management in Adobe Campaign, refer to the [Campaign Classic documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/content-management/about-content-management.html).
+>For further information about content management in Adobe Campaign, refer to [this section](../delivery/about-content-management.md).
 
 ## Insert emoticons {#inserting-emoticons}
 

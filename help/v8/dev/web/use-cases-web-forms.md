@@ -41,7 +41,7 @@ This example is based on the following scenario:
 
 ### Step 1 - Creating information services {#step-1---creating-information-services}
 
-1. Create the newsletter subscription service to be offered to your recipients. For more information on how to create a newsletter, refer to [this section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/about-services-and-subscriptions){target="_blank"}.
+1. Create the newsletter subscription service to be offered to your recipients. For more information on how to create a newsletter, refer to [this section](../../delivery/managing-subscriptions.md).
 
    ![Service dialog for the Weekly Newsletter service with Label, Internal name, Type Email and Mode Newsletter fields.](assets/s_ncs_admin_survey_double-opt-in_sample_1.png)
 

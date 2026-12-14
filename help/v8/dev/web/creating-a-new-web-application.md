@@ -69,7 +69,7 @@ This template determines the type of Web application. You can create:
 
 1. Facebook applications
 
-   Thanks to the **Social Marketing** option, Adobe Campaign lets you publish personalized content in a Facebook application. For more on this, refer to [this section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-social-media/about-social-marketing){target="_blank"}.
+   Thanks to the **Social Marketing** option, Adobe Campaign lets you publish personalized content in a Facebook application. For more on this, refer to [this section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/about-social-marketing){target="_blank"}.
 
    >[!CAUTION]
    >

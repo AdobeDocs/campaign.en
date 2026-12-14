@@ -109,7 +109,7 @@ A seed address lets you display a preview of your message, send a proof, and tes
 
    ![Seed address dialog with Label, Email and External identifier fields filled in](assets/messagecenter_create_seed_2.png)
 
-1. Insert test data. [Learn more on personalization data in Campaign Classic v7 documentation](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/message-templates/testing-message-templates#personalization-datal){target="_blank"}
+1. Insert test data. [Learn more on personalization data in Campaign Classic v7 documentation](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![Seed address dialog with test data in the Content section, written as XML for the event context](assets/messagecenter_create_custo_3.png)
 
