@@ -28,6 +28,8 @@ topic_v2:
 ---
 # Adobe Campaign v8 (console) Documentation {#campaign-documentation}
 
+This documentation covers Campaign v8. It also documents the features that are common to Campaign Classic v7 and v8: look for the **Applies to** label of each page. For Campaign Classic v7 on-premise and hybrid deployments, refer to the [Campaign Classic v7 documentation](https://experienceleague.adobe.com/en/docs/campaign-classic/using/campaign-classic-home){target="_blank"}.
+
 ## What's new
 
 Get a glimpse of the newest enhancements in Adobe Campaign v8 (client console) product and documentation! For a comprehensive list of features, improvements, and fixes, check out the detailed [Release Notes](start/release-notes.md). Stay up-to-date with the latest changes in our documentation by visiting the [documentation updates](start/documentation-updates.md) page.
