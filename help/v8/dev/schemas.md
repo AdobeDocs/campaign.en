@@ -5,6 +5,7 @@ feature: Schema Extension, Configuration, Data Model
 role: Developer
 level: Intermediate, Experienced
 exl-id: 87af72fe-6c84-4d9a-afed-015900890cce
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/6mA-RBg1EohscNSZkxXng-e3ya4ePoAG66meI1zRVwE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

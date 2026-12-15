@@ -5,6 +5,7 @@ feature: Configuration
 role: Developer
 level: Intermediate, Experienced
 exl-id: fc64f3ca-67f1-47b7-b154-9c9dd044192c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/1UBvvvkN-05BqOe4aOMpYFtKEMp0Yf-q9ECtbtmHzb0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

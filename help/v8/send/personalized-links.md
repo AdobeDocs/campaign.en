@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: d0e00b40-e7dd-4484-b37c-fd3f3ac70fda
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/db52FJQfk-8DNGpeaGfqvs-SSXNbgngxpqUNzWqNfrc'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

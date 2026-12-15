@@ -5,6 +5,7 @@ feature: Web Forms, Landing Pages
 role: Developer
 level: Beginner, Intermediate
 exl-id: 62908bba-9cfa-42b6-b463-b601496d535b
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/UPy2HysYfwHyRO2ESg3o6Ig-Fv0dkxWV7o6Jhg--4ok'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

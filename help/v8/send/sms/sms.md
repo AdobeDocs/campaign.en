@@ -5,6 +5,7 @@ feature: SMS
 role: User, Developer
 level: Beginner
 exl-id: e2e2922a-2058-4588-b1b5-6997f29ee663
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/7ChOYJmYScxaAoqnruyMv-8n0AkXgYAIlt1783hTjvY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

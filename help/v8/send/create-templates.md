@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

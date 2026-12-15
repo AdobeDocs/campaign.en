@@ -5,6 +5,7 @@ feature: Overview
 role: Admin, User
 level: Beginner
 exl-id: d1d57aa8-b811-470f-a8a6-18da3a700f1a
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/vCnJYU3rJvZ5d5waVuycpPnBD-1dBJs25RLQjdZbBZU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

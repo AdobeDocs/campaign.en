@@ -5,6 +5,7 @@ feature: Monitoring, Email
 role: User
 level: Beginner
 exl-id: f3de901f-519f-42ae-846c-f20c7cb560df
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ICNcjYpWx5Pa-ZqvTcAAAIlQSi5PWwIUxSz7l9dmEKE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
