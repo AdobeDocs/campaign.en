@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: df494786-5950-4646-aa9c-4dde45845057
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/yiuHvMtsmTULvX9X0ZjlMexNMsXpyGhkosOyMc-VoTs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

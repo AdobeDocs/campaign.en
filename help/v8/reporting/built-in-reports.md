@@ -5,6 +5,7 @@ feature: Reporting
 role: User
 level: Beginner
 exl-id: b63e6905-3bd4-4de4-9e7e-7638e5fc1192
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RhCg7xBGV7zT23x2WGHFHDPhk3mYF9YB8GPqWLI5Hcs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

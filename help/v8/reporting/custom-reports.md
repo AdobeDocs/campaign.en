@@ -4,6 +4,7 @@ description: Learn key steps to create a custom report
 feature: Reporting
 role: User, Developer
 exl-id: 39ab5cd9-cc84-430b-a8b3-691e377851fa
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/LQeipcGpFxqYvuLrm8luihUsT8t3hCOYi9Y-FZMYns8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

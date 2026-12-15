@@ -5,6 +5,7 @@ feature: Subscriptions
 role: User
 level: Beginner
 exl-id: d5933b12-8664-49b8-953c-ea98eb428cc2
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/I5pfyav0jU-Z940hBDp35kW881ySxeCJ7UECkDyKb1w'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

@@ -6,6 +6,7 @@ role: Admin, Developer
 level: Intermediate
 hide: true
 exl-id: 31c13d7e-55d1-4fbb-82e0-5779a17d65ac
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/P8-MVht-FT2EuZMz6C4YpLuzu3797L-f63XO--Ai7B4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

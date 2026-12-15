@@ -6,6 +6,7 @@ role: User
 level: Beginner
 hide: true
 exl-id: c4d30771-db5e-40be-8af6-50f0fab9f9af
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/Q7eY7lPXlHWEcaj-Hx4Bbqj-hwzMvrlxGGYeN5AxzRE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

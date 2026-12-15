@@ -5,6 +5,7 @@ description: Learn how to present the best offer using Campaign Interaction modu
 feature: Interaction, Offers
 role: User, Admin
 exl-id: d0137fa7-3d04-4205-b49c-46973e45a5b8
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/aC-hN1JwwFkuGc6ZNV0M3uHpM7LcXTHpyC9wCbxKziQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

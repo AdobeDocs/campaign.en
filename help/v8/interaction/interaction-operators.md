@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 865ddb84-3373-45e0-849d-9d3c92455d22
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/0Nx5tAtCSIZ3Ctm8MHRU7Aa2-8CyX6IbDgj9RF5KlSI'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314

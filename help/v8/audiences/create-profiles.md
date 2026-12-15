@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 363b53ad-098c-4c34-8026-3185702c0452
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ElERTT9r68PW-Pc-z-iOWRMdnK-3dSG1mQAhZdQrXtg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
