@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Local approval{#local-approval}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure the Local approval activity for target approval notifications and delivery feedback reports, and approve a workflow delivery, so that you can set up a recipient approval process before the delivery is sent.
+
+>[!ENDSHADEBOX]
+
 When integrated into a targeting workflow, the **[!UICONTROL Local approval]** activity lets you set up a recipient approval process before the delivery is sent. 
 
 ![Local approval activity with Target approval notification action, approval management and Generate complement option.](assets/local_validation_0.png)

@@ -31,6 +31,12 @@ subfeature_v2:
 ---
 # Sharing assets with Adobe Experience Cloud{#sharing-assets-with-adobe-experience-cloud}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to place assets from your Adobe Experience Cloud libraries when editing an email delivery or a landing page so that you can use a centralized repository of marketing-ready assets.
+
+>[!ENDSHADEBOX]
+
 [Experience Cloud Assets](https://experienceleague.adobe.com/en/docs/core-services/interface/services/audiences/overview){target="_blank"} provide a single, centralized repository of marketing-ready assets that you can share across solutions. An asset is a digital document, image, video, or audio file.
 
 Asset services include:

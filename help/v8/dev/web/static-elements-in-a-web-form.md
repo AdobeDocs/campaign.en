@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Static elements in a web form{#static-elements-in-a-web-form}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to insert HTML content, links, and images, personalize HTML content, and use text variables so that you can define the text of Web forms only once and manage translations using the integrated translation tool.
+
+>[!ENDSHADEBOX]
 
 You can include elements with which the user has no interaction in the pages of the form; these are static elements such as images, HTML content, a horizontal bar, or a hypertext link. These elements are created via the first button in the toolbar, by selecting **[!UICONTROL Static elements]**.
 

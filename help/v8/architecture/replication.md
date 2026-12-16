@@ -42,7 +42,13 @@ topic_v2:
     internal-label: Administration
 ---
 # Data replication {#wf-data-replication}
- 
+
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how replication modes, policies, and technical workflows work to keep the Campaign local database and Cloud database synchronized in an Enterprise (FFDA) deployment, how to force data replication in your workflows, and how replication queues mitigate performance issues.
+
+>[!ENDSHADEBOX]
+
 ## Principle
 
 In the context of an [Enterprise (FFDA) deployment](enterprise-deployment.md), data replication ensures that the two databases, Campaign local database (PostgreSQL) and Cloud database ([!DNL Snowflake]), are operational in parallel and remain synchronized in real-time.

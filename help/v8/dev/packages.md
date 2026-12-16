@@ -50,6 +50,12 @@ topic_v2:
 ---
 # Work with data packages{#data-packages}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to choose a package type, export packages, manage package definitions, and import packages so that you can export a data configuration and integrate it into another Adobe Campaign environment.
+
+>[!ENDSHADEBOX]
+
 ## Get started with packages {#gs-data-packages}
 
 You can use data packages to export and import your platform custom settings and data. A package can contain different types of configurations and components, filtered or not. 

@@ -26,7 +26,11 @@ role_v2:
 ---
 # Deduplication{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to unify inbound flows with a Union activity, configure the deduplication method to exclude duplicates so that you can avoid sending a delivery to the same recipient several times, and merge fields into a single record.
+
+>[!ENDSHADEBOX]
 
 Deduplication deletes duplicates from the results of inbound activities. Deduplication can be performed on the email address, phone number, or another field.
 

@@ -34,6 +34,12 @@ topic_v2:
 ---
 # Work with filters{#create-filters}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use predefined filters, quick filters, and advanced filters so that you can quickly access a defined subset, build custom filters on specific fields, and save and share advanced filters with other Campaign users.
+
+>[!ENDSHADEBOX]
+
 Data filtering is the process of narrowing down a dataset to only those records that match specific criteria. This subset can then be used for targeted actions (such as updates or audience creation) or for analysis.
 
 When browsing Campaign, data is displayed in lists. You can apply built-in filters to quickly access a defined subset, such as quarantined addresses, untargeted recipients, or records within a specific age range or creation date.

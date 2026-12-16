@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Work with Campaign and Adobe Experience Manager {#ac-aem}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to connect Adobe Experience Manager as a Cloud Service, import email content, and import assets so that you can manage the content of your email deliveries directly in Adobe Experience Manager.
+
+>[!ENDSHADEBOX]
+
 Integration between Adobe Campaign and Adobe Experience Manager allows you to manage the content of your email deliveries as well as your forms directly in Adobe Experience Manager.
 
 ## Use Adobe Experience Manager as a Cloud Service with the Campaign Web user interface {#aem-cs-web-ui}

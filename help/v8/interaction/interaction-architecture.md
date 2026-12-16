@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Understand Campaign Interaction environments and architecture
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Understand how design and live environments and inbound and outbound interactions work, and how a distributed architecture of control and execution instances is used so that you can support scalability and provide 24/7 service on the inbound channel.
+
+>[!ENDSHADEBOX]
+
 ## Environments {#environments}
 
 There are two environments for each targeting dimension used when managing offers:

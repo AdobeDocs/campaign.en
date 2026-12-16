@@ -26,7 +26,11 @@ role_v2:
 ---
 # Recurring delivery{#recurring-delivery}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to configure the Recurring delivery activity from a delivery template, understand that it creates a new delivery instance each time it executes, and stop it so that you can configure a delivery template occurrence specific to a campaign.
+
+>[!ENDSHADEBOX]
 
 A **[!UICONTROL Recurring delivery]** activity lets you configure a delivery template occurrence that is specific to a campaign.
 

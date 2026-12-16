@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Manage and configure your analysis report {#processing-a-report}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to save an analysis report, configure its layout and chart options, and archive analyses to store data and compare report results.
+
+>[!ENDSHADEBOX]
+
 ## Saving an analysis report {#saving-an-analysis-report}
 
 If you have the appropriate rights, you can save an analysis report created from a template or export it in Excel, PDF, or OpenOffice format.

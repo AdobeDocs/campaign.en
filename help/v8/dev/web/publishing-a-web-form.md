@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Publish a web form{#publishing-a-web-form}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to preload form data, manage the life cycle of a form, publish it, deliver it via email, and log responses so that you can monitor the impact of your Web form.
+
+>[!ENDSHADEBOX]
 
 ## Pre-loading the form data {#pre-loading-the-form-data}
 

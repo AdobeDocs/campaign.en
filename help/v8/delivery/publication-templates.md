@@ -41,6 +41,12 @@ topic_v2:
 ---
 # Publication templates{#publication-templates}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to identify, create, and configure a publication template and use multi-file generation so that you can generate mini-sites from a content block.
+
+>[!ENDSHADEBOX]
+
 ## About publication templates {#about-publication-templates}
 
 The publication template references the resources used in the publication process, i.e.:

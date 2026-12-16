@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Edit content{#editing-content}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to define visibility conditions so that you can make an element only visible if the condition is respected, edit forms, add actions and links, and manage images and add personalization.
+
+>[!ENDSHADEBOX]
 
 ## Defining a visibility condition {#defining-a-visibility-condition}
 

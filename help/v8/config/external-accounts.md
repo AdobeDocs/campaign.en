@@ -37,6 +37,12 @@ topic_v2:
 ---
 # Configure your external accounts {#config-external-accounts}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure Campaign-specific external accounts, accounts for external databases, and accounts that transfer data so that you can set up connections with external systems.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign comes with a set of predefined external accounts. To set up connections with external systems, you can create new external accounts.
 
 External accounts are used by technical processes such as technical workflows or campaign workflows. For example, when setting up a file transfer in a workflow or a data exchange with any other application (Adobe Target, Experience Manager, etc.), you need to select an external account.

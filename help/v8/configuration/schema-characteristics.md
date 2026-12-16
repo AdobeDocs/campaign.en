@@ -28,7 +28,11 @@ role_v2:
 ---
 # Schema characteristics{#schema-characteristics}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set the view attribute and force the SQL names of tables and columns, then declare indexed fields so that you can get better performance when sorting the records of a list from the client console.
+
+>[!ENDSHADEBOX]
 
 The characteristics of a schema that references an existing table are as follows:
 

@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Use the context in your reports{#using-the-context}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to filter data directly in tables and charts so that you can select the data to display in a report without using another query beforehand, and use data from the report context.
+
+>[!ENDSHADEBOX]
 
 When you want to represent data in the form of **[!UICONTROL tables]** or **[!UICONTROL charts]**, it can be taken from two sources: a new query (refer to [Define a direct filter on data](#defining-a-direct-filter-on-data)) or the report context (refer to [Use context data](#using-context-data)).
 

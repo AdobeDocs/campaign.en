@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Advanced parameters{#advanced-parameters}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to use the Advanced tab to control execution, set a warning for when the task takes too long without impacting workflow operation, and define the action to carry out when the activity has errors.
+
+>[!ENDSHADEBOX]
 
 The properties screen of an activity has an **[!UICONTROL Advanced]** tab that lets you define a behavior in case of errors, the execution period for the activity; and lets you enter an initialization script. There are two versions of this tab:
 

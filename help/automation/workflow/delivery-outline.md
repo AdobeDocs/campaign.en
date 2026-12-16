@@ -26,6 +26,12 @@ role_v2:
 ---
 # Delivery outline{#delivery-outline}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select a delivery outline and a planned contact date, add typology rules, and call the offer engine so that you can present offers referenced in a delivery outline from the current campaign.
+
+>[!ENDSHADEBOX]
+
 The **delivery outline** lets you use an outline in a campaign workflow. The outline must have been created in the campaign beforehand.
 
 To configure the activity, you simply have to select the outline you like as well as the planned contact date. You can add filtering rules by adding typologies or typology rules.

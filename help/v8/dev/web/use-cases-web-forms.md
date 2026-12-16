@@ -28,7 +28,11 @@ subfeature_v2:
 ---
 # Use cases: web forms{#use-cases-web-forms}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a subscription form with double opt-in to avoid improper communications and make sure the recipient subscribed intentionally, and display different options depending on the selected values.
+
+>[!ENDSHADEBOX]
 
 ## Create a subscription form with double opt-in {#create-a-subscription--form-with-double-opt-in}
 

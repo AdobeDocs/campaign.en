@@ -37,7 +37,11 @@ topic_v2:
 ---
 # Use a content template{#using-a-content-template}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to reference a content template in a delivery, create a content instance, and deliver it so that you can have the text and HTML contents entered automatically.
+
+>[!ENDSHADEBOX]
 
 ## About content templates {#about-content-templates}
 

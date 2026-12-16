@@ -20,7 +20,11 @@ subfeature_v2:
 ---
 # Workflow life cycle {#workflow-life-cycle}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn what the Being edited, Started, and Finished statuses mean and how to read the workflow display so that you can see which activities have been successfully executed and that approval is in progress.
+
+>[!ENDSHADEBOX]
 
 The workflow cycle has three main steps.
 

@@ -27,6 +27,12 @@ level_v2:
 ---
 # Specific FFDA Campaign APIs{#gs-new-api}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the xtk.session.ingest and xtk.session.ingestExt APIs in a workflow or SOAP call to insert, update, or delete data so that you can manage data between the Campaign local database and Cloud database in an Enterprise (FFDA) deployment.
+
+>[!ENDSHADEBOX]
+
 In the context of an [Enterprise (FFDA) deployment](enterprise-deployment.md), Campaign v8 comes with two specific APIs to manage data between Campaign local database and Cloud database. Prerequisites to use them are to enable the staging mechanism on the schema. [Learn more](staging.md)
 
 * Ingestion API: **xtk.session.ingest**

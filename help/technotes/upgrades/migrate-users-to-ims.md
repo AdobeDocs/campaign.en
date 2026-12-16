@@ -10,6 +10,12 @@ product_v2:
 ---
 # Migrate Campaign operators to Adobe Identity Management System (IMS) {#migrate-users-to-ims}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to find out whether you are impacted, follow the key migration steps, and add emails to native operators so that your environments are secure and standardized on Adobe Identity Management System.
+
+>[!ENDSHADEBOX]
+
 Starting Campaign v8.6, the authentication process to Campaign v8 is being improved. All operators will use [Adobe Identity Management System (IMS)](https://helpx.adobe.com/enterprise/using/identity.html){target="_blank"} **only** to connect to Campaign. Connecting with user/password (aka native authentication) will no longer be allowed. Adobe recommends to perform this migration in Campaign v8.5.2 to be able to migrate smoothly to Campaign v8.6.
 
 As a Campaign Classic v7 managed services customer, if you are migrating to Campaign v8, this procedure also applies to you.

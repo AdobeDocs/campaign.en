@@ -25,7 +25,11 @@ topic_v2:
 ---
 # Update data{#update-data}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to choose an operation type, identify records, select the fields to update, and merge collections so that duplicates can then be deleted without creating orphan attached elements.
+
+>[!ENDSHADEBOX]
 
 An **Update data**-type activity performs a mass update of the fields in the database.
 

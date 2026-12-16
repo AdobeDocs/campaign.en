@@ -40,6 +40,12 @@ topic_v2:
 ---
 # Work with Campaign and Adobe Analytics {#ac-aa}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a report suite, conversion variables, success events and a classification set in Adobe Analytics, then configure your Campaign external account so that you can send email campaign indicators and attributes to Adobe Analytics.
+
+>[!ENDSHADEBOX]
+
 You can configure Adobe Analytics to integrate Campaign and Analytics.
 
 This integration allows Adobe Campaign and Adobe Analytics to interact through the **Web Analytics connectors** add-on. This integration sends indicators and attributes of email campaigns delivered by Adobe Campaign to Adobe Analytics.

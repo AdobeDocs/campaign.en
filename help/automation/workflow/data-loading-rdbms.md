@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Data loading (RDBMS){#data-loading-rdbms}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to select a data source and table, choose the data to collect, and define a filter so that you can access the external database directly and collect only the data required for targeting.
+
+>[!ENDSHADEBOX]
 
 The **[!UICONTROL Data loading (RDBMS)]** activity lets you access this external database directly and to collect only the data required for targeting.
 

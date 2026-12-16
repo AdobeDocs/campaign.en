@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Create pre-defined filters{#creating-pre-defined-filters}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create pre-defined filters by choosing a field, an operator and a value, and previewing the result, so that you can define eligibility rules that are easily re-used during offer creation.
+
+>[!ENDSHADEBOX]
+
  Create pre-defined filters to define eligibility rules for the target population that can easily be re-used during offer creation. They are specific to each environment and take the offer parameters into account.
 
 >[!NOTE]

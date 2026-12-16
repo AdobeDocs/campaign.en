@@ -28,6 +28,12 @@ topic_v2:
 ---
 # Add an offer in a web page{#add-an-offer-in-web}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to call the Offer engine in HTML mode or XML mode and through SOAP so that you can return offer content in a targeted element and present or update offers for a given contact.
+
+>[!ENDSHADEBOX]
+
 To call the Offer engine in a web page, insert a call to a JavaScript code directly into the page. This call returns the offer content in a targeted element.
 
 The script calling URL looks like this:

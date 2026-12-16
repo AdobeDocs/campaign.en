@@ -26,7 +26,11 @@ role_v2:
 ---
 # Inbound Emails{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to enter the POP3 server parameters, script the processing of each message, and set a schedule and expiration so that you can download and process email messages from a POP3 mail server.
+
+>[!ENDSHADEBOX]
 
 The **Inbound emails** activity lets you download and process email messages from a POP3 mail server.
 

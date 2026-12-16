@@ -40,6 +40,12 @@ topic_v2:
 ---
 # SFTP server best practices and troubleshooting {#sftp-server-usage}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to apply SFTP server recommendations, follow storage best practices to avoid files being truncated on subsequent uploads, specify paths for an external SFTP server, and troubleshoot connection issues with Adobe hosted SFTP servers.
+
+>[!ENDSHADEBOX]
+
 ## SFTP server global recommendations {#global-recommendations}
 
 When managing files and data for ETL purposes, these files are stored on a hosted SFTP server provided by Adobe. Make sure you follow the recommendations below when using SFTP servers.

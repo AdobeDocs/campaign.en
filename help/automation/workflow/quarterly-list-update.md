@@ -26,7 +26,11 @@ role_v2:
 ---
 # Quarterly list update using an incremental query {#quarterly-list-update}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to set a 270-day history on an incremental query, schedule it for March, June, September and December, and update the list so that you can space out the eligibility frequency of recipients.
+
+>[!ENDSHADEBOX]
 
 In the following example, an [incremental query](incremental-query.md) is used to automatically update a recipient list. These recipients are targeted as part of seasonal marketing campaigns.
 

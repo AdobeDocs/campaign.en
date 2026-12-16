@@ -21,6 +21,12 @@ topic_v2:
 ---
 # Build a workflow {#build-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a workflow, add and link activities, configure activities with comments, and duplicate workflows to avoid the conflicts and errors that copying and pasting activities across workflows could lead to.
+
+>[!ENDSHADEBOX]
+
 ## Create a new workflow {#create-a-new-workflow}
 
 Workflow creation flow depends on the type of workflows. You can:

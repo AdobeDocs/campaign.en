@@ -26,6 +26,12 @@ role_v2:
 ---
 # Monitor marketing campaigns {#monitor-marketing-campaigns}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the Tracking tab and the list of deliveries so that you can view all jobs and their statuses and access key indicators such as status and number of recipients targeted.
+
+>[!ENDSHADEBOX]
+
 ## Track a campaign {#tracking-a-campaign}
 
 For each campaign, the **[!UICONTROL Tracking]** tab lets you view all jobs and their statuses. 

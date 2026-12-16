@@ -26,6 +26,12 @@ role_v2:
 ---
 # Perform aggregate computation {#performing-aggregate-computing}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to group recipients by gender, filter on the city of London, and preview the data so that you can count the number of recipients living in London according to gender.
+
+>[!ENDSHADEBOX]
+
 In this example, we want to count the number of recipients living in London, according to gender.
 
 * Which table needs to be selected?

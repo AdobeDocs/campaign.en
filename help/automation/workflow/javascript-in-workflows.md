@@ -30,6 +30,12 @@ role_v2:
 ---
 # Examples of JavaScript code in workflows{#javascript-in-workflows}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to write to the database, query the database, trigger a workflow, and interact with the database using JavaScript and the E4X extension so that you can combine JavaScript calls and XML primitives in the same script.
+
+>[!ENDSHADEBOX]
+
 These examples show how you can use JavaScript code in a workflow:
 
 * [Write to the database](#write-example)

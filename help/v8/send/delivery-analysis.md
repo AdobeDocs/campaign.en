@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Delivery analysis {#analyze-delivery}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to start the delivery analysis, read its results, and configure analysis settings and approval modes so that you can start or cancel the analysis without risk.
+
+>[!ENDSHADEBOX]
+
 The analysis is the delivery preparation step. It can be started once your target audience is defined, and the message content is ready and tested. During delivery analysis, the target population is calculated and the delivery content is prepared. Once it is complete, the delivery is ready to be sent.
 
 ## Start the analysis {#start-the-analysis}

@@ -24,7 +24,11 @@ subfeature_v2:
 ---
 # Subscription Services{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to configure the Subscription Services activity and subscribe a list of recipients to a newsletter so that you can create or delete a subscription to an information service for a population.
+
+>[!ENDSHADEBOX]
 
 A **Subscription services**-type activity lets you create or delete a subscription to an information service for the population specified in the transition.
 

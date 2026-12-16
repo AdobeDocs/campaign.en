@@ -22,6 +22,12 @@ role_v2:
 ---
 # SpamAssassin{#spamassassin}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select a recipient in the Preview tab and read the Points / Rule / Description section so that you can score emails and see whether a message runs the risk of being considered as spam.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign can be configured to work with [SpamAssassin](https://spamassassin.apache.org){target="_blank"}, a third-party service used for email spam filtering. This allows you to score emails to determine whether a message runs the risk of being considered as spam by the anti-spam tools used upon receipt.
 
 SpamAssassin leverages a variety of spam-detection techniques, including:

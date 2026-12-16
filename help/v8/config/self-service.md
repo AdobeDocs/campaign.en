@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Campaign Control Panel {#ac-control-panel}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to access Campaign Control Panel and use it to manage SFTP, monitor subdomains and certificates, and manage instance settings so that you can quickly make changes to settings by yourself without reaching out to Adobe.
+
+>[!ENDSHADEBOX]
+
 Campaign Control Panel helps you increase efficiency in your work as a product admin of Adobe Campaign, by allowing you to manage settings and track usages for each of your instances. Its intuitive interface lets you easily monitor usage of key assets, as well as perform administrative tasks such as IP addresses allow list addition, SFTP storage monitoring, key management, and more.
  
 Key benefits:

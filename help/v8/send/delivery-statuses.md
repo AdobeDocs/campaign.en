@@ -38,6 +38,12 @@ topic_v2:
 ---
 # Delivery statuses {#delivery-statuses}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to read the delivery statuses and find why a delivery remains in Pending status so that you can monitor if the sending has been successful.
+
+>[!ENDSHADEBOX]
+
 Once a delivery has been sent, the delivery dashboard displays a status that allows you to monitor if the sending has been successful. Possible statuses are detailed in the section below.
 
 ![Delivery dashboard summary with the Status field highlighted, showing Finished and the finish date](assets/delivery-status.png)

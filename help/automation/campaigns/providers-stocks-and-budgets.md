@@ -35,6 +35,12 @@ topic_v2:
 ---
 # Providers, stocks and budgets{#providers-stocks-and-budgets}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create service providers and their cost structures, set up stock and order management so that you can alert operators in the event of insufficient supplies for a delivery to be carried out, and calculate budgets.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign lets you define service providers who will be involved in the jobs carried out within the campaigns. Information concerning the service providers and the related cost structures are defined by the Adobe Campaign administrator from the main view. The service provider is referenced from the delivery, and its cost structures allow the calculation of costs associated with this delivery as well as the management of the stock concerned.
 
 ## Create service providers and their cost structures {#create-service-providers-and-their-cost-structures}

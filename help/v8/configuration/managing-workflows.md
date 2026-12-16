@@ -28,7 +28,11 @@ role_v2:
 ---
 # Managing workflows{#managing-workflows}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a workflow template based on your custom recipient table so that all the activities used in your new workflows based on the template use your custom table without needing any additional manual configuration.
+
+>[!ENDSHADEBOX]
 
 By default, your new workflows are based on a workflow template that is been pre-configured and based on a recipient table (nms:recipient). In order for them to be automatically based on the custom table of recipients referenced in the **Nms_DefaultRcpSchema** option (see [Configuring the interface](configuring-the-interface.md) section), you must create a new workflow template.
 

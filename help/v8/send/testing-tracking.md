@@ -38,6 +38,12 @@ topic_v2:
 ---
 # Test message tracking {#testing-tracking}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create and send a test delivery, verify the tracking workflow and logs, and check the recipient Tracking tab so that you can identify and fix tracking issues before your campaign goes live.
+
+>[!ENDSHADEBOX]
+
 Before sending your delivery to your entire audience, it's essential to test the tracking functionality to ensure all links work correctly and tracking data is captured properly. This verification process helps you identify and fix any tracking issues before your campaign goes live, preventing potential problems with link redirects, tracking pixel loading, or data collection.
 
 Testing tracking allows you to:

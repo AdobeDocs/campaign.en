@@ -20,6 +20,12 @@ role_v2:
 ---
 # Control your message content{#control-message-content}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to follow the message content rules for the sender address, personalization, the opt-out link, inbox rendering, and SpamAssassin so that you can improve your email deliverability rate.
+
+>[!ENDSHADEBOX]
+
 To make sure that your emails reach your recipients and improve your email deliverability rate, they must respect a number of rules. Otherwise, the content of certain messages may be detected as spam. Adobe Campaign provides you with several tools to make your content comply with these rules.
 
 Follow the principles listed below when designing your message content:

@@ -42,6 +42,12 @@ topic_v2:
 ---
 # Work with Campaign and X (Twitter) {#tw-ac-ovv}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set up an X developer account and application, create a Twitter service in Campaign, and synchronize your X account so that you can post messages and send direct messages to your followers.
+
+>[!ENDSHADEBOX]
+
 The **Managing social networks (Social Marketing)** module lets you interact with your customers via X (formerly known as Twitter). Use this capability to:
 
 * Post messages and send DMs - Use Adobe Campaign Social Marketing to post messages on X. You can also send direct messages to all your followers.

@@ -31,6 +31,12 @@ level_v2:
 ---
 # Work with Campaign and Experience Cloud Triggers
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to review the triggers architecture, check the prerequisites, and create an OAuth project, add its credentials in Adobe Campaign, and configure the pipeline so that you can send emails in near real time after a user action.
+
+>[!ENDSHADEBOX]
+
 >[!NOTE]
 >
 >As a Managed Cloud Services user, [contact Adobe](../start/campaign-faq-comprehensive.md#support) to implement Experience Cloud triggers with Campaign. This capability is not available out of the box as part of the product.

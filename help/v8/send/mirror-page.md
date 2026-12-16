@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Link to the mirror page {#mirror-page}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to add a link to the mirror page, manage its generation, and check it for a recipient so that you can let users view your email online if they experience rendering issues or broken images in their inbox.
+
+>[!ENDSHADEBOX]
+
 ## About the mirror page {#about-mirror-page}
 
 The mirror page is an online version of your email.

@@ -37,7 +37,11 @@ topic_v2:
 ---
 # Configure Campaign-AEM integration{#configuring-the-integration}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to install the AEM integration package, configure the external account, and filter AEM resources so that you can retrieve Experience Manager contents specifically designed to be used in Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Configuration steps in Adobe Campaign {#configuring-in-adobe-campaign}
 

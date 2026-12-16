@@ -24,6 +24,11 @@ subfeature_v2:
 ---
 # Web forms answers{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to store answers in a database field or local variable so that data not stored in the database can be reused on the page or other pages, reuse collected information, and save answers with a storage box.
+
+>[!ENDSHADEBOX]
 
 ## Response storage fields {#response-storage-fields}
 

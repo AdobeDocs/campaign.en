@@ -24,6 +24,12 @@ topic_v2:
 ---
 # Attach files to an email{#attaching-files}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to follow the attachment guardrails, attach a local file, and create calculated attachments so that you can personalize the content of the attachment for each recipient.
+
+>[!ENDSHADEBOX]
+
 ## About email attachments {#about-email-attachments}
 
 You can attach one or more files to an email delivery.

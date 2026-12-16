@@ -24,7 +24,11 @@ subfeature_v2:
 ---
 # Define web forms layout{#defining-web-forms-layout}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create containers, position fields in columns and cells, and define the position of labels so that you can combine the fields of a page and configure their layout.
+
+>[!ENDSHADEBOX]
 
 ## Creating containers {#creating-containers}
 

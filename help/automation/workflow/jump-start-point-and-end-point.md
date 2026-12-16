@@ -24,7 +24,11 @@ role_v2:
 ---
 # Jump (start point and end point){#jump-start-point-and-end-point}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to pair start point and end point jumps and identify them by number so that you can improve the readability of a complex diagram, particularly one with crossing transitions.
+
+>[!ENDSHADEBOX]
 
  **[!UICONTROL Jump]** -type graphical objects are used to improve the readability of a complex diagram, particularly one with crossing transitions.
 

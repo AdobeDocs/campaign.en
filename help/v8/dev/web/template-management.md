@@ -28,7 +28,11 @@ subfeature_v2:
 ---
 # Template management{#template-management}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to choose a standard template for a Landing Page type Web application and save a delivery as a template in order to re-use it for future deliveries.
+
+>[!ENDSHADEBOX]
 
 The Digital Content Editor offers **standard templates** for Web applications and deliveries.
 

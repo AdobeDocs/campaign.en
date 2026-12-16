@@ -30,6 +30,12 @@ topic_v2:
 ---
 # Customize your cubes{#cube-custom}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use data binning so that you can simplify data display by grouping values according to criteria, use aggregates when manipulating large volumes of data, define and customize measures, and create filters in your cubes.
+
+>[!ENDSHADEBOX]
+
 ## Data binning {#data-binning}
 
 Use data binning to simplify data display by grouping values according to criteria. Depending on the information available to you, you can define age groups, group email domains together, restrict to a value enumeration, explicitly restrict the data to display and group all other data in a dedicated line or column, etc.

@@ -26,7 +26,11 @@ role_v2:
 ---
 # Query using a many-to-many relationship {#querying-using-a-many-to-many-relationship}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to filter on a collection element with the do not exist as operator, switch last names to upper case, and add a calculated field so that you can recover recipients not contacted during the last 7 days.
+
+>[!ENDSHADEBOX]
 
 In this example, we want to recover recipients not contacted during the last 7 days. This query concerns all deliveries.
 

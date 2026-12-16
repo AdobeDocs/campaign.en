@@ -37,6 +37,12 @@ topic_v2:
 ---
 # Work with Campaign and SFDC{#crm-sfdc}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create the Salesforce external account, select tables to synchronize, and synchronize enumerations so that you can import and export Salesforce data into Adobe Campaign.
+
+>[!ENDSHADEBOX]
+
 Learn how to configure Campaign CRM connector to connect Campaign v8 to **Salesforce.com**.
 
 Once configuration is done, data synchronization between systems is carried out via a dedicated workflow activity. [Learn more](crm-data-sync.md).

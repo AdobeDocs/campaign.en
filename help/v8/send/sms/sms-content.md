@@ -32,6 +32,12 @@ topic_v2:
 ---
 # Define the SMS content {#sms-content}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to enter SMS text, insert personalization fields, and preview the message by selecting a recipient so that you can check your personalization settings.
+
+>[!ENDSHADEBOX]
+
 To configure the content of your SMS delivery:
 
 1. Enter the content of your message in the **[!UICONTROL Text content]** tab.

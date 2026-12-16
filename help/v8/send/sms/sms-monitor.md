@@ -31,6 +31,12 @@ level_v2:
 ---
 # Monitor and track an SMS
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to read the Summary, Delivery, Exclusions, Tracking, and Audit tabs of the SMS delivery dashboard and understand SMS failures so that you can be sure that your marketing campaigns are efficient.
+
+>[!ENDSHADEBOX]
+
 It is important to monitor your SMS delivery, in order to be sure that your marketing campaigns are efficient.
 
 Here are the possibilities you have to know what happens after the sending of your delivery

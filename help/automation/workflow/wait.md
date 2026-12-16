@@ -20,7 +20,11 @@ subfeature_v2:
 ---
 # Wait{#wait}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to set a Wait activity delay from a few seconds to several months, and enter the duration in the unit of your choice, without blocking the execution of other tasks.
+
+>[!ENDSHADEBOX]
 
 A **Wait** activity activates its transition after a time delay of anywhere between a few seconds and several months. A wait task does not block the execution of other tasks; the workflow can execute tasks in parallel while this task is pending.
 

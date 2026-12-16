@@ -42,6 +42,12 @@ topic_v2:
 ---
 # Manage folders and views {#folders-and-views}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to follow best practices for folders, such as using built-in folders so that you can make it easier to use, maintain and troubleshoot the application, then create a folder and turn it to a view.
+
+>[!ENDSHADEBOX]
+
 Campaign folders are nodes in the explorer tree. Based on their type, they contain certain types of data.
 
 A view is a specific folder which does not contain any data but displays data that is physically stored in other folders of the same type. For example, if you turn a delivery folder to a view, this folder will show all the deliveries. This data can then be filtered.

@@ -23,6 +23,12 @@ level_v2:
 ---
 # Create conditional content{#conditional-content}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create conditional content with if, else, and else if expressions and build a multilingual email so that you can create advanced personalization.
+
+>[!ENDSHADEBOX]
+
 By configuring conditional content fields, you can create advanced personalization. Complete text blocks and/or images are replaced when a particular condition is satisfied.
 
 

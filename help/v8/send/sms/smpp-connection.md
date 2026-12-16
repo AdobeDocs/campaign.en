@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Validating an SMPP connection {#validate-smpp-connection}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to check external accounts, run real-world and PDU tests, and troubleshoot connection, encoding, and performance issues so that you can be sure your SMPP connection is OK.
+
+>[!ENDSHADEBOX]
+
 Here are some checks to be sure your SMPP connection is OK.
 
 ## Things to check before going live {#check-go-live}

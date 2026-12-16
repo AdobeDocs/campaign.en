@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Content Management{#content-management}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select content, update its subject or XML content, and save or generate it so that you can create and manipulate content and generate files based on this content.
+
+>[!ENDSHADEBOX]
+
 A **Content management** activity lets you create and manipulate a content and generate files based on this content. This content can then be delivered via a 'Delivery' activity.
 
 >[!CAUTION]

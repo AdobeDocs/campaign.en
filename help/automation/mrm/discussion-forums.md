@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Discussion forums{#discussion-forums}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to access and post to a forum, subscribe to it so that you can receive a notification email each time a message is posted, and troubleshoot notification delivery.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign operators can use discussion forums to share information. The following elements each have their own forum: plans, programs, campaigns, marketing resources, simulations, stocks. Each operator also has a personal forum. All discussions are public, even on personal forums.
 
 Operators can subscribe to a forum to receive a notification email each time a message is posted.

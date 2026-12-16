@@ -29,6 +29,12 @@ level_v2:
 ---
 # Create profiles manually{#create-profiles-manual}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a recipient manually and add it to the default recipient folder so that you can populate your Campaign database.
+
+>[!ENDSHADEBOX]
+
 To populate your Campaign database, you can [import profiles](import-profiles.md) or add them manually as detailed below. 
 
 To create a recipient manually, follow the steps below:

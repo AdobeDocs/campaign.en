@@ -40,6 +40,12 @@ topic_v2:
 ---
 # Configure push notification channel {#push-notification-configuration}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set up permissions, set up a mobile tag property, configure your mobile services in Campaign, and configure the Adobe Campaign extension so that you can send push notifications with Adobe Campaign.
+
+>[!ENDSHADEBOX]
+
 To send push notifications with Adobe Campaign, you must first configure your environment and app as detailed in this page. In Adobe Campaign, the channel for sending push notifications is the mobile app channel.
 
 >[!CAUTION]

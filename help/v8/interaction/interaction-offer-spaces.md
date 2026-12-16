@@ -28,6 +28,12 @@ level_v2:
 ---
 # Create offer spaces{#creating-offer-spaces}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create offer spaces, set the proposition status on creation depending on the information you want to display in the offer reports, set the status on acceptance, and preview offers per space.
+
+>[!ENDSHADEBOX]
+
 The content of the offer catalog is configured in offer spaces. By default, the content can include the following fields: **[!UICONTROL Title]**, **[!UICONTROL Destination URL]**, **[!UICONTROL Image URL]**, **[!UICONTROL HTML content]** and **[!UICONTROL Text content]**. The field sequence is configured in the offer space.
 
 As a **technical administrator**, you can create offer spaces in the Design environment. You need to have access to the offer space sub-folder. Once created, these offer spaces are automatically duplicated into the Live environment during offer approval.

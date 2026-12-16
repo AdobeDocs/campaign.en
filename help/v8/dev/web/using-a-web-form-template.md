@@ -24,7 +24,11 @@ subfeature_v2:
 ---
 # Use a web form template{#using-a-web-form-template}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to convert an existing form into a template and create a new form template so that you can re-use its configuration and create new forms.
+
+>[!ENDSHADEBOX]
 
 Form templates are re-usable configurations which let you create new forms. By default, form templates are stored with Web application templates in the **[!UICONTROL Resources > Templates > Web application templates]** node.
 

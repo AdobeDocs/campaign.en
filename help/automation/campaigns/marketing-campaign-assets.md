@@ -24,6 +24,12 @@ topic_v2:
 ---
 # Manage assets and documents {#manage-assets-documents}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to associate various documents with a campaign and create a delivery outline for direct mail so that you can structure external elements to be associated with the delivery according to certain criteria.
+
+>[!ENDSHADEBOX]
+
 You can associate various documents with a campaign: reports, photos, web pages, diagrams, etc. These documents can be in any format.
 
 In a campaign you can also refer to other items, such as promotional coupons, special offers relating to a specific brand or store, etc. When these elements are included in an outline, they can be associated with a direct mail delivery. [Learn more](#associating-and-structuring-resources-linked-via-a-delivery-outline).

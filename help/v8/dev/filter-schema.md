@@ -38,6 +38,12 @@ topic_v2:
 ---
 # Filter schemas{#filter-schemas}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to filter schema access with system filters, protect built-in schemas, and modify their system filters so that you can manage the read and write permissions of entities detailed in schemas.
+
+>[!ENDSHADEBOX]
+
 ## System filters {#system-filters}
 
 You can filter schema access to specific users, depending on their permissions. System filters let you manage the read and write permissions of entities detailed in schemas, using **readAccess** and **writeAccess** parameters.

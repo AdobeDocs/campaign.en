@@ -26,7 +26,11 @@ topic_v2:
 ---
 # About offers simulation{#about-offers-simulation}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a simulation with execution settings, a scope, and reporting axes so that you can test and refine offer propositions without over or under soliciting a target.
+
+>[!ENDSHADEBOX]
 
 The **Simulation** module lets you test the distribution of offers belonging to a category or an environment before sending your proposition to recipients.
 

@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Data extraction (file){#extraction-file}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to name the output file, select the data and add columns with aggregate functions, and add a post-process to zip or encrypt files so that you can extract data from a workflow table in an external file.
+
+>[!ENDSHADEBOX]
+
 You can extract data from a workflow table in an external file using the **[!UICONTROL Data extraction (file)]** activity.
 
 >[!CAUTION]

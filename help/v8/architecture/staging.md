@@ -37,6 +37,12 @@ topic_v2:
 ---
 # Campaign API staging mechanism
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a custom schema, enable the staging mechanism, and update the database structure so that you can improve performance by redirecting ingestion APIs to the local database in an Enterprise (FFDA) deployment.
+
+>[!ENDSHADEBOX]
+
 In the context of an [Enterprise (FFDA) deployment](enterprise-deployment.md), blasting unitary calls is not recommended with regards to performances (latency & concurrency). Unless you are sending extremely low volume, batch operations **must** be used. In order to improve performance, ingestion APIs are redirected to the local database.
 
 Campaign staging capability is enabled by default on some built-in schemas. We can also enable it on any custom schema. Staging mechanism in a nutshell:

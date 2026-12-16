@@ -30,6 +30,12 @@ topic_v2:
 ---
 # Personalized coupons{#personalized-coupons}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create anonymous and individual coupons, insert a coupon into an email delivery, and manage insufficient coupons so that you can give your recipients enhanced value for products and services.
+
+>[!ENDSHADEBOX]
+
 Adding coupons to your deliveries can give your recipients enhanced value for products and services. You can use the Campaign coupon module to create a set of coupons that you expect to add to upcoming marketing offers. When you are ready to create a delivery, assign the applicable coupons. Since coupons are valid for a select period, an assigned coupon is uniquely linked to its delivery message. Also, Campaign confirms that there are enough coupons for the number of messages before the delivery is sent.
 
 >[!AVAILABILITY]

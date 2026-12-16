@@ -25,6 +25,12 @@ topic_v2:
 ---
 # Publish, track and use collected data{#publish-track-and-use-collected-data}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the survey dashboard, track responses in logs and reports, export answers, and use collected data in a targeting workflow so that you can share the link with your audience and track the responses.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
 >Surveys are not available for [Campaign FFDA deployments](../../architecture/enterprise-deployment.md).

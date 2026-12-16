@@ -32,6 +32,12 @@ role_v2:
 ---
 # Manage time zones{#managing-time-zones}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to choose the time zone of scheduled activities and override it for a specific activity, such as data import, so that you can link dates to their correct time zone.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign lets you manage time-lags between various countries concerned by the same instance. The applied configuration is configured during instance creation.
 
 In a workflow, you can adapt activity execution schedules and link a specific time zone to an activity or to the entire workflow. This configuration can be useful when importing the file, or within the framework of delivery scheduling.

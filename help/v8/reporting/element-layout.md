@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Element layout{#element-layout}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to define the options for each page, add a header and a footer, and use the Texts sub-tab so that you can centralize the texts used in the report and manage their translation.
+
+>[!ENDSHADEBOX]
 
 In addition to the various charts detailed [here](creating-a-chart.md#chart-types-and-variants), you can adapt the display and add elements to the report page(s).
 

@@ -26,6 +26,12 @@ topic_v2:
 ---
 # Use workflow data{#how-to-use-workflow-data}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to display and analyze the workflow temporary work table, use targetData fields in a delivery, and update lists and the database so that you can enrich message content personalization possibilities.
+
+>[!ENDSHADEBOX]
+
 You can use workflow activities to perform multiple tasks. Find below samples of usage to update the database by creating lists, manage subscriptions, send messages via a workflow, or enrich your deliveries and their audiences.
 
 A set of workflow use cases is available in [Workflow use cases](workflow-use-cases.md).

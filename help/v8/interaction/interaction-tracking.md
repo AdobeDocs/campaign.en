@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Real-time interaction history and reporting
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to view the proposition history of an offer, a recipient profile or an offer space, and read the Offer analysis report to get an overview of accepted or rejected propositions.
+
+>[!ENDSHADEBOX]
+
 >[!NOTE]
 >
 >These functionalities are only visible online and only to the **Delivery managers**.

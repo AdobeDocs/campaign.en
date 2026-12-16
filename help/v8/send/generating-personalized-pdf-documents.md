@@ -26,6 +26,12 @@ topic_v2:
 ---
 # Generate personalized PDF documents{#generating-personalized-pdf-documents}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to generate variable PDF documents for email attachments, build dynamic tables, and insert external images so that you can personalize a document with an image whose URL is entered in a field of the recipient.
+
+>[!ENDSHADEBOX]
+
 ## About variable PDF documents {#about-variable-pdf-documents}
 
 Adobe Campaign lets you generate variable PDF documents for email attachments from LibreOffice or Microsoft Word documents.

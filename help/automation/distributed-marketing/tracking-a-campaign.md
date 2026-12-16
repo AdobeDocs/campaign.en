@@ -21,7 +21,11 @@ role_v2:
 ---
 # Track a campaign{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to filter packages, edit packages, cancel a package, and reinitialize a package so that you can track campaign orders in the list of campaign packages.
+
+>[!ENDSHADEBOX]
 
 Central entity operators can track campaign orders in the list of campaign packages.
 

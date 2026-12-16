@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Defining web forms properties{#defining-web-forms-properties}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set form data storage, an error page, rendering, access control, and URL parameters so that you can fully configure and personalize web forms to satisfy your requirements.
+
+>[!ENDSHADEBOX]
 
 You can fully configure and personalize web forms to satisfy your requirements. The parameters must be entered in the properties window.
 

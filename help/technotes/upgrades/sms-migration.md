@@ -18,6 +18,12 @@ role_v2:
 ---
 # Moving to the new SMS connector v2
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn why to move to the new SMS connector v2 so that you can benefit from lower latency, higher throughput, and an SMS process that simplifies troubleshooting, and how to request the migration from Adobe with Managed Cloud Services.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign v8 introduces a new **dedicated SMS process connector** (v2), which offers improved performance and reliability compared to the legacy MTA-based SMS connector.
 
 ## Why Switch to the v2 connector

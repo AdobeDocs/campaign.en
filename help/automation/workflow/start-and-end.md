@@ -20,7 +20,11 @@ subfeature_v2:
 ---
 # Start and end{#start-and-end}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to mark the start and end of a workflow with the Start and End activities, interrupt tasks in progress, and disable the last transition to avoid unnecessary loads.
+
+>[!ENDSHADEBOX]
 
 The **[!UICONTROL Start]** and **[!UICONTROL End]** activities allow you to graphically mark the start and end of a workflow. These activities have no functional impact and are therefore optional.
 

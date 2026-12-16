@@ -33,7 +33,11 @@ subfeature_v2:
 ---
 # Importing and exporting audiences{#importing-and-exporting-audiences}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to import audiences from Audience Manager into Adobe Campaign and export a Campaign audience with a workflow so that you can find and use your new audience after synchronization.
+
+>[!ENDSHADEBOX]
 
 ## Importing an audience {#importing-an-audience}
 

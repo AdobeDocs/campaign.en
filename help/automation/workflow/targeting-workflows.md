@@ -32,6 +32,12 @@ topic_v2:
 ---
 # Create a targeting workflow{#target-data}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set targeting and filtering dimensions, create queries with additional data, segment data with Union, Intersection, Exclusion and Split, and manage data so that you can build several delivery targets.
+
+>[!ENDSHADEBOX]
+
 Workflow can be used to query the database and segment your data. Campaign workflow module is a powerfull tool to perform data management activities, extract, enrich and transform data, manage audiences, and refine populations.
 
 Targeting workflows enable you to build several delivery targets. You can create queries, define unions or exclusions based on specific criteria, add scheduling, thanks to workflow activities. The result of this targeting can be transferred automatically to a list which can serve as the target of delivery actions

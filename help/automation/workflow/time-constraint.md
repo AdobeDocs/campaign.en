@@ -20,6 +20,12 @@ subfeature_v2:
 ---
 # Time constraint{#time-constraint}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set the time frame of a Time constraint activity and choose whether to re-start the task outside it so that you can postpone the execution of a task or abandon it.
+
+>[!ENDSHADEBOX]
+
 A **Time constraint** activity lets you postpone the execution of a task or abandon it.
 
 Enter the label for the activity and specify the time frame during which the workflow task is allowed to execute. The workflow will only run during this defined execution window and will remain paused outside of it.

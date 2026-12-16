@@ -35,7 +35,11 @@ subfeature_v2:
 ---
 # Monitor jobs execution {#monitoring-job-execution}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to read the log messages and rejected records of a job and check its Status so that you can track the execution of your import and export jobs directly from the list of import/export jobs.
+
+>[!ENDSHADEBOX]
 
 You can track the execution of your import and export jobs directly from the list of import/export jobs.
 

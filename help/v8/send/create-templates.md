@@ -43,6 +43,12 @@ topic_v2:
 ---
 # Work with delivery templates {#work-with-delivery-template}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to duplicate a built-in template, convert a delivery, create a template from scratch, and use templates so that you can reuse a configuration to facilitate and standardize your implementation.
+
+>[!ENDSHADEBOX]
+
 ## Get started with delivery templates
 
 Each delivery is created based on a template. A template is a configuration which can be reused to facilitate and standardize your implementation. You can use a built-in or a custom template. 

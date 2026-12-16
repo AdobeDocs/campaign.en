@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Target mapping{#target-mapping}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create the schemas linked to your custom table, run the target mapping creation assistant, and use the mapping as the target of a delivery so that you can use your custom table.
+
+>[!ENDSHADEBOX]
+
 Target mapping creation is necessary in two cases:
 
 * if you use a recipient table other than the one provided by Adobe Campaign,

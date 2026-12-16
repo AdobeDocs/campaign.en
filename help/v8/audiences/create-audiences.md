@@ -29,6 +29,12 @@ level_v2:
 ---
 # Create an audience in a list {#create-segments}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a list of contacts, convert filtered contacts to a list, and create a list with a workflow so that you can create and organize your audiences.
+
+>[!ENDSHADEBOX]
+
 Use Campaign lists to create and organize your audiences.
 
 A list is a static set of contacts which can be targeted in delivery actions or updated during an import or another workflow action. For example, a population extracted from the database via a query can be stored as a list.

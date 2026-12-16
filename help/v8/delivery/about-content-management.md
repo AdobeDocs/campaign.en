@@ -39,6 +39,12 @@ topic_v2:
 ---
 # About content management{#about-content-management}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn what the Content management module offers, including structured message editing and document generation in multiple formats, and its constraints, so that you can create, validate, and publish your messages.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign Content Manager module is a specific [built-in package](../architecture/built-in-packages.md) that you can install to create recurrent newsletters or website. It can help you to create, validate, and publish your messages.
 
 >[!NOTE]

@@ -18,6 +18,12 @@ role_v2:
 ---
 # 64-bit schemas {#sixty-four-bit-tables}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn what limitations apply to the 64-bit schemas and which schemas and attributes changed from 32 to 64 bits so that you can see the changes made to facilitate the transition from Campaign Standard to Campaign v8.
+
+>[!ENDSHADEBOX]
+
 In order to facilitate the transition from Campaign Standard to Campaign v8, several tables have been changed from 32 to 64 bits. Indeed, Campaign Standard supports 64-bit PK in several out-of-the-box schemas, whereas Campaign v8 supports 32-bit PK in most schemas.
 
 ## Limitations

@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Post messages on X (Twitter) with Adobe Campaign {#post-tw-messages}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create and publish an X post and send direct messages to followers, with proofs, so that you can get an exact rendering on a private X test page before posting.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign comes with a **Social Marketing** module which lets you interact with your customers and prospects via X (formerly known as Twitter).
 
 Once the integration is configured, you can:

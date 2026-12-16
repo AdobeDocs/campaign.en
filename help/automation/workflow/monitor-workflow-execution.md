@@ -35,6 +35,12 @@ topic_v2:
 ---
 # Monitor workflow execution {#monitoring-workflow-execution}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to display progress, read logs, handle errors, prevent simultaneous executions, and delete obsolete data to avoid exponential growth of the database.
+
+>[!ENDSHADEBOX]
+
 This section presents information on how to monitor your workflows' execution.
 
 A use case on how to create a workflow that lets you monitor the status of a set of workflows that are "paused", "stopped" or "with errors" is also available in [Use case: supervise your workflows](workflow-supervision.md#supervising-workflows).

@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Configure the interface{#configuring-the-interface}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to change the Nms_DefaultRcpSchema variable, create a new form, and create a new type of folder so that you can view and dialog with the new recipient table in the Adobe Campaign interface.
+
+>[!ENDSHADEBOX]
+
 To view and dialog with the new recipient table in the Adobe Campaign interface, apply the following steps:
 
 * Create a new form to edit the content of the new recipient table.

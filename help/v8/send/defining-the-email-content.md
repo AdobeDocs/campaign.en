@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Define the email content {#defining-the-email-content}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to define the sender, subject, and message content, insert emoticons and images, and add a personalized barcode so that you can check your content in the Preview tab to avoid errors.
+
+>[!ENDSHADEBOX]
+
 ## Sender {#sender}
 
 To define the name and address of the sender which will appear in the header of messages sent, click the **[!UICONTROL From]** link.

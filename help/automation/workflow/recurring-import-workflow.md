@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Set up a recurring import workflow {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to set up a workflow template with Data loading, Enrichment, Split, Deduplication and Update data activities so that you can regularly import files with the same structure.
+
+>[!ENDSHADEBOX]
 
 Using a workflow template is a best practice if you need to regularly import files with the same structure.
 

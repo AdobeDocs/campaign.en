@@ -28,7 +28,11 @@ role_v2:
 ---
 # Offers by cell{#offers-by-cell}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to select the offer space, define subsets with filtering and limiting rules, and choose the offer for each subset in Interaction so that you can specify an offer to present for each segment.
+
+>[!ENDSHADEBOX]
 
 The **[!UICONTROL Offers by cell]** activity lets you distribute the inbound population (from a query for example) into several segments and to specify an offer to present for each of these segments.
 

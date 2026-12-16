@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Select the audience of your campaigns {#marketing-campaign-deliveries}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to send to a group, build the audience in a campaign workflow, and add a control group so that you can monitor recipients behavior after message delivery.
+
+>[!ENDSHADEBOX]
+
 In a marketing campaign, for each delivery, you can define:
 
 * The target audience. You can send messages to a [list of recipient](#send-to-a-group) or build an [audience in a workflow](#build-the-main-target-in-a-workflow)

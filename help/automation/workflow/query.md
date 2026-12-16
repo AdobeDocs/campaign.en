@@ -30,7 +30,11 @@ role_v2:
 ---
 # Query{#query}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to build a query that selects a target, add data to it, and apply best practices for joins and indexes so that you can limit the workload on the database and improve user experience.
+
+>[!ENDSHADEBOX]
 
 ## Create a query {#creating-a-query}
 

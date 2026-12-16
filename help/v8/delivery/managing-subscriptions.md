@@ -41,6 +41,12 @@ topic_v2:
 ---
 # Manage subscriptions{#managing-subscriptions}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create an information service, add and delete subscribers, deliver to them, and set up subscription and unsubscription mechanisms to automate the processes and subscriber management.
+
+>[!ENDSHADEBOX]
+
 ## About information services {#about-information-services}
 
 An information service comprises:

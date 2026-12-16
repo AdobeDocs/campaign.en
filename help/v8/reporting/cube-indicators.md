@@ -35,6 +35,12 @@ topic_v2:
 ---
 # Create a cube{#create-a-cube}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select the work table, define dimensions, and build indicators for a cube so that you can export data directly in a report or insert a pivot table based on a cube.
+
+>[!ENDSHADEBOX]
+
 ## Cube workspace {#cube-workspace}
 
 To access cubes, browse to **[!UICONTROL Administration > Configuration > Cubes]** from Campaign explorer.

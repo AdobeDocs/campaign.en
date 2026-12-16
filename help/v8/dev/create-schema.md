@@ -37,6 +37,12 @@ topic_v2:
 ---
 # Create a new schema {#create-new-schema}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to open the Data schemas node, use the Edit, Preview and Documentation tabs, and create a contract table schema so that you can store first and last names and email addresses of holders and co-holders.
+
+>[!ENDSHADEBOX]
+
 To edit, create and configure the schemas, click the **[!UICONTROL Administration > Configuration > Data schemas]** node of the Adobe Campaign Client Console.
 
 >[!NOTE]

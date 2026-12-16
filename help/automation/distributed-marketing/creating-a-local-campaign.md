@@ -26,7 +26,11 @@ topic_v2:
 ---
 # Create a local campaign{#creating-a-local-campaign}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to create a local campaign template, create the campaign package, and order a campaign so that you can meet a local communication need using a campaign template set up and configured by the central entity.
+
+>[!ENDSHADEBOX]
 
 A local campaign is an instance created from a template referenced in the list of **[!UICONTROL campaign packages]** with a **specific execution schedule**. Its aim is to meet a local communication need using a campaign template that was set up and configured by the central entity. The main stages for implementing a local operation are as follows:
 

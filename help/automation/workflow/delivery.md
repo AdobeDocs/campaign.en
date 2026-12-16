@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Delivery{#delivery}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure the Delivery activity by choosing the delivery, recipients, content, and action to execute so that you can create, prepare, start, or send a proof of a delivery.
+
+>[!ENDSHADEBOX]
+
 A **Delivery**-type activity lets you create a delivery action. It can be constructed using input elements.
 
 To configure it, edit the activity and enter the delivery options.

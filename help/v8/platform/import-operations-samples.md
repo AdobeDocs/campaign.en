@@ -34,7 +34,11 @@ topic_v2:
 ---
 # Generic import samples {#import-operations-samples}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to import a list of recipients, import new records from a text file, and update, insert or enrich records so that you can give priority to the values in the database or in the text file.
+
+>[!ENDSHADEBOX]
 
 ## Import from a list of recipients {#example--import-from-a-list-of-recipients}
 

@@ -26,7 +26,11 @@ role_v2:
 ---
 # Intersection{#intersection}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to configure the Intersection activity, generate a complement, and combine three queries so that you can extract the population that is common to all inbound activity results.
+
+>[!ENDSHADEBOX]
 
 An **Intersection**-type activity creates a target from the intersection of the targets received.
 

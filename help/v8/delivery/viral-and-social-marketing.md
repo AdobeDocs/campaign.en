@@ -39,6 +39,12 @@ topic_v2:
 ---
 # Viral and social marketing{#viral-and-social-marketing}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to add social network sharing links and forward to a friend so that delivery recipients or website visitors can share information with their network, and how to track the sharing.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign lets you set up tools to encourage viral marketing.
 
 This lets delivery recipients or website visitors share information with their network: from adding a link to their X (formerly known as Twitter) profile to sending a message to a friend.

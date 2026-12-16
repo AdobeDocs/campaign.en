@@ -34,6 +34,12 @@ topic_v2:
 ---
 # Adobe Campaign built-in reports {#ootb-reports}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the list of key reports on the Campaign home page so that you can access delivery data quickly, open built-in reports from the Reports tab, and understand data freshness and email delivery rates.
+
+>[!ENDSHADEBOX]
+
 This page provides the list of Adobe Campaign built-in reports, their content and their context. Adobe Campaign provides a range of built-in reports, accessible with the Client Console or an internet browser.
 
 The following types of report are available:

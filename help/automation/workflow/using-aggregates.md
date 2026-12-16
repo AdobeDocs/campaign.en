@@ -20,7 +20,11 @@ subfeature_v2:
 ---
 # Use aggregates{#using-aggregates}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to calculate the last known creation date with an aggregate, link it to each recipient, and filter with a split activity so that you can automatically identify the last recipients added to the database.
+
+>[!ENDSHADEBOX]
 
 This use case details how to automatically identify the last recipients added to the database.
 

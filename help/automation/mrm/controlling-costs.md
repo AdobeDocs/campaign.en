@@ -30,6 +30,12 @@ topic_v2:
 ---
 # Control costs{#controlling-costs}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a budget, add expense categories, and follow how costs are committed, calculated, and charged so that you can monitor the amounts allocated, reserved, committed, and spent from the same view.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign lets you control scheduled, committed and invoiced marketing costs, and break them down by category using the Marketing Resource Management module.
 
 The costs committed for the various processes of a campaign are charged to a budget defined in advance by the marketing department. The amounts can be broken down into several categories to make the information more readable and to provide more detailed reporting of marketing investments.

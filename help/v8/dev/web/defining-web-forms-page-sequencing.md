@@ -24,7 +24,11 @@ subfeature_v2:
 ---
 # Define web forms page sequencing{#defining-web-forms-page-sequencing}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to insert a jump, use the Test box so that you can display different pages depending on the answers provided by users, add scripts, and personalize the end page.
+
+>[!ENDSHADEBOX]
 
 The form can contain one or more pages. It is built via a diagram which lets you sequence pages, testing, script execution, page jump and recording steps. Global diagram design mode is the same as for a Campaign workflow.
 

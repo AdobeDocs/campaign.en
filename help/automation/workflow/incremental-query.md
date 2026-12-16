@@ -26,7 +26,11 @@ role_v2:
 ---
 # Incremental query{#incremental-query}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to schedule an incremental query and set its history in days so that you can periodically select a target based on a criterion while excluding the people already targeted.
+
+>[!ENDSHADEBOX]
 
 An incremental query lets you periodically select a target based on a criterion, while excluding the people already targeted for this criterion.
 

@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Design and send emails
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create an email delivery with personalized data, a tracked link, and a mirror page, then test and validate it so that you can send personalized emails to the target population.
+
+>[!ENDSHADEBOX]
+
 With Adobe Campaign, create email deliveries to send personalized emails to the target population. [Learn more](../send/send.md)
 
 >[!NOTE]

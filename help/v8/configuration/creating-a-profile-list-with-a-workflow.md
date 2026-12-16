@@ -28,6 +28,11 @@ role_v2:
 ---
 # Creating a profile list with a workflow{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to build a targeting workflow with a Query activity and a List update activity, then run it so that you can create a List type list based on the new recipient table.
+
+>[!ENDSHADEBOX]
 
 To create a **[!UICONTROL List]** type list based on the new recipient table, you need to create a targeting workflow which will generate the list. 
 

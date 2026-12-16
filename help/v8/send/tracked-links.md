@@ -32,6 +32,12 @@ topic_v2:
 ---
 # Configure tracked links {#how-to-configure-tracked-links}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to display URLs, set the tracking mode and category of each link, and enclose URLs in delimiters so that you can track recipient behavior and avoid broken links.
+
+>[!ENDSHADEBOX]
+
 For each delivery, you can track the reception of messages and the activation of the links inserted in the message content. This lets you track the behavior of recipients following the delivery actions which they were targeted by.
 
 >[!NOTE]

@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Add an Enumeration type calculated field {#adding-an-enumeration-type-calculated-field}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to add an Enumerations type calculated field to a query and handle missing enumeration values with a warning or an error, so that you can make the query result easier to read.
+
+>[!ENDSHADEBOX]
+
 Here we want to create a query with an **[!UICONTROL Enumerations]** type calculated field. This field will generate an additional column in the data preview window. This column will specify the numeric values returned as a result for each recipient (0, 1 and 2). A gender will be assigned to each value in the new column: "Male" for "1", "Female" for "2" or "Not indicated" if the value equals "0".
 
 * Which table needs to be selected?

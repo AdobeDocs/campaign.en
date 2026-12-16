@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Send and monitor your emails  {#send-and-monitor-emails}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to monitor your email delivery, understand the Campaign MTA, and follow Email Feedback Service statuses so that you can confirm messages were correctly sent.
+
+>[!ENDSHADEBOX]
+
 When the delivery is configured and ready to be sent, make sure you have run the delivery analysis. [Learn more](delivery-analysis.md)
 
 Once done, confirm the delivery to launch the delivery of messages.

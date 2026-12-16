@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Create a summary list{#creating-a-summary-list}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to collect and load a Purchases file, enrich the data through a link to a reference table, and write it to a summary list so that you can create a global view of the enriched data.
+
+>[!ENDSHADEBOX]
+
 This use case details the creation of a workflow which, after collecting files and following several enrichments, lets you create a summary list. The example is based on a list of contacts who made purchases in a store.
 
 ![Workflow diagram: File collector, Data loading (file), Enrichment, Update data, Enrichment 2, List update and a Wait.](assets/uc2_enrich_overview.png)

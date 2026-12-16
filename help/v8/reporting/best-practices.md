@@ -37,7 +37,11 @@ topic_v2:
 ---
 # Reporting best practices{#best-practices-reporting}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to analyze your reporting needs, then optimize data volume, queries, and performance so that you can improve the creation, use and durability of a report.
+
+>[!ENDSHADEBOX]
 
 ## Analyze your needs{#analyzing-needs}
 

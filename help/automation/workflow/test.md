@@ -20,7 +20,11 @@ subfeature_v2:
 ---
 # Test{#test}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to define conditions as JavaScript expressions in a Test activity and calculate a result in the initialization script so that you can reuse the result in different conditions.
+
+>[!ENDSHADEBOX]
 
 A **Test** type activity activates the first transition that satisfies the condition associated with it. If no condition is satisfied and if the **[!UICONTROL Use the default fork]** option is activated, the default transition will be activated.
 

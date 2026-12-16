@@ -36,6 +36,12 @@ topic_v2:
 ---
 # Create and send push notifications{#push-notifications-create}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create iOS and Android push notifications from delivery templates, set up Application variables, and preview, test, and monitor them so that you can send notifications to iOS and Android devices.
+
+>[!ENDSHADEBOX]
+
 Mobile app deliveries let you send notifications to iOS and Android devices.
 
 Before beginning to send push notifications with Adobe Campaign, you need to ensure configurations and integrations are in place on the mobile app and for tags in Adobe Experience Platform. [Learn more about push configuration.](push-settings.md).

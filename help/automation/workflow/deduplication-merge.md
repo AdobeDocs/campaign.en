@@ -26,7 +26,11 @@ topic_v2:
 ---
 # Use the Deduplication activity's Merge functionality {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to activate the Merge functionality, configure rules for name, mobile phone, and phone fields, and review the merged record so that you can keep the oldest phone number or most recent name.
+
+>[!ENDSHADEBOX]
 
 ## About this use case {#about-this-use-case}
 

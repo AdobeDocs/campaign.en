@@ -35,6 +35,12 @@ topic_v2:
 ---
 # Audit trail{#audit-trail}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to access Audit trail, check the last modifications made to your entities, and enable or disable it for a specific activity so that you can save some space on the database.
+
+>[!ENDSHADEBOX]
+
 The **[!UICONTROL Audit trail]** functionality within Adobe Campaign offers a granular record of all modifications made to important entities within your instance, typically those that significantly impact a smooth operation of the instance. Functioning as a real-time log, it captures a detailed list of actions and events as they occur. 
 
 >[!NOTE]

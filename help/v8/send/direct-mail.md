@@ -30,6 +30,12 @@ topic_v2:
 ---
 # Create direct mail deliveries
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a direct mail delivery, define its audience and file content, and validate it so that you can share an extraction file with the provider who will deliver messages to the target populations.
+
+>[!ENDSHADEBOX]
+
 Direct mail deliveries let you generate an extraction file which contains data on the target population. You can then share this file with the provider who will deliver messages to the target populations.
 
 Steps to generate the file are:

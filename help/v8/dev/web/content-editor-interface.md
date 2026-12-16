@@ -28,7 +28,11 @@ subfeature_v2:
 ---
 # Content editor interface{#content-editor-interface}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the editing window, global options, block options, and content toolbar so that you can view, modify and check the state of the content.
+
+>[!ENDSHADEBOX]
 
 ## Editing window {#editing-window}
 

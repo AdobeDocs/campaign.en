@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Campaign Enhanced Security add-on {#enhanced-security}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set up Secure Customer-Managed Key integration and Secure Virtual Private Network tunneling so that you can make your network connection more secure and provide improved security for your resources.
+
+>[!ENDSHADEBOX]
+
 This page is part of Adobe's [publicly available recommended secure configuration guidance](security.md#public-guidance) for Campaign v8.
 
 To make your network connection more secure and provide improved security for your resources, [!DNL Adobe Campaign] offers a new **Enhanced security** add-on.

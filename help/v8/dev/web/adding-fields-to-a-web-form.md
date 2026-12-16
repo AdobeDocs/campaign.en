@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Add fields to a web form{#adding-fields-to-a-web-form}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to add input fields, drop-down lists, checkboxes, radio buttons, grids, and captchas to a web form so that you can let users enter information and select options.
+
+>[!ENDSHADEBOX]
 
 In a Web form, fields enable users to enter information and select options. Web forms can offer input fields, selection fields, static and advanced content (captchas, subscriptions, etc.).
 

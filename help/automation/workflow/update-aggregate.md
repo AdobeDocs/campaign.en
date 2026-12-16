@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Update aggregate{#update-aggregate}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select the cube and aggregate to update, configure a full or partial update, and add a Scheduler activity so that you can set up the frequency of calculation updates.
+
+>[!ENDSHADEBOX]
+
 Aggregates defined in [cubes](../../v8/reporting/gs-cubes.md) for reporting purposes can be updated with a specific activity. A **[!UICONTROL Workflow]** tab is available when configuring the aggregate.
 
 Learn more about cubes and aggregates in [Aggregates in cubes](../../v8/reporting/customize-cubes.md#calculate-and-use-aggregates).

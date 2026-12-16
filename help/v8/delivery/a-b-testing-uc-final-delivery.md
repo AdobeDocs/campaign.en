@@ -30,6 +30,12 @@ role_v2:
 ---
 # AB testing: Define the final delivery {#step-6--defining-the-final-delivery}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to connect the JavaScript code activity to the remaining Delivery activity and finish the workflow with it so that you can approve the prepared delivery and start the sending.
+
+>[!ENDSHADEBOX]
+
 Once the script is created to select the A/B test winner, you can define the parameters of the final delivery.
 
 1. Connect the **[!UICONTROL JavaScript code]** activity to the remaining **[!UICONTROL Delivery]** activity.

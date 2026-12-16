@@ -35,6 +35,12 @@ topic_v2:
 ---
 # Update Adobe Experience Platform profiles from Adobe Campaign landing pages {#ac-aep-lp}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set up an OAuth connection, an HTTP API Source connection, authentication options, JavaScript codes, and the landing page workflow so that you can synchronize profile data seamlessly between landing pages and Adobe Experience Platform.
+
+>[!ENDSHADEBOX]
+
 The integration between Adobe Campaign and Adobe Experience Platform allows you to synchronize profile data seamlessly between your Adobe Campaign landing pages and Adobe Experience Platform. With this integration, you can:
 
 * Retrieve Adobe Experience Platform profile attributes to display updated information in Adobe Campaign landing pages,

@@ -29,6 +29,12 @@ level_v2:
 ---
 # Campaign user interface settings {#ui-settings}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to manage and customize lists by loading more records, adding and removing columns, saving a list configuration, and sorting data so that you can display more information or hide unused columns.
+
+>[!ENDSHADEBOX]
+
 ## Default units {#default-units}
 
 In Adobe Campaign, for fields which express a duration (e.g. validity period of the resources, approval deadline for a task, etc.), values can be expressed in the following **units**:

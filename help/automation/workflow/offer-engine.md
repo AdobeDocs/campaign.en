@@ -28,6 +28,12 @@ role_v2:
 ---
 # Offer engine{#offer-engine}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to define a call to the offer engine with the offer space, contact date and number of offers to keep so that you can enrich inbound population data with an offer calculated by the engine before a delivery.
+
+>[!ENDSHADEBOX]
+
 The **[!UICONTROL Offer engine]** activity lets you define a call to the offer engine prior to a delivery.
 
 This activity works on the same principle as the enrichment activity with an engine call, by enriching the inbound population data with an offer calculated by the engine, before a delivery.

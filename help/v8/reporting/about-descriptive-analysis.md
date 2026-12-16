@@ -31,6 +31,12 @@ topic_v2:
 ---
 # What is descriptive analysis {#about-descriptive-analysis}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create quantitative or qualitative descriptive analysis reports with the assistant, then share or export them, so that you can produce statistics on the data in the database.
+
+>[!ENDSHADEBOX]
+
 In order to produce statistics on the data in the database, create descriptive analysis reports using the dedicated assistant and adapt their content and presentation to suit your needs.
 
 These reports concern populations and should only be used to analyze small data volumes.

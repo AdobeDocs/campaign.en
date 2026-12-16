@@ -52,6 +52,12 @@ topic_v2:
 ---
 # Understand delivery failures {#delivery-failures}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to distinguish hard bounces from soft bounces, read synchronous and asynchronous errors, manage retries, and troubleshoot failed deliveries so that you can diagnose and resolve common delivery failure issues.
+
+>[!ENDSHADEBOX]
+
 Bounces are the result of a delivery attempt and failure where the ISP provides back failure notices. Bounce handling processing is a critical part of list hygiene. After a given email has bounced several times in a row, this process flags it for suppression.
 
 This process prevents systems from continuing to send invalid email addresses. Bounces are one of the key pieces of data that ISPs use to determine IP reputation. Keeping an eye on this metric is important. "Delivered" versus "bounced" is probably the most common way of measuring the delivery of marketing messages: the higher the delivered percentage is, the better.

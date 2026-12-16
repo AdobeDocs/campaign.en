@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Use case: create a referral form{#use-case-creating-a-refer-a-friend-form}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to build a competition Web form with a referral block, link the referrer to the referee in a script, and deliver a message so that you can offer a competition to the recipients in the database.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
 >Surveys are not available for [Campaign FFDA deployments](../../architecture/enterprise-deployment.md).

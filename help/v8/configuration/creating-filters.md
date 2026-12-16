@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Create filters{#creating-filters}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a predefined filter for your new recipient table so that it is available in the target selection window with the same functionalities as segments for recipients.
+
+>[!ENDSHADEBOX]
+
 Just like the built-in recipient table provided with Adobe Campaign, the new recipient table may receive a batch of predefined filters.
 
 These filters will be available in the target selection window with the same functionalities as segments for recipients (using parameter input forms, folders, etc.).

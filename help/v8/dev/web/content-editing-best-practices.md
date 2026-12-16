@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Content editing best practices{#content-editing-best-practices}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn what guidelines to follow for HTML templates, which formats and code pages the Digital Content Editor supports, and what status messages mean so that you can follow the recommendations for the editor's optimal operation.
+
+>[!ENDSHADEBOX]
 
 To ensure the editor's optimal operation, we recommend observing the following guidelines:
 

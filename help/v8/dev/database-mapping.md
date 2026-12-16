@@ -33,6 +33,12 @@ level_v2:
 ---
 # Database mapping{#database-mapping}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how the SQL names and field constraints of a schema are generated and how to store fields in XML so that you can add fields without needing to modify the physical structure of the database.
+
+>[!ENDSHADEBOX]
+
 The SQL mapping of our example schema gives the following XML document:
 
 ```sql

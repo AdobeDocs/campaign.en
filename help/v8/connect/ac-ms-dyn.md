@@ -41,6 +41,12 @@ topic_v2:
 ---
 # Work with Campaign and Microsoft Dynamics 365{#crm-ms-dynamics}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure Microsoft Dynamics 365, create the Campaign external account, select tables to synchronize, and synchronize enumerations so that you can pass contacts to Adobe Campaign and share campaign performance data back.
+
+>[!ENDSHADEBOX]
+
 Activate your CRM data on cross-channel communication: learn how to pass on contacts from **Microsoft Dynamics 365** to Adobe Campaign, and share campaign performance data (sends, opens, clicks, and bounces) back from Adobe Campaign to Microsoft Dynamics 365.
 
 Once configuration is done, data synchronization between systems is carried out via a dedicated workflow activity. [Learn more](crm-data-sync.md).

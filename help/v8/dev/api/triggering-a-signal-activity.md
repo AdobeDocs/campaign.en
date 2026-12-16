@@ -25,6 +25,12 @@ level_v2:
 ---
 # Triggering a signal activity {#triggering-a-signal-activity}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to perform a GET request to retrieve the trigger URL and a POST request with the source and parameters attributes so that you can easily integrate your Campaign automations with your external system.
+
+>[!ENDSHADEBOX]
+
 In an Adobe Campaign Standard workflow, there can be one or more **External signal** activities. These activities are 'listeners' that wait to be triggered.
 
 Campaign Standard APIs let you trigger an **External signal** activity to call a workflow. The API call can include parameters that will be ingested into the workflow's event variables (an audience name to target, a file name to import, a part of message content, etc.). This way, you can easily integrate your Campaign automations with your external system.

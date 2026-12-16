@@ -39,6 +39,12 @@ topic_v2:
 ---
 # Extend a schema{#extend-schemas}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create an extension schema, update the database structure, and adapt the input form so that you can customize Campaign datamodel to meet the needs of your implementation.
+
+>[!ENDSHADEBOX]
+
 As a technical user, you can customize Campaign datamodel to meet the needs of your implementation: add elements to an existing schema, modify an element in a schema or delete elements.
 
 Key steps to customize Campaign datamodel are:

@@ -26,7 +26,11 @@ topic_v2:
 ---
 # Create a collaborative campaign{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to create a collaborative campaign by form, by campaign, by target approval, or as a simple campaign, and create a campaign package so that you can make a campaign available to local entities.
+
+>[!ENDSHADEBOX]
 
 The central entity creates collaborative campaigns from **Distributed Marketing** campaign templates. Refer to [Get started with distributed marketing](about-distributed-marketing.md).
 

@@ -33,7 +33,11 @@ topic_v2:
 ---
 # Properties of the report{#properties-of-the-report}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to edit the general properties, control access, translate the report, and personalize HTML rendering and the error page so that you can configure your report to suit your needs.
+
+>[!ENDSHADEBOX]
 
 You can fully personalize and configure your report to suit your needs. To do this, edit its properties. Report properties are accessed via the **[!UICONTROL Properties]** button above the activity sequence chart.
 

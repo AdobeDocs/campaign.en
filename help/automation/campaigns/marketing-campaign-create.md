@@ -28,6 +28,12 @@ topic_v2:
 ---
 # Create programs and campaigns{#create-programs-and-campaigns}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create the plans and programs hierarchy, create a campaign, and use the campaign dashboard so that you can manage and orchestrate marketing actions.
+
+>[!ENDSHADEBOX]
+
 Campaign orchestration components are found in the **[!UICONTROL Campaigns]** tab: here you can see an overview of the marketing programs and campaigns, and their associated elements. 
 
 A marketing program is made up of campaigns, which are made up of deliveries, resources, etc. All the information concerning deliveries, budgets, reviewers and linked documents are grouped in the campaign.

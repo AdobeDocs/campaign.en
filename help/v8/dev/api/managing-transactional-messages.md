@@ -28,6 +28,12 @@ level_v2:
 ---
 # Managing transactional messages {#managing-transactional-messages}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to send a transactional event with the REST Transactional Messages API, set the request header and body, and check the event status so that you can integrate the triggering of the event into your website.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
 >For now, transactional messaging using REST APIs is available for the email and SMS channels. It is only available for transactional events (enrichment data is available via payload only, similar to how Adobe Campaign V8 operates).

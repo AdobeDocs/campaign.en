@@ -28,6 +28,12 @@ topic_v2:
 ---
 # Interacting with custom resources {#interacting-with-custom-resources}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the customResources endpoint to expose Campaign custom resources in REST so that you can integrate custom entities with external endpoints, and how to perform creation, update, or deletion.
+
+>[!ENDSHADEBOX]
+
 The **/customResources** endpoint allows you to expose the Campaign custom resources in REST. Based on this API, an integration between custom entities and external endpoints is available.
 
 The /customResources endpoint has exactly the as the /profileAndServices endpoint.

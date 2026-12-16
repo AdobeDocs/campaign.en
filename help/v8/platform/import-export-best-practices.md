@@ -38,7 +38,11 @@ topic_v2:
 ---
 # Import and export best practices {#import-export-best-practices}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use workflow templates, flat file formats, compression and delta mode, and maintain consistency, so that you can keep data consistent within the database and avoid common errors.
+
+>[!ENDSHADEBOX]
 
 Being cautious and following the few simple rules detailed below will help a lot in ensuring data consistency within the database and in avoiding common errors during database update or data exports.
 

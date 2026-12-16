@@ -24,7 +24,11 @@ feature_v2:
 ---
 # Execution settings{#execution-settings}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to schedule a simulation for a time of low activity based on priority and log SQL queries in the journal in order to optimize Adobe Campaign performance and detect possible malfunctions.
+
+>[!ENDSHADEBOX]
 
 When creating a simulation, you can specify execution settings if necessary. These settings let you execute the simulation during a time of low activity depending on its priority, or record SQL queries in the log. This stage is optional.
 

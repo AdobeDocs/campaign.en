@@ -20,7 +20,11 @@ subfeature_v2:
 ---
 # Send personalized alerts to operators{#sending-personalized-alerts-to-operators}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to save the query population to an instance variable, test the population count, and set up the Alert activity so that you can send an operator the names of profiles who opened a newsletter but did not click.
+
+>[!ENDSHADEBOX]
 
 In this example, we want to send an alert to an operator that will contain the name of profiles who opened a newsletter but did not click the link it contains.
 

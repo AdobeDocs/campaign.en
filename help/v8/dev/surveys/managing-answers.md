@@ -22,6 +22,12 @@ subfeature_v2:
 ---
 # Manage answers{#managing-answers}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to store collected answers in archived fields, archive raw answers, and assign scores so that you can save a raw copy of the answers collected and use scores in tests or scripts.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
 >Surveys are not available for [Campaign FFDA deployments](../../architecture/enterprise-deployment.md).

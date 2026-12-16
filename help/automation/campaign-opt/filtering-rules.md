@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Filtering rules{#filtering-rules}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a filtering rule to prevent communications from being sent to recipients who are underage, condition it on the linked delivery or delivery outline, and use a filtering typology.
+
+>[!ENDSHADEBOX]
+
 Use filtering rules to select messages to exclude based on criteria defined in a query. These rules are linked to a targeting dimension.
 
 Filtering rules can be linked to other types of rules (control, pressure, etc.) in typologies, or grouped in a dedicated **Filtering** typology. [Learn more](#create-and-use-a-filtering-typology).
