@@ -29,7 +29,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create a filtering rule to prevent communications from being sent to recipients who are underage, condition it on the linked delivery or delivery outline, and use a filtering typology.
+**On this page:** Learn how to create a filtering rule to exclude messages based on criteria defined in a query, condition it on the linked delivery or delivery outline, and use a filtering typology.
 
 >[!ENDSHADEBOX]
 
