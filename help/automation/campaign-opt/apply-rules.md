@@ -31,7 +31,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to apply a typology to a delivery, restrict the application field of a rule, and adjust calculation frequency so that you avoid overloading the database for nothing.
+**On this page:** Learn how to apply a typology to a delivery, restrict the application field of a rule, and adjust the calculation frequency so that you do not re-calculate data every day and overload the database.
 
 >[!ENDSHADEBOX]
 
