@@ -26,6 +26,12 @@ role_v2:
 ---
 # Change dimension{#change-dimension}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select a new targeting dimension, configure how duplicates are handled, and add data in the Result tab so that you can shift the axis of the target as you build an audience.
+
+>[!ENDSHADEBOX]
+
 Use the **[!UICONTROL Change dimension]** activity to change the targeting dimension as you are building an audience. This activity shifts the axis depending on the data template and the input dimension. For example you switch from the "contracts" dimension to the "clients" dimension.
 
 You can also use this activity to define the additional columns of the new target, and define data deduplication criteria.

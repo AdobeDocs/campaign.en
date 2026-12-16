@@ -25,6 +25,12 @@ role_v2:
 ---
 # Recurring and periodic campaigns {#recurring-and-periodic-campaigns}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a template for recurring campaigns, create the recurring campaign, and create a periodic campaign so that you can have workflows and campaign instances created automatically based on a schedule.
+
+>[!ENDSHADEBOX]
+
 A **recurring campaign** is a campaign based on a specific template, whose workflows are configured to be executed according to an associated schedule. The targeting is duplicated on each execution and the various processes and target populations are tracked.  Once configured, recurring campaigns automatically create a new workflow (by duplicating the workflow template) and run it. For example, if you need to send monthly reminder to an audience segment, configure a recurring campaign so that at the beginning of each year, it creates 12 workflows, one for each month. [Learn more](#create-a-recurring-campaign)
 
 A **periodic campaign** is a campaign based on a specific template that lets you create campaign instances based on an execution schedule. Campaign instances are created automatically based on a periodic campaign template, depending on the frequency defined in the template schedule. [Learn more](#create-a-periodic-campaign)

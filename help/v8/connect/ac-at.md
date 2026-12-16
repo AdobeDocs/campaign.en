@@ -36,6 +36,12 @@ topic_v2:
 ---
 # Work with Campaign and Adobe Target
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to insert a dynamic image from Adobe Target, create redirect offers and audiences, and build an Experience Targeting Activity so that you can display a dynamic version of the content when a recipient opens an email.
+
+>[!ENDSHADEBOX]
+
 Connect Campaign and Target to include an offer from Adobe Target in an Adobe Campaign email delivery.
 
 This integration helps you to implement use cases as follows: when a recipient opens an email sent via Adobe Campaign, a call to Adobe Target allows you to display a dynamic version of the content. This dynamic version is computed depending on the rules specified beforehand when creating the email.

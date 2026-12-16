@@ -26,6 +26,12 @@ topic_v2:
 ---
 # Manage marketing resources{#managing-marketing-resources}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to add, lock, approve, and publish marketing resources, and link them to campaigns so that you can track the status and history of each resource at any time.
+
+>[!ENDSHADEBOX]
+
 Use Adobe Campaign to manage and track the marketing resources involved in the campaign life cycle. These marketing resources can be a whitepaper, a data file, a logo, or any other asset related to a campaign.
 
 For each marketing resource managed via Adobe Campaign, you can track its status and history at any time, and view the current version.

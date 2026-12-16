@@ -24,6 +24,11 @@ subfeature_v2:
 ---
 # Web forms answers{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to store answers in a database field or local variable, reuse collected information in fields and labels, and save answers with a storage box so that you can use form data across pages.
+
+>[!ENDSHADEBOX]
 
 ## Response storage fields {#response-storage-fields}
 

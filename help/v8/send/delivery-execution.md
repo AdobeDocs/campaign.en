@@ -36,6 +36,12 @@ topic_v2:
 ---
 # Send and monitor transactional messages {#delivery-execution}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to send and monitor transactional messages and use the Message Center reports and monitor thresholds so that you can control the activity and smooth running of the execution instances.
+
+>[!ENDSHADEBOX]
+
 ## Send messages{#send-transactional-msg}
 
 Once the enrichment is complete and a delivery template has been linked to the event, the delivery is sent from the execution instance.

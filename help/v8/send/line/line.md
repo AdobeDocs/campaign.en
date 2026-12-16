@@ -36,6 +36,12 @@ topic_v2:
 ---
 # Create LINE deliveries
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set up the LINE channel, create a delivery, define the content type, and access reports so that you can send LINE messages and measure the effectiveness of your delivery.
+
+>[!ENDSHADEBOX]
+
 LINE is an application for free instant messaging, voice and video calls, available on all mobile devices and on PC. You can use Adobe Campaign to send LINE messages.
 
 [!DNL LINE] can also be combined with the transactional message module to send real time messages on the [!DNL LINE] app installed in consumer mobile devices. For more on this, refer to this [page](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line) in the Campaign Classic v7 documentation.

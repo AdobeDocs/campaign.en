@@ -32,6 +32,12 @@ topic_v2:
 ---
 # Send-time optimization and predictive engagement scoring{#optimize-message-delivery}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn what the Predictive Send Time Optimization and Predictive Engagement Scoring models offer Managed Cloud Services customers so that you can predict optimal send times and the probability that a recipient engages with a message or opts out.
+
+>[!ENDSHADEBOX]
+
 Powered by AI and machine learning, Adobe Campaign’s Send-Time Optimization and Predictive Engagement Scoring can analyze and predict open rates, optimal send times, and probable churn based on historical engagement metrics.
 
 Adobe Campaign offers two new Machine Learning models: [Predictive Send Time Optimization](#predictive-send) and [Predictive Engagement Scoring](#predictive-scoring). These two models are machine-learning models that are specific to designing and delivering better customer journeys.

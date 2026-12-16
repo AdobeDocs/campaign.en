@@ -23,6 +23,12 @@ level_v2:
 ---
 # Email parameters {#email-parameters}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select message formats, set character encoding, and enable One-click List-unsubscribe so that you can display special characters properly and lower complaint rates while helping to protect your reputation.
+
+>[!ENDSHADEBOX]
+
 This section presents the options and parameters available from the delivery properties that are specific to email delivery.
 
 ## Use Email BCC {#email-bcc}

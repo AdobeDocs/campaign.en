@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Workflow HeatMap {#workflow-heatmap}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to customize and interpret the Workflow HeatMap as a Campaign administrator so that you can monitor the load on the instance, plan workflows accordingly, and find the longest workflows which can slow down the activity.
+
+>[!ENDSHADEBOX]
+
 Campaign Workflow HeatMap consists in a color-coded graphical representation of all the workflows that are currently running. It is only available to **Campaign Administrators**.
 
 ## Get started with the Workflow HeatMap {#about-the-workflow-heatmap}

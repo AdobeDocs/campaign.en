@@ -36,6 +36,12 @@ topic_v2:
 ---
 # Access tracking logs {#accessing-the-tracking-logs}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to view tracking in recipient profiles and in deliveries, and check the Tracking technical workflow so that you can analyze recipient behavior and identify engagement patterns.
+
+>[!ENDSHADEBOX]
+
 When the delivery has been sent and tracking activated, the **[!UICONTROL Tracking]** technical workflow is in charge of retrieving the tracking data. It is executed hourly by default.
 
 ## View tracking in recipient profiles {#recipient-tracking}

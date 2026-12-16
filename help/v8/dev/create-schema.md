@@ -37,6 +37,12 @@ topic_v2:
 ---
 # Create a new schema {#create-new-schema}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to open the Data schemas node, review a schema in the Edit, Preview, and Documentation tabs, and create a schema for a new table so that you can generate the corresponding table by updating the database structure.
+
+>[!ENDSHADEBOX]
+
 To edit, create and configure the schemas, click the **[!UICONTROL Administration > Configuration > Data schemas]** node of the Adobe Campaign Client Console.
 
 >[!NOTE]

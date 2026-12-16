@@ -25,6 +25,12 @@ level_v2:
 ---
 # Why using Campaign Standard APIs {#why-using-campaign-standard-apis}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how Campaign Standard APIs let existing systems integrate with the Campaign platform so that you can solve real-world problems in real-time, and how to import pre-designed API requests into Postman.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign Standard provides APIs which allow existing systems to integrate with the Campaign platform to solve real-world problems in real-time.
 
 Public websites like the sign-up or opt-out page need to connect to backend systems to store profile information. Backend systems like Adobe Campaign have the flexibility and power to ingest profile data into and to perform custom operations on it.

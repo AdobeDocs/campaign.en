@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Cells{#cells}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the Cells activity to view subsets as data columns and customize its input form with an additional tab, so that you can facilitate subset manipulation and leverage personalization capabilities.
+
+>[!ENDSHADEBOX]
+
 The **[!UICONTROL Cells]** activity provides a view of the various subsets as data columns. It facilitates subset manipulation and is also designed to leverage personalization capabilities.
 
 ![Cells tab of the Cells activity listing Subset 1 to 3 with filter, limitation, exclusion and segment code columns.](assets/wf_split_cells.png)

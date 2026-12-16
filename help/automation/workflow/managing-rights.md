@@ -28,7 +28,11 @@ role_v2:
 ---
 # Manage workflow permissions{#managing-rights}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to use the workflow operator groups and the WORKFLOW named right to create, start and stop workflows, and set an execution account so that you can map authorizations irrespective of the operator starting the execution.
+
+>[!ENDSHADEBOX]
 
 If they are not Administrators, Adobe Campaign operators need access rights for creating, executing or modifying workflows.
 

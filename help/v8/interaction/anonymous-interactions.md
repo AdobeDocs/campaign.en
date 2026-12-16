@@ -25,6 +25,12 @@ role_v2:
 ---
 # Anonymous interactions {#anonymous-interactions}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create an anonymous environment, identify visitors from their browser history, and store data of unidentified visitors so that you can suggest offers specifically aimed at this type of visitor.
+
+>[!ENDSHADEBOX]
+
 ## Environment for anonymous interactions {#environment-for-anonymous-interactions}
 
 By default, the Campaign **Interaction** module comes with a pre-configured environment to target the built-in recipient table (identified offers). If you need to target another table, a visitor table for anonymous offers or a custom recipient table for example, you must use the target mapping wizard to create the environment. [Learn more about environments](interaction-env.md).

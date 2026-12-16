@@ -52,6 +52,12 @@ topic_v2:
 ---
 # Data model best practices {#data-model-best-practices}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to decide which data to send to Adobe Campaign, manage identifiers and links, and apply performance and large table recommendations so that you can build strong foundations when designing your Adobe Campaign data model.
+
+>[!ENDSHADEBOX]
+
 This document outlines key recommendations while designing your Adobe Campaign data model.
 
 Adobe Campaign system is very flexible and can be extended beyond the initial implementation. However, while possibilities are infinite, it is critical to make wise decisions and build strong foundations to start designing your data model.

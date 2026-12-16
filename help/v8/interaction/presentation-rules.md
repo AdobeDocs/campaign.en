@@ -27,7 +27,11 @@ topic_v2:
 ---
 # Presentation rules{#presentation-rules}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create an Offer presentation type rule and apply it so that an offer rejected by a recipient is not offered again to that recipient.
+
+>[!ENDSHADEBOX]
 
 ## Creating a presentation rule {#creating-a-presentation-rule}
 

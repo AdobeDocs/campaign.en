@@ -28,7 +28,11 @@ role_v2:
 ---
 # Enrichment{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to add data, create a link, configure data reconciliation, and insert offer propositions with the Enrichment activity so that you can add information to a profile list and link it to an existing table.
+
+>[!ENDSHADEBOX]
 
 The **[!UICONTROL Enrichment]** activity lets you add information to a profile list and links to an existing table (create a new join). Reconciliation criteria with profiles in the database can also be defined.
 

@@ -33,6 +33,11 @@ topic_v2:
 ---
 # Use case: select seed addresses on criteria{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to extend the seed addresses data schema, update the input form, and define a dynamic condition to choose seed addresses on criteria and save time on configuring and updating addresses.
+
+>[!ENDSHADEBOX]
 
 In the framework of a delivery or a campaign, the **[!UICONTROL Edit the dynamic condition...]** link lets you choose seed addresses based on specific selection criteria.
 

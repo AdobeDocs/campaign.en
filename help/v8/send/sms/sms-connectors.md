@@ -27,6 +27,12 @@ level_v2:
 ---
 # About SMS connector types {#sms-connectors}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how the legacy SMS connector and the SMS connector v2 differ, why to switch to v2, and how to activate it so that you can benefit from improved performance and reliability.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign supports two SMS connectors used for sending SMS messages to your customers:
 
 * **Legacy SMS connector**: First version of the connector used in Campaign v7 and earlier versions of Campaign v8. [Learn more](#legacy-sms-connector)

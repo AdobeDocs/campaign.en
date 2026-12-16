@@ -33,7 +33,11 @@ topic_v2:
 ---
 # Advanced capabilities{#advanced-functionalities}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to reference external scripts, add a Script activity, and add a URL parameter so that you can process data, create complex queries, and make a report more accessible.
+
+>[!ENDSHADEBOX]
 
 As a technical user, in addition to [general properties](properties-of-the-report.md), you can leverage advanced capabilities to configure your reports, such as:
 

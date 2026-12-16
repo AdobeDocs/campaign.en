@@ -23,6 +23,12 @@ role_v2:
 ---
 # Create and configure campaign templates {#campaign-templates}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a campaign template, select modules, and enter template properties so that you can enable the capabilities you want in the campaigns created based on this template.
+
+>[!ENDSHADEBOX]
+
 All marketing campaigns are based on a template, which stores main characteristics and capabilities. Campaign comes with a built-in template to create campaigns. This template has all functionalities enabled: Documents, Seed addresses, Approvals, Delivery outlines, etc.
 
 Available functionalities depend on your permissions, add-ons, and the configuration of your Adobe Campaign platform.

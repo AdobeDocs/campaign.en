@@ -41,6 +41,12 @@ topic_v2:
 ---
 # Configure the pipeline {#configuring-pipeline}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create an Adobe Developer project, configure the pipeline option and the Consumer parameter, and validate the setup so that triggers are used for targeting by a campaign workflow that sends emails.
+
+>[!ENDSHADEBOX]
+
 Authentication parameters such as the customer ID, the private key, and the authentication endpoint are configured in the instance configuration files.
 
 The list of triggers to be processed is configured in an option in JSON format.

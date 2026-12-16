@@ -30,6 +30,12 @@ topic_v2:
 ---
 # SQL Data Management{#sql-data-management}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to check the prerequisites, configure the SQL Data Management activity and use the script samples so that you can write your own SQL scripts to create and populate work tables.
+
+>[!ENDSHADEBOX]
+
 The **SQL Data Management** activity lets you write your own SQL scripts to create and populate work tables.
 
 ## Prerequisites {#prerequisites}

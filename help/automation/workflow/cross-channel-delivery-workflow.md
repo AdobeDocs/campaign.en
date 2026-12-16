@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Cross-channel delivery workflow{#cross-channel-delivery-workflow}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to build an audience, create an email with an offer, and segment recipients by behavior so that you can send an email to a group and an SMS message to another group.
+
+>[!ENDSHADEBOX]
+
 This use case presents an example involving a cross-channel delivery workflow. The general concept of cross-channel deliveries is presented in [this section](cross-channel-deliveries.md).
 
 The objective is to segment an audience from the recipients of your database into different groups with the aim of sending an email to a group and an SMS message to another group.

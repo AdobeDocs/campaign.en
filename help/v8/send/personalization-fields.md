@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Add personalization fields{#personalization-fields}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to write the personalization tag syntax, insert a personalization field, and personalize an email subject and body so that you can deliver personalized content on a one-to-one basis.
+
+>[!ENDSHADEBOX]
+
 Use personalization fields to deliver personalized content on a one-to-one basis, based on the rules you set for each recipient.
 
 A personalization field is a single data field reference used when personalizing a delivery for a specific recipient. The actual data value is inserted during the delivery analysis phase.

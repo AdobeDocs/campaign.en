@@ -28,7 +28,11 @@ role_v2:
 ---
 # Edit schema{#edit-schema}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to rename output columns, modify their content, and create joins through the Links tab with the Edit schema activity so that you can normalize the data structure in a workflow.
+
+>[!ENDSHADEBOX]
 
 Data can be transformed, normalized and, if necessary, enriched in the workflow using the **[!UICONTROL Edit schema]** activity. It is generally used to normalize the data structure: you can rename the output columns or modify their content, by calculating the average values of a field or aggregate for example.
 

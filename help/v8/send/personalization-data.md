@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Personalization data sources{#personalization-data}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use personalization data from the Campaign database, an external file, and an FDA source, and optimize personalization so that you can improve delivery analysis performance when processing large volumes of data.
+
+>[!ENDSHADEBOX]
+
 Personalization data can be retrieved from various types of sources: Campaign database data source, External file data source, or External database data source.
 
 ## Campaign database data source

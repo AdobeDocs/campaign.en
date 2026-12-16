@@ -21,6 +21,12 @@ level_v2:
 ---
 # Filtering {#filtering}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to retrieve filters metadata, read the filters metadata structure, and use filters, including custom filters, so that you can combine multiple filters in a single request.
+
+>[!ENDSHADEBOX]
+
 ## Retrieving filters metadata
   
 Filters are available for each resource. To identify the filters associated to a resource, you need to perform a GET request on the resource metadata. This request returns the URL where all of the filters are defined for a given resource. For more on metadata, refer to [Metadata mechanism](metadata-mechanism.md).

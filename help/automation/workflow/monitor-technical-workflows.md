@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Monitor technical workflows {#monitoring-technical-workflows}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the instance monitoring dashboard, check technical workflows, set up workflow supervision, and plan and automate monitoring so that you can improve efficiency and reduce resources overhead.
+
+>[!ENDSHADEBOX]
+
 Technical workflows need to be monitored, and actions need to be taken when they fail.
 
 ## Instance monitoring dashboard {#instance-monitoring-dashboard}

@@ -35,6 +35,12 @@ topic_v2:
 ---
 # Create your first descriptive analysis report {#using-the-descriptive-analysis-wizard}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to launch the descriptive analysis assistant, define a filter so that you can produce statistics on part of the data, and configure the qualitative and quantitative distribution templates.
+
+>[!ENDSHADEBOX]
+
 To create a descriptive analysis report, use the dedicated assistant. Configuration depends on the data to be analyzed and on the desired rendering.
 
 ## Analyze data in the database {#analyzing-data-in-the-database}

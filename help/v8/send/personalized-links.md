@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Track personalized links {#tracking-personalized-links}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to write pre-processing instructions, understand URL detection, encode URL parameters, and loop with foreach so that you can track the links that contain personalization in your email content.
+
+>[!ENDSHADEBOX]
+
 The links in email content that contain personalization need specific syntax to be tracked.
 
 Using JavaScript in email content (HTML or Text) allows you to generate and send dynamic content to the recipients, with two limitations:

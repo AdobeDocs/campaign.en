@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Work with environments{#work-with-environments}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how Design and Live environments work and how to create an environment for anonymous interactions so that different offers are made available to the contact depending on whether this contact is identified or not.
+
+>[!ENDSHADEBOX]
+
 ## Live and Design environments{#live-design-environments}
 
 Interaction operates with two types of offer environments:

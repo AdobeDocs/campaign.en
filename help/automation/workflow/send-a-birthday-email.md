@@ -23,6 +23,12 @@ topic_v2:
 ---
 # Send a birthday email{#sending-a-birthday-email}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to identify recipients whose birthday is the current date, include those born on February 29th, and create a recurring delivery so that you can send an email to your recipients on their birthday.
+
+>[!ENDSHADEBOX]
+
 This use case presents how to plan sending a recurring email to a list of recipients on the day of their birthday.
 
 To set up this use case, we created the following targeting workflow:

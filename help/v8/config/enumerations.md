@@ -34,6 +34,12 @@ topic_v2:
 ---
 # Work with enumerations {#enumerations}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to work with the types of enumerations and set up alias cleansing so that you can standardize field values, making data entry more consistent and simplifying queries.
+
+>[!ENDSHADEBOX]
+
 An enumeration (also called an itemized list) is a predefined list of values you can use to fill in certain fields. Enumerations help standardize field values, making data entry more consistent and simplifying queries. 
 
 When defined, values are displayed in a drop-down list. A value can be selected directly or entered using predictive input, which suggests and completes matching entries. Some fields include predefined enumerations, and additional enumerations can be created if required.

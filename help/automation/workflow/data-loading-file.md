@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Data loading (file){#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to pre-process files, define the file format, and update the database from a collected file so that you can directly access a source of external data and use it in Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Use {#use}
 

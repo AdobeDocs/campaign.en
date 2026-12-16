@@ -28,6 +28,12 @@ topic_v2:
 ---
 # Monitor your deliverability{#monitoring-deliverability}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the deliverability monitoring tools, such as Inbox rendering, broadcast statistics, and SpamAssassin testing, and apply monitoring guidelines so that you can track the data quality and reputation metrics that may impact your deliverability.
+
+>[!ENDSHADEBOX]
+
 Below you will find details on the different monitoring tools provided by Adobe Campaign, as well as some additional guidelines on leveraging the features offered by Adobe Campaign to monitor your platform's deliverability.
 
 ## Monitoring tools {#monitoring-tools}

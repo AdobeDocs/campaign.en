@@ -20,7 +20,11 @@ subfeature_v2:
 ---
 # Sub-workflow{#sub-workflow}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to build a sub-workflow with Jump activities, call it from a primary workflow, and review what happens to it once run so that you can use complex workflows while using a simplified interface.
+
+>[!ENDSHADEBOX]
 
 The **[!UICONTROL Sub-workflow]** activity lets you trigger the execution of another workflow and recover the result. This activity lets you use complex workflows while using a simplified interface.
 

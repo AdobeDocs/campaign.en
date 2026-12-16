@@ -41,6 +41,12 @@ topic_v2:
 ---
 # Publication templates{#publication-templates}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to identify a publication template, create and configure it, and use multi-file generation so that you can produce a file for each partitioning tag in the output document.
+
+>[!ENDSHADEBOX]
+
 ## About publication templates {#about-publication-templates}
 
 The publication template references the resources used in the publication process, i.e.:

@@ -44,6 +44,12 @@ topic_v2:
 ---
 # Restrict PI view{#restricting-pii-view}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to apply the accessibleIf attribute to schema fields and protect log tables so that you can hide recipient personal information from marketing users and prevent data from being misused.
+
+>[!ENDSHADEBOX]
+
 ## Overview {#overview}
 
 If you need marketing users to be able to access data records but do not want them to see recipient Personal Information (PI), such as first name, last name or email address, apply the guidelines below to protect privacy and prevent data from being misused by regular campaign operators.

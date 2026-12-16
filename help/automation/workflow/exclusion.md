@@ -26,7 +26,11 @@ role_v2:
 ---
 # Exclusion{#exclusion}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to configure the Exclusion activity, select the main recipient set, and generate a complement so that you can create a target from a main target after extracting one or more other targets.
+
+>[!ENDSHADEBOX]
 
 An **Exclusion**-type activity creates a target based on a main target from which one or more other targets are extracted.
 

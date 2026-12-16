@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Send a copy of your messages to a BCC address {#bcc}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to enable email BCC on a delivery template and follow the guardrails so that you can keep a copy of sent emails in a BCC address, where an external system can process and archive them.
+
+>[!ENDSHADEBOX]
+
 <!--
 >[!NOTE]
 >

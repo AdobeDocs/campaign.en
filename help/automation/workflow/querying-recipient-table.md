@@ -26,7 +26,11 @@ role_v2:
 ---
 # Query the recipient table {#querying-recipient-table}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to choose output columns, sort the results, combine filtering conditions, and preview the query result in the Generic query editor so that you can recover the recipients that meet several conditions.
+
+>[!ENDSHADEBOX]
 
 In this example, we want to recover the names and emails of recipients whose email domain is "orange.co.uk" and who don't live in London.
 

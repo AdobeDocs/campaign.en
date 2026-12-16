@@ -35,6 +35,12 @@ topic_v2:
 ---
 # SMPP external account settings {#smpp-external-account}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set the connection, channel, throughput, encoding mapping, and SMSC settings of an SMPP external account so that you can make the connector compatible with most SMPP providers.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign uses the SMPP protocol to send SMS to a service provider.
 
 The SMS connector in Adobe Campaign provides many options to adapt its behavior in order to be compatible with most SMPP providers, who tend to deviate a bit from the official specification.

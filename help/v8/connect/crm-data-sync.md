@@ -32,6 +32,12 @@ topic_v2:
 ---
 # Synchronize data between Campaign and your CRM {#data-synchronization}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to import objects from your CRM with Automatic index, export data to your CRM in batches, and process errors so that you can perform faster exports and start the process safely in case of errors.
+
+>[!ENDSHADEBOX]
+
 Data synchronization between Adobe Campaign and your CRM is managed by the **CRM Connector** workflow activity.
 
 For example, to import the Microsoft Dynamics data into Adobe Campaign, create the following type of workflow:

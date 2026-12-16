@@ -26,6 +26,12 @@ level_v2:
 ---
 # Share and sync audiences with Adobe Experience Platform {#gs-ac-aep}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to send Adobe Experience Platform audiences to Campaign, send delivery and tracking logs back to Adobe Experience Platform for analysis, and sync profile attributes so that they can be updated on a regular basis.
+
+>[!ENDSHADEBOX]
+
 The Adobe Campaign Managed Cloud Service Destination and Source connectors allow seamless integration between Adobe Campaign and Adobe Experience Platform. With this integration, you can:
 
 * Send Adobe Experience Platform audiences over to Adobe Campaign, and send back delivery and tracking logs into Adobe Experience Platform for analysis purposes,

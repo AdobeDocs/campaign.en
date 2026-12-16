@@ -24,7 +24,11 @@ role_v2:
 ---
 # External signal{#external-signal}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to use the External signal activity, activate its transition with a PostEvent call, and define expiration events when no signal is received so that you can trigger execution of a set of tasks in a workflow.
+
+>[!ENDSHADEBOX]
 
 The **External signal** activity lets you trigger execution of a set of tasks in a workflow to a schedule.
 

@@ -42,6 +42,12 @@ topic_v2:
 ---
 # Work with schemas{#gs-ac-schemas}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to identify a schema, define enumerations, keys, attributes, and links, and update the database structure so that you can define how data objects are tied to underlying database tables.
+
+>[!ENDSHADEBOX]
+
 The physical and logical structure of the data carried in the application is described in XML. It obeys a grammar specific to Adobe Campaign, called a **schema**.
 
 A schema is an XML document associated with a database table. It defines data structure and describes the SQL definition of the table:

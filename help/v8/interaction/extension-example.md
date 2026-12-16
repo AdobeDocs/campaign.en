@@ -29,7 +29,11 @@ subfeature_v2:
 ---
 # Extension example{#extension-example}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to extend the nms:interaction schema with new attributes, use them in eligibility criteria, and reference them in SOAP calls so that you can enrich the eligibility criteria of your offers.
+
+>[!ENDSHADEBOX]
 
 In the case of an inbound contact (call center or web site), the most relevant offers are suggested to a given contact using a set of eligibility rules. To enrich the eligibility criteria of your offers, extend the **nms:interaction** schema.
 

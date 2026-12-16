@@ -27,7 +27,11 @@ topic_v2:
 ---
 # Simulation scope{#simulation-scope}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set the mandatory settings in the Scope tab and add reporting axes in the Calculations tab so that you can enhance the simulation analysis.
+
+>[!ENDSHADEBOX]
 
 ## Definition of the scope {#definition-of-the-scope}
 

@@ -41,6 +41,12 @@ topic_v2:
 ---
 # Input forms{#input-forms}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to structure an input form so that you get an edit control that adapts automatically to the corresponding data type and uses the label defined in the schema, then format it and use list type controls and containers.
+
+>[!ENDSHADEBOX]
+
 Below are some general principles concerning the use of input forms in Adobe Campaign.
 
 Forms are detailed in [this section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} (Campaign v8 documentation).

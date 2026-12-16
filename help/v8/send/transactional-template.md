@@ -38,6 +38,12 @@ topic_v2:
 ---
 # Create and publish your template for Transactional messaging{#template-transactional-messages}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a template and its content, test it with seed addresses, preview and proofs, then publish it so that you can send messages linked to real-time and batch events.
+
+>[!ENDSHADEBOX]
+
 Each event can trigger a personalized message. For this to happen, you need to create a message template to match each event type. Templates contain the necessary information for personalizing the transactional message. You can also use templates to test the message preview and send proofs using seed addresses before delivering to the final target.
 
 ## Create the template{#create-message-template}

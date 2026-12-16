@@ -32,6 +32,12 @@ topic_v2:
 ---
 # Use cubes to explore data{#use-cubes-to-create-reports}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create reports based on a cube, build a target population from report cells, and insert a pivot table so that you can identify and select data from the database.
+
+>[!ENDSHADEBOX]
+
 Use cubes to create reports, and to identify and select data from the database. You can:
 
 * Create reports based on cubes. [Learn more](#explore-the-data-in-a-report).

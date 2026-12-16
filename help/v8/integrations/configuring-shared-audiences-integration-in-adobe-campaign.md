@@ -42,6 +42,11 @@ topic_v2:
 ---
 # Configuring shared audiences integration in Adobe Campaign{#configuring-shared-audiences-integration-in-adobe-campaign}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure the external accounts, the data source, the Campaign Tracking server, and the Visitor ID Service so that you can use the integration to import and export audiences or segments.
+
+>[!ENDSHADEBOX]
 
 Once you have submitted this request, Adobe will proceed to the provisioning of the integration for you and contact you to provide details and information that you have to finalize the configuration:
 

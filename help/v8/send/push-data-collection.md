@@ -26,6 +26,12 @@ level_v2:
 ---
 # Revised push notification configuration {#push-notifications-config}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create an App surface, configure your application settings in Adobe Campaign, and configure a mobile property in Data Collection so that you can send push notifications with the Campaign v8.5 service and expect higher scale and reliability.
+
+>[!ENDSHADEBOX]
+
 Campaign v8.5 is introducing our latest Push notification service, powered by a robust framework built on a modern cutting-edge technology. This service is designed to unlock new levels of scalability, ensuring that your notifications can reach a larger audience with seamless efficiency. With our enhanced infrastructure and optimized processes, you can expect higher scale and reliability, empowering you to engage and connect with your Mobile App users like never before. 
 
 >[!AVAILABILITY]

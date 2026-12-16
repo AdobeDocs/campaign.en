@@ -29,6 +29,12 @@ level_v2:
 ---
 # Select the audience of your SMS delivery {#sms-audience}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select a target from the Adobe Campaign database and add restriction filters, or use an external file so that you can send a delivery on an audience that is not in its database.
+
+>[!ENDSHADEBOX]
+
 Before selecting your audience, [learn more about audience here](../../audiences/gs-audiences.md).
 
 In most cases, the main target of a delivery is extracted from the Adobe Campaign database (default mode). However, the audience can also be stored in an external file. [Learn more in this section](#external-audience).

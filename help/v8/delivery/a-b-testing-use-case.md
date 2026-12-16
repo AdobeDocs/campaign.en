@@ -30,6 +30,12 @@ role_v2:
 ---
 # AB testing: A/B Testing this use case {#ab-testing-use-case}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to compare two email delivery contents with a targeting workflow and a 5-day wait so that you can send the content with the highest score to the population that was not used as a test group.
+
+>[!ENDSHADEBOX]
+
 In this use case, we are going to compare two email delivery contents via a targeting workflow. The message and the text are identical in both deliveries: only the layout changes.
 
 The targeted population is divided into three: two test groups and the remaining population. A different version of the delivery is sent to each test group.

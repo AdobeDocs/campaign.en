@@ -24,7 +24,11 @@ role_v2:
 ---
 # Filter duplicated recipients {#filtering-duplicated-recipients}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to query the Recipient delivery log with the exist such as operator and combine one condition per delivery with AND so that you can recover recipients who appear twice or more in a delivery.
+
+>[!ENDSHADEBOX]
 
 In this example, we want to filter recipients who appear twice or more in a delivery in order to recover duplicated profiles.
 

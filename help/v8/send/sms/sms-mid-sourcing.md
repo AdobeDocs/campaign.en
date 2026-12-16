@@ -35,6 +35,12 @@ topic_v2:
 ---
 # SMS in a mid-sourcing infrastructure {#sms-mid}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create the SMS operator, the SMS external account, and the SMPP external account, and configure a delivery template that references the external account to streamline the sending process in a mid-sourcing infrastructure.
+
+>[!ENDSHADEBOX]
+
 Sending SMS deliveries with a mid-sourcing infrastructure requires: 
 
 1. An SMS Operator on the Mid-server. [Learn how to create it here](#sms-operator-mid)

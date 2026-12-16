@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Consistency rules{#consistency-rules}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create capacity typology rules, define the maximum load, and exclude excess messages so that you can avoid overloading the platform concerned by the delivery of messages.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign guarantees consistent communications thanks to a set of rules contained in campaign typologies. Their aim is to control the deliveries sent to recipients, such as volume, nature, relevance, etc.
 
 **Capacity** rules, for example can avoid overloading the platform concerned by the delivery of messages. As an example, special offers which contain a download link must not be sent to too many people at once, to avoid saturating the server; phone campaigns must not exceed the processing capacity of call centers, etc. 

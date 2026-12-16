@@ -27,7 +27,11 @@ topic_v2:
 ---
 # Offers on an inbound channel{#offers-on-an-inbound-channel}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to present an offer to an anonymous visitor and switch to an anonymous environment for unidentified contacts so that you can display generic offers to anonymous browsers and personalized offers to customers as soon as they log on.
+
+>[!ENDSHADEBOX]
 
 ## Presenting an offer to an anonymous visitor {#presenting-an-offer-to-an-anonymous-visitor}
 

@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Load delivery content{#loading-delivery-content}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to define an external account, download an HTML file from an S3, FTP or SFTP server, and load it with a Delivery activity script so that you can easily load this content into Adobe Campaign deliveries.
+
+>[!ENDSHADEBOX]
+
 If your delivery content is available in an HTML file located on Amazon S3, FTP or SFTP servers, you can easily load this content into Adobe Campaign deliveries.
 
 To do this:

@@ -27,7 +27,11 @@ topic_v2:
 ---
 # File collector{#file-collector}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to configure the File collector activity, handle errors, and process files sequentially in a loop so that you can monitor the arrival of files in a directory and activate a transition for each file received.
+
+>[!ENDSHADEBOX]
 
 The **File collector** monitors the arrival of one or more files in a directory and activates its transition for each file received. For each event, a **[!UICONTROL filename]** variable contains the full name of the file received. The collected files are moved to another directory for archiving purposes and to make sure they are only counted once.
 

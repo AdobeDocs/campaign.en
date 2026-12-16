@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Define a conditional content{#defining-a-conditional-content}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set visibility conditions for report items and use a Test activity to change the sequence of pages so that you can control which items and pages are displayed depending on conditions.
+
+>[!ENDSHADEBOX]
 
 You can condition the display of specific report items or pages.
 

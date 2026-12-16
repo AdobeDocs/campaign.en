@@ -26,7 +26,11 @@ feature_v2:
 ---
 # Managing offer templates{#managing-offer-templates}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create an offer template and duplicate an existing one so that the template is offered when you create an offer.
+
+>[!ENDSHADEBOX]
 
 Offer templates are delivered out-of-the-box in Adobe Campaign. You may use them after creating your offers, duplicating them or adapting their configuration to your needs. You can also create your own templates. Template offers are stored in the folder **Resources** > **Templates** > **Offer templates**.
 

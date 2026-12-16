@@ -33,7 +33,11 @@ topic_v2:
 ---
 # Actions on reports{#actions-on-reports}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to export a report in Excel, PDF or OpenOffice format, print it, and create report archives so that you can keep a view of the report at various periods.
+
+>[!ENDSHADEBOX]
 
 When you are viewing a report, the toolbar lets you carry out a certain number of actions. These are detailed below.
 

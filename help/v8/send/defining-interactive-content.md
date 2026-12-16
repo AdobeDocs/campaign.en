@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Define interactive content{#defining-interactive-content}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to build AMP for Email content, meet the delivery requirements, and target and send an AMP email so that you can improve the email experience with rich and actionable content.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign enables you to use the interactive [AMP for Email](https://amp.dev/about/email/) format, which enables you to send dynamic emails, under certain conditions.
 
 With AMP for Email, you can:

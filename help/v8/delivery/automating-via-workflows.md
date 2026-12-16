@@ -40,6 +40,12 @@ role_v2:
 ---
 # Automate with workflows{#automating-via-workflows}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to automate content creation and delivery, create content for later publishing, and create the delivery and its content with workflows so that you can start the delivery once target querying and content updates are complete.
+
+>[!ENDSHADEBOX]
+
 Creating, editing, and publishing Content Management content can be automated using a workflow.
 
 ## Examples {#examples}

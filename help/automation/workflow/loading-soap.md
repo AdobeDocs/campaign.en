@@ -24,7 +24,11 @@ role_v2:
 ---
 # Loading (SOAP){#loading-soap}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to use an XML example or a WSDL, review the identified columns, and enter Initialization, Iteration and Finalization scripts so that you can collect data when direct collection via the FDA in an external database is not possible.
+
+>[!ENDSHADEBOX]
 
 >[!CAUTION]
 >

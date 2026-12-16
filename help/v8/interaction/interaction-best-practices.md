@@ -28,6 +28,12 @@ topic_v2:
 ---
 # Interaction best practices {#interaction-best-practices}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to follow best practices for eligibility rules and the proposition table, and how to set up offer spaces in an email, to avoid any issues and increase performance.
+
+>[!ENDSHADEBOX]
+
 ## General recommendations {#general-recommendations}
 
 Managing offers in Adobe Campaign requires careful management to operate efficiently. To avoid any issues, you must find a balance between the number of contacts, and the number of offer categories and offers. 

@@ -21,7 +21,11 @@ subfeature_v2:
 
 # Pipeline option NmsPipeline_Config {#nmspipeline_config}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set up the NmsPipeline_Config option with trigger names or a wildcard and assign a unique consumer parameter to each environment so that you can deliver a copy of the message to each instance.
+
+>[!ENDSHADEBOX]
 
 Once the authentication works, [!DNL pipelined] can retrieve the events and process them. It only processes triggers that are configured in Adobe Campaign, ignoring the others. The trigger must have been generated from Analytics and pushed to the pipeline beforehand.
 The option can also be configured with a wildcard to catch all triggers regardless of name.

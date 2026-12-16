@@ -30,6 +30,12 @@ role_v2:
 ---
 # AB testing: Configure population samples {#step-2--configuring-population-samples}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure the Query and Split activities, create populations A and B with random sampling, and generate the remaining population so that you can target just part of the population of each delivery.
+
+>[!ENDSHADEBOX]
+
 ## Configure the Query activity {#configuring-the-query-activity}
 
 * Double-click the **[!UICONTROL Query]** activity.

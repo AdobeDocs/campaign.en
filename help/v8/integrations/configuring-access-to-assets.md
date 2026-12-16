@@ -31,6 +31,12 @@ subfeature_v2:
 ---
 # Configuring access to Assets {#configuring-access-to-assets}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to install the Integration with the Adobe Experience Cloud package and configure an Adobe Experience Cloud external account so that you can insert images from your Adobe Experience Cloud library, and how to set up AEM Assets.
+
+>[!ENDSHADEBOX]
+
 This section details the necessary configuration steps in Adobe Campaign to use the integration functionalities with Assets or Adobe Experience Manager Assets (AEM Assets) library.
 
 >[!CAUTION]

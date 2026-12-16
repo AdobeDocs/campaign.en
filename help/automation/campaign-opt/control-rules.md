@@ -23,6 +23,12 @@ topic_v2:
 ---
 # Control rules{#control-rules}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to carry out usual checks with the out-of-the-box rules, create a control rule, and enter the control formula in SQL so that you can guarantee the validity and quality of messages prior to delivery.
+
+>[!ENDSHADEBOX]
+
 Control rules let you guarantee the validity and quality of messages prior to delivery: character display, SMS size, address format, etc.
 
 A set of out-of-the-box rules lets you carry out usual checks. These checks (shown in bold in the interface) are:

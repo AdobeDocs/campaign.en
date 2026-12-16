@@ -32,7 +32,11 @@ topic_v2:
 ---
 # Hypothesis templates{#hypothesis-templates}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a hypothesis template and set its execution settings, transactions, and scope so that you can define the context for measuring reactions, whether for a delivery or for an offer.
+
+>[!ENDSHADEBOX]
 
 ## Create a hypothesis model {#creating-a-hypothesis-model}
 

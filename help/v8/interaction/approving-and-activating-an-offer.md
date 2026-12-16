@@ -24,7 +24,11 @@ feature_v2:
 ---
 # Approving and activating an offer{#approving-and-activating-an-offer}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to approve offer content and eligibility, track approvals, and publish an offer so that you can have it duplicated into the live environment and delivered.
+
+>[!ENDSHADEBOX]
 
 Once the offer content is complete, you need to approve it for it to be duplicated into the live environment and delivered. Approval concerns the offer content and its eligibility.
 

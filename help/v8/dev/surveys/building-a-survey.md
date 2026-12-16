@@ -18,6 +18,12 @@ subfeature_v2:
 ---
 # Design a survey{#building-a-survey}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a survey, add fields, and configure multiple choice controls and question containers so that you can make the survey available to users and collect and archive answers in the database.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
 >Surveys are not available for [Campaign FFDA deployments](../../architecture/enterprise-deployment.md).

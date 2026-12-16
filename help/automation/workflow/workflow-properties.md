@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Workflow properties{#workflow-properties}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to schedule campaign workflows by priority or low-activity periods, log SQL queries in the journal, and configure error management so that you can notify supervisors by email when a workflow status changes to Failed.
+
+>[!ENDSHADEBOX]
+
 ## Execution tab {#execution-tab}
 
 The **[!UICONTROL Execution]** tab of the **[!UICONTROL Properties]** window in a workflow is broken down into 3 sections:

@@ -22,6 +22,12 @@ subfeature_v2:
 ---
 # Union{#union}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to combine the results of several queries with a Union activity, choose the Keys only reconciliation method, and limit the size of the final population so that you can group the results in a single target.
+
+>[!ENDSHADEBOX]
+
 A **[!UICONTROL Union]** groups the result of several inbound activities in a single target. The target is created with all results received: all prior activities must therefore be finished for the union to be executed. 
 
 ![Union activity with Reconciliation options, the Limit the size of the population generated checkbox and Results label](assets/s_user_segmentation_union.png)

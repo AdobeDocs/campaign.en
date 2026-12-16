@@ -34,6 +34,12 @@ topic_v2:
 ---
 # Global reports {#global-reports}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to open the global reports from the Reports tab, read reports such as Delivery throughput and User activities, and use Subscription tracking so that you can monitor delivery activity and subscriptions.
+
+>[!ENDSHADEBOX]
+
 These reports concern the activity of the data in the entire database. To view the reports dashboard, go to the **[!UICONTROL Reports]** tab. 
 
 ![Reports tab of the Adobe Campaign home page, showing the Global reports dashboard with report tiles](assets/reports-tab.png)

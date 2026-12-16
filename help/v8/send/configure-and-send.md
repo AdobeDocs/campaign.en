@@ -23,6 +23,12 @@ level_v2:
 ---
 # Configure and send the delivery {#configure-delivery}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set delivery priority, send using multiple waves, confirm the delivery, and schedule the sending so that you can balance the load and avoid over-soliciting a population.
+
+>[!ENDSHADEBOX]
+
 Access the delivery parameters to configure more settings and define how to send your messages. You can define delivery [priority](#delivery-priority), set up [waves](#sending-using-multiple-waves), and test your delivery sending. Once this configuration is done, you can confirm the sending as described in [Confirm the delivery](#confirm-delivery). Messages are then sent immediately, or based on the delivery [schedule](#schedule-delivery-sending).
 
 ## Set additional parameters {#delivery-additional-parameters}

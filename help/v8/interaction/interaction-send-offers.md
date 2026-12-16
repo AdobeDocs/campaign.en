@@ -28,6 +28,12 @@ level_v2:
 ---
 # Send an offer{#send}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to insert offers into a delivery, select a category or themes so that you can refine the engine's choice of offers, and present offers in workflows with the Enrichment, Offer engine, and Offers by cell activities.
+
+>[!ENDSHADEBOX]
+
 In order for an offer to be selected by the Offer engine, it has to be approved and available in a **Live** environment. [Learn more](interaction-offer.md#approve-offers)
 
 Offer presentation via an outbound communication channel is carried out via direct mail, email, or mobile deliveries. You can also use unitary mode with Transactional messaging (Message Center).

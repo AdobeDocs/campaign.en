@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Create a landing page{#creating-a-landing-page}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a landing page web application in the Adobe Campaign console, load HTML templates, link form fields to database fields, and publish the content so that you can save the information provided.
+
+>[!ENDSHADEBOX]
+
 >[!NOTE]
 >
 >For most common use cases, create your landing pages in the Campaign Web user interface, where you can easily design and publish them. Landing pages created in the client console, as described in this section, offer more settings and cover more advanced use cases.

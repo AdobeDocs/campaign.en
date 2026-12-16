@@ -28,6 +28,12 @@ topic_v2:
 ---
 # SQL code and JavaScript code{#sql-code-and-javascript-code}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to run an SQL script, follow the best practices in case of errors to keep your workflows running smoothly when custom SQL is executed, and run JavaScript code with an execution delay that you can change.
+
+>[!ENDSHADEBOX]
+
 ## SQL code {#sql-code}
 
 An **[!UICONTROL SQL code]** activity executes an SQL script. The script is a JST template.

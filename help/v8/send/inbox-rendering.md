@@ -29,6 +29,12 @@ role_v2:
 ---
 # Inbox rendering{#inbox-rendering}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use Inbox rendering, understand Litmus tokens, and read the Inbox rendering report so that you can check that your message displays in an optimal way on a variety of web clients, web mails and devices.
+
+>[!ENDSHADEBOX]
+
 ## About inbox rendering {#about-inbox-rendering}
 
 Before hitting the **Send** button, make sure that your message will be displayed to the recipients in an optimal way on a variety of web clients, web mails and devices.

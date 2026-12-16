@@ -32,7 +32,11 @@ topic_v2:
 ---
 # Simulation tracking{#simulation-tracking}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to analyze simulation results in the Results tab and the Breakdown of offers by rank report, and export them, to get a breakdown of propositions per rank and per recipient.
+
+>[!ENDSHADEBOX]
 
 Once the simulation is finished, you can analyze its result via the **[!UICONTROL Results]** tab which is added to the simulation window and the **[!UICONTROL Breakdown of offers by rank]** report, available via the simulation dashboard.
 

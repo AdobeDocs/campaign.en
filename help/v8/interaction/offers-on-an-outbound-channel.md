@@ -24,7 +24,11 @@ feature_v2:
 ---
 # Offers on an outbound channel{#offers-on-an-outbound-channel}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to insert offer propositions into an email delivery, preview them as a selected recipient will receive them, and run an offer simulation so that you can see a detailed breakdown of propositions per offer.
+
+>[!ENDSHADEBOX]
 
 ## Email offer delivery {#email-offer-delivery}
 

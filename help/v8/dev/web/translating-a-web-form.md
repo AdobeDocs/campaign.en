@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Translate a web form{#translating-a-web-form}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to choose languages, collect and translate strings in the editor, and export and import strings so that you can translate them using a tool other than Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 It's possible to localize a Web application into several languages.
 

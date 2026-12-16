@@ -40,6 +40,12 @@ topic_v2:
 ---
 # Work with target mappings{#gs-target-mappings}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to review the built-in target mappings and create a custom target mapping so that you can target deliveries on a custom recipient table or on a different filtering dimension.
+
+>[!ENDSHADEBOX]
+
 By default, email and SMS delivery templates target **[!UICONTROL Recipients]**. Their target mapping therefore uses the fields of the **nms:recipient** table. 
 
 For Push notifications, the default target mapping is **Subscriber applications (nms:appSubscriptionRcp)**, which is linked to the recipients table.

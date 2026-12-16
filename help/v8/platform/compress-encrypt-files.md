@@ -41,6 +41,12 @@ topic_v2:
 
 # Compress and encrypt files {#compress-and-encrypt-files}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to zip or encrypt files before export and unzip or decrypt them before import, so that you can export data to an SFTP server in an encrypted file and import data encrypted in an external system.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign lets you export zipped or encrypted files and import zipped or encrypted files. You apply a post-processing to the file when you export it, or a pre-processing before you load it.
 
 ## Prerequisites {#prerequisites}

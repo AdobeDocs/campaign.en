@@ -35,7 +35,11 @@ topic_v2:
 ---
 # Track visits on a web application{#tracking-a-web-application}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to track visits with tracking tags, identify the traffic source, and insert tags in pages designed with Digital Content Editor so that you can define several navigation paths and assess their success.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign allows you to track and measure visits on Web application pages by inserting tracking tags. This functionality can be used for all Web application types (forms, Web pages, etc.).
 

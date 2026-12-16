@@ -26,7 +26,11 @@ role_v2:
 ---
 # Email enrichment with custom date fields{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to target recipients with a Split activity, add custom date fields with the Enrichment activity, and design an email delivery so that you can use them as validity dates in the email for a special offer.
+
+>[!ENDSHADEBOX]
 
 In this example, we want to send an email with custom data fields to recipients who will celebrate their birthdays this month. The email will include a coupon valid one week before and after their birthdays.
 

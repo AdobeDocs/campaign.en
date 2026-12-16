@@ -31,6 +31,12 @@ topic_v2:
 ---
 # SMS channel characteristics {#sms-channel}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn what SMS MT, MO, and SR are, what information an SMS carries, and how text encoding and multipart SMS work so that you can troubleshoot errors by distinguishing acknowledgments from SR.
+
+>[!ENDSHADEBOX]
+
 ## SMS types {#sms-types}
 
 When sending SMS through an SMS provider, you will encounter 3 different kinds of SMS:

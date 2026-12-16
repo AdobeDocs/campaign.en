@@ -26,7 +26,11 @@ topic_v2:
 ---
 # Use the Deduplication activity's Merge functionality {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to activate the Merge functionality, configure the rules for the fields to merge, and review the merged record so that you can define a group of fields to merge into a single resulting data record.
+
+>[!ENDSHADEBOX]
 
 ## About this use case {#about-this-use-case}
 

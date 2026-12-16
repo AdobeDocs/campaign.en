@@ -30,6 +30,12 @@ level_v2:
 ---
 # Start, pause, stop a workflow {#starting-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to start, pause, stop and restart a workflow from the Actions toolbar, follow the workflow execution best practices to improve your instance stability, and use the right-click menu.
+
+>[!ENDSHADEBOX]
+
 A workflow is always started manually. When started, it can however remain inactive depending on the information specified via a scheduler (see [Scheduler](scheduler.md)) or activity scheduling.
 
 Actions related to targeting workflow execution (launch, stop, pause, etc.) are **asynchronous** processes: the order is recorded and will be effective as soon as the server is available to apply it.

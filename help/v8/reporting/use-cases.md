@@ -35,6 +35,12 @@ topic_v2:
 ---
 # Analysis reporting use cases {#use-cases}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the descriptive analysis assistant to explore a population, analyze qualitative and quantitative data, and analyze recipient tracking logs so that you can generate reports on other work tables.
+
+>[!ENDSHADEBOX]
+
 ## Analyzing a population {#analyzing-a-population}
 
 The following example lets you explore the population targeted by a set of newsletters by using the descriptive analysis assistant.

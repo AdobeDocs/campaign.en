@@ -25,7 +25,11 @@ topic_v2:
 ---
 # Update data{#update-data}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to choose an operation type, identify records in the database, and select the fields to update so that you can perform a mass update of database fields.
+
+>[!ENDSHADEBOX]
 
 An **Update data**-type activity performs a mass update of the fields in the database.
 

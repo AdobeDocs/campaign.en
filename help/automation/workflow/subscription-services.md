@@ -24,7 +24,11 @@ subfeature_v2:
 ---
 # Subscription Services{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to configure the Subscription Services activity, select the Subscription or Unsubscription action, and send a confirmation message so that you can notify recipients that they are subscribed to or unsubscribed from a service.
+
+>[!ENDSHADEBOX]
 
 A **Subscription services**-type activity lets you create or delete a subscription to an information service for the population specified in the transition.
 

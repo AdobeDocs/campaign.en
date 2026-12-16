@@ -36,7 +36,11 @@ topic_v2:
 ---
 # Hypothesis tracking{#hypothesis-tracking}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to read the indicators of a hypothesis, view recipient reactions, and open the Hypothesis report so that you can view the results of the hypotheses performed on campaigns and deliveries.
+
+>[!ENDSHADEBOX]
 
 The result of hypothesis calculations is available at various levels of the Adobe Campaign platform: indicators calculated by hypotheses and the target populations reactions are visible via the actual hypothesis, as well as in the hypotheses reports available via campaigns and deliveries.
 

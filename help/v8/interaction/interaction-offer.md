@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Create an offer
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create an offer, set its eligibility period and filters, assign weights to enable the engine to decide between several offers, define its content, and preview it.
+
+>[!ENDSHADEBOX]
+
 To create an offer, follow the steps below:
 
 1. Browse to the **[!UICONTROL Campaigns]** tab and click the **[!UICONTROL Offers]** link.

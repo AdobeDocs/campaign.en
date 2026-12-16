@@ -26,6 +26,12 @@ role_v2:
 ---
 # Cross-channel deliveries{#cross-channel-deliveries}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to build a campaign workflow that targets recipients with a Query activity, divides them with a Split activity, and selects deliveries, with a Wait activity so that recipients do not receive too many deliveries at once.
+
+>[!ENDSHADEBOX]
+
 Cross-channel deliveries are available in the **[!UICONTROL Deliveries]** tab of [campaign workflow](campaign-workflows.md) activities.
 
 Select the template on which you want to base your delivery and define its content.

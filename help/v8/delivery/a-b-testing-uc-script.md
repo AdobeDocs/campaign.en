@@ -33,6 +33,11 @@ topic_v2:
 ---
 # AB testing: Create the script {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create and implement a script and adapt its selection criteria so that the delivery with the highest rate of opens is recovered and its content is copied into the final delivery.
+
+>[!ENDSHADEBOX]
 
 The choice of the delivery content destined for the remaining population is calculated by a script. This script recovers the information concerning the delivery with the highest rate of opens and copies the content into the final delivery.
 

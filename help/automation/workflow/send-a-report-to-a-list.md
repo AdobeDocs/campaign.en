@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Send a report to a list{#send-a-report-to-a-list}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a recipient list, a delivery template and a workflow so that you can generate the Tracking indicators report in PDF format each month and send it to a list of recipients.
+
+>[!ENDSHADEBOX]
+
 This use case details how to generate a monthly out-of-the-box **[!UICONTROL Tracking indicators]** report in PDF format and how to send it to a list of recipients.
 
 ![Monthly report workflow with Scheduler, JavaScript code and Delivery, and the email with indicators.pdf attached.](assets/use_case_report_intro.png)

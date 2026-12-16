@@ -46,6 +46,12 @@ topic_v2:
 ---
 # Create and manage test profiles {#create-test-profiles}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create seed addresses and seed address templates, and add them to deliveries and campaigns so that you can preview and test the personalization and rendering before sending your delivery.
+
+>[!ENDSHADEBOX]
+
 ## What is a seed address? {#gs-seeds}
 
 Test profiles are created as seed addresses. They are used to target recipients who do not match the defined target criteria. Seed addresses let you preview and test the personalization and rendering before sending your delivery, by sending them proofs.

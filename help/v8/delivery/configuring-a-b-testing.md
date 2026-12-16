@@ -34,6 +34,12 @@ role_v2:
 ---
 # Configure A/B testing {#configuring-a-b-testing}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to build a workflow with Query and Split activities, the Generate complement option, and delivery versions so that you can track the behavior of the sub-sets in the delivery logs.
+
+>[!ENDSHADEBOX]
+
 This section details how to build a workflow to perform A/B testing. 
 
 1. Create a new workflow then configure a Query activity to target the desired population. Refer to the [Campaign v8 documentation](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html){target="_blank"}.

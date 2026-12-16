@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Access an external database (FDA){#accessing-an-external-database-fda}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the Federated Data Access option to process information stored in one or more external databases, and which activities interact with that data, without changing the structure of Adobe Campaign data.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign provides the Federated Data Access (FDA) option in order to process information stored in one or more external databases: you can access external data without changing the structure of Adobe Campaign data.
 
 Multiple activities allow you to interact with data from an external database:

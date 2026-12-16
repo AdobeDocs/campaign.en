@@ -21,6 +21,12 @@ role_v2:
 ---
 # Publish the campaign package{#publishing-the-campaign-package}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to assign a reviewer, add other reviewers, set the approval timeline with reminders, and approve via the Client Console so that you can publish campaigns you wish to offer to local entities.
+
+>[!ENDSHADEBOX]
+
 Central entity operators publish campaigns they wish to offer to local entities in the **[!UICONTROL list of campaign packages]**.
 
 Before they can be published in the campaign package list, the campaign packages have to be approved by the central entity. To do this, you can specify a reviewer or group of reviewers via the **[!UICONTROL Approval parameters]** link in the campaign package.

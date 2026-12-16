@@ -43,6 +43,12 @@ topic_v2:
 ---
 # Key management and unicity {#key-management}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the Unicity alerting workflow, read the Audit Unicity table, and apply the delivery, update data, and query guardrails to reduce the risk of inserting duplicate keys in an Enterprise (FFDA) deployment.
+
+>[!ENDSHADEBOX]
+
 In the context of an [Enterprise (FFDA) deployment](enterprise-deployment.md), the primary key is a Universally Unique IDentifier (UUID), which is a string of characters. To create this UUID, the main element of the schema must contain the **autouuid** and **autopk** attributes set to **true**.
 
 Adobe Campaign v8 uses [!DNL Snowflake] as the core Database. The distributed architecture of the [!DNL Snowflake] database does not provide a mechanism to ensure the unicity of a key within a table: end-users are responsible for key consistency within the Adobe Campaign database.

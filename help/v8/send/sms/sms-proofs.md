@@ -29,6 +29,12 @@ level_v2:
 ---
 # Send a proof of an SMS delivery {#sms-proof}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to send a proof of an SMS delivery with a specific proof target, address substitution, or seed addresses, and run the analysis to make sure your content is approved before sending it to your audience.
+
+>[!ENDSHADEBOX]
+
 Adobe highly recommends setting up a delivery validation cycle. Make sure your content is approved before sending it to your audience.
 
 You can send a proof for your SMS delivery to validate it: 

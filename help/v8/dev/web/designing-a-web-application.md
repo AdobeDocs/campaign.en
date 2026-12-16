@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Design a web application{#designing-a-web-application}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the Preview sub-tab to check errors during web application design, insert charts and tables, and recognize overview-type and edit forms-type Web applications.
+
+>[!ENDSHADEBOX]
 
 Web applications are created and managed according to the same principle as [web forms](about-web-forms.md).
 

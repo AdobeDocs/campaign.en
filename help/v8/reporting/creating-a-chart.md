@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Create a chart{#creating-a-chart}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a chart, choose among pie charts, curves and areas, histograms, and funnel types, and compute statistics so that you can collect and display the data in the database in a chart.
+
+>[!ENDSHADEBOX]
 
 The data in the database can also be collected and displayed in a chart. Adobe Campaign provides a set of graphical representations. Their configuration is detailed below.
 

@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Pressure rules{#pressure-rules}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a pressure rule, define thresholds and weights, and set the period so that you can avoid over-soliciting the population in the database, also known as marketing fatigue.
+
+>[!ENDSHADEBOX]
+
 Implementing sales pressure management enables you to avoid over-soliciting the population in the database, also known as marketing fatigue. To do this, you can define a maximum number of messages per recipient. It also lets you implement arbitration rules between campaigns, in order to send the best message to the targeted audience.
 
 **Pressure** rules, to manage marketing fatigue, for example, to restrict the number of letters to be sent to a population to two, to select the communication which best matches the interests of a group of subscribers, to avoid sending an SMS to a dissatisfied customer, etc.

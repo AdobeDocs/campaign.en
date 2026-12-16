@@ -53,6 +53,12 @@ topic_v2:
 ---
 # General architecture{#general-architecture}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn what the Personalized Client Environment, Development Environment, and Database Containers do and which server processes run Campaign so that you can see how the distributed architecture provides linear system scalability from thousands of messages to millions.
+
+>[!ENDSHADEBOX]
+
 The typical Adobe Campaign solution deployment consists of the following components:
 
 * **Personalized Client Environment**

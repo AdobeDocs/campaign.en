@@ -26,6 +26,12 @@ level_v2:
 ---
 # Create an offer catalog
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create offer categories with eligibility dates and add a fallback category so that the recipient will receive at least one offer from this category if no higher weight offer is available.
+
+>[!ENDSHADEBOX]
+
 As an **Offer manager**, you are responsible for creating the offer catalog.
 
 An offer catalog is associated to a single pre-existing environment. Offers in this catalog can only be associated with the spaces specified in this same environment.

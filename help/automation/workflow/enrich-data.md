@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Enrich data{#enriching-data}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to target recipients, add their highest competition score with the Enrichment activity, and split them by score so that you can send personalized deliveries depending on their highest scores.
+
+>[!ENDSHADEBOX]
 
 ## About enriching data {#about-enriching-data}
 

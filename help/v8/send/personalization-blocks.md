@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Use personalization blocks{#personalization-blocks}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to insert built-in personalization blocks and create custom ones so that you can add dynamic content with a specific rendering to your deliveries.
+
+>[!ENDSHADEBOX]
+
 Personalization blocks are dynamic content which contain a specific rendering that you can insert into your deliveries. For example, you can add a logo, a greeting message, or a link to a mirror page. 
 
 To access personalized content blocks, browse to the **[!UICONTROL Resources > Campaign Management > Personalization blocks]** node of the explorer. Built-in personalization blocks are listed in [Built-in personalization blocks](#ootb-personalization-blocks). 

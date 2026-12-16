@@ -36,7 +36,11 @@ topic_v2:
 ---
 # Configure Campaign Response Manager{#configuration}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure schemas and manage indicators for Campaign Response Manager so that you can adapt the standard data model to the specific nature of a transaction table external to Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 This section is intended for persons responsible for configuring response management. It assumes a certain amount of knowledge about extending schemas, defining workflows, and SQL programming.
 

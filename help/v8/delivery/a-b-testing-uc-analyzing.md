@@ -30,6 +30,12 @@ role_v2:
 ---
 # AB testing: Analyze the result {#step-8--analyzing-the-result}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to check which recipients each test delivery targeted, see whether it was opened, and compare it with the other delivery so that you can find out which content is used for the final delivery.
+
+>[!ENDSHADEBOX]
+
 Once the test deliveries have been sent, you can check which recipient(s) they have been sent to and whether or not they were opened.
 
 * To find out which recipients have been targeted, open a delivery via the campaign dashboard and click the **[!UICONTROL Delivery]** tab.

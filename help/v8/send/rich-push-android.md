@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Design an Android rich push delivery {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to define Android rich push content with templates such as Carousel, Input box, and Timer, and set Notification options and HTTPv1 additional options so that you can further personalize your push notification.
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
 >Before designing a Rich Push Notification, you first need to configure your V2 connector. Refer to [this page](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application-android#configuring-external-account-android) for the detailed procedure.

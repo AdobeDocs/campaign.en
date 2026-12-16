@@ -25,6 +25,12 @@ topic_v2:
 ---
 # Split{#split}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create subsets, limit the number of subset records by random sampling, data grouping or, with the Distributed Marketing add-on, data distribution, and generate a complement so that you can use the remaining population.
+
+>[!ENDSHADEBOX]
+
 A **Split**-type activity lets you split a target into several subsets. The target is constructed with all the received results: all previous activities must thus have finished in order for this activity to be executed.
 
 This activity does not trigger a union of inbound populations. If several transitions land in one split activity, we recommend inserting a **[!UICONTROL Union]** activity in front of it.

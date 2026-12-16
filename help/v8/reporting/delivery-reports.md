@@ -26,6 +26,12 @@ topic_v2:
 ---
 # Delivery reports {#delivery-reports}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to access delivery reports from the delivery overview and read the Tracking indicators, Delivery summary, Hot clicks, and Tracking statistics reports so that you can track the execution of deliveries.
+
+>[!ENDSHADEBOX]
+
 You can track the execution of deliveries via various reports accessible from the delivery overview. 
 
 To access reports, follow the steps below:

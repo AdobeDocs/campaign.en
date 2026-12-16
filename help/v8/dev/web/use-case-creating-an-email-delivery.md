@@ -37,7 +37,11 @@ topic_v2:
 ---
 # Use case: create an email delivery{#use-case-creating-an-email-delivery}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to design an email delivery with Digital Content Editor by selecting content, designing the message, and adding a mirror page link so that your recipients can view your delivery content in a Web browser.
+
+>[!ENDSHADEBOX]
 
 In this use case, you will learn the steps to design an email delivery using Adobe Campaign Digital Content Editor (DCE).
 

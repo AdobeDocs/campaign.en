@@ -42,6 +42,12 @@ role_v2:
 ---
 # Use data schemas in Campaign{#data-schemas}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to structure a content management schema with data types, properties, collection elements, and element referencing so that you can factorize the definition of an element and reuse it on other elements with the same structure.
+
+>[!ENDSHADEBOX]
+
 Below are some general principles concerning the use of data schemas in Adobe Campaign.
 
 For more on creating and configuring data schemas in Adobe Campaign, refer to [this section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} (Campaign v8 documentation).

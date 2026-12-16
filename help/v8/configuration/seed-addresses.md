@@ -35,7 +35,11 @@ topic_v2:
 ---
 # Seed addresses{#seed-addresses}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to extend the nms:seedMember schema and modify the seedMember form so that you can reference the fields of your custom recipient table in seed addresses.
+
+>[!ENDSHADEBOX]
 
 If the recipient table is a custom table, additional configurations are required. The **[!UICONTROL nms:seedMember]** schema must be extended. An additional tab is added to the seed addresses for defining the adequate fields, as shown below:
 

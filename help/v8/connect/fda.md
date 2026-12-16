@@ -30,6 +30,12 @@ topic_v2:
 ---
 # Federated Data Access (FDA){#gs-fda}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to connect Campaign to external databases with the FDA Connector, apply best practices and limitations, and use external data in workflows without affecting your Campaign Cloud Database data.
+
+>[!ENDSHADEBOX]
+
 Use the FDA Connector (Federated Data Access) to connect Campaign to one or more **external databases** and process information stored into them without affecting your Campaign Cloud Database data. You can then access external data without changing the structure of Adobe Campaign data.
 
 >[!NOTE]

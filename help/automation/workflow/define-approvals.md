@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Define approvals {#defining-approvals}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to respond to approvals by email or in the console, assign operator groups, and set expirations so that you can let operators make decisions governing a workflow or confirm its continued execution.
+
+>[!ENDSHADEBOX]
 
 Approvals enable operators to make decisions governing a workflow or to confirm its continued execution.
 

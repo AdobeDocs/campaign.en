@@ -33,7 +33,11 @@ topic_v2:
 ---
 # Create a new report{#creating-a-new-report}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a report from a template, model its chart with activities, and create pages so that you can insert tables, charts, input fields, and condition the display of pages.
+
+>[!ENDSHADEBOX]
 
 To create a report, apply the following steps:
 

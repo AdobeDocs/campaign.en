@@ -27,7 +27,11 @@ topic_v2:
 ---
 # Managing offer presentation{#managing-offer-presentation}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create and reference an offer presentation rule, and set its application criteria, period, and propositions to count, so that you can exclude offers based on the history of propositions already made.
+
+>[!ENDSHADEBOX]
 
 ## Presentation rules overview {#presentation-rules-overview}
 

@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Use case: supervise your workflows{#supervising-workflows}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a monitoring workflow with a JavaScript query, a Test activity, and a delivery template so that you can monitor workflows that are paused, stopped, or with errors and send a message to a supervisor.
+
+>[!ENDSHADEBOX]
+
 This use case details the creation of a workflow that lets you monitor the status of a set of workflows that are "paused", "stopped" or "with errors".
 
 Its purpose is to:

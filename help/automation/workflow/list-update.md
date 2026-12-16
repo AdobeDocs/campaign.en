@@ -28,7 +28,11 @@ role_v2:
 ---
 # List update{#list-update}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to store a population in a list of recipients, create the list with a computed name, and purge it or add to it so that you can control the content of the list at each update.
+
+>[!ENDSHADEBOX]
 
 A **List update** activity stores the population specified in the transition in a list of recipients.
 

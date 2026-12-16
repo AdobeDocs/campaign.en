@@ -35,7 +35,11 @@ topic_v2:
 ---
 # Web application tracking opt-out{#web-application-tracking-opt-out}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure the opt-out banner and set the opt-out cookie using API so that you can stop tracking web behaviors of end-users who opt out of behavioral tracking via cookies or web beacons.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign enables you to stop tracking web behaviors of end-users who opt out of behavioral tracking via cookies or web beacons. The feature includes the ability to display a banner to present the end-user with that option; you may add these banners into web applications or landing pages.
 

@@ -25,6 +25,12 @@ level_v2:
 ---
 # Controlling a workflow {#controlling-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to start, pause, resume, and stop a workflow with a POST request containing the workflow ID so that you can control a workflow directly from the REST API.
+
+>[!ENDSHADEBOX]
+
 You can control a workflow directly from the REST API, through a POST request containing the workflow ID and the required execution command:
 
 `POST https://mc.adobe.io/<ORGANIZATION>/campaign/workflow/execution/<workflowID>/commands`

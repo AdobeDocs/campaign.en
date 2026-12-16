@@ -29,6 +29,12 @@ level_v2:
 ---
 # Update the database structure {#updating-the-database-structure}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to launch the Database update wizard, review the SQL update script, and start the update so that you can apply the modifications made to the schemas.
+
+>[!ENDSHADEBOX]
+
 To apply the modifications made to the schemas, launch the Database update wizard. This assistant is accessible via **[!UICONTROL Tools > Advanced > Update database structure]**. It checks whether the physical structure of the database matches its logical description and executes the SQL update scripts.
 
 ![Database update wizard Update parameters page with the Next button to start the auto-discovery process](assets/schema_update.png)

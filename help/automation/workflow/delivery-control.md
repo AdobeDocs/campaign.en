@@ -24,6 +24,12 @@ role_v2:
 ---
 # Delivery control{#delivery-control}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to start, pause, or stop a delivery and generate an outbound transition so that you can avoid repeating steps already performed by a previous workflow activity when you start it.
+
+>[!ENDSHADEBOX]
+
 A **Delivery control**-type action lets you start, pause, or stop a delivery.
 
 This can be the delivery specified in the transition, a delivery selected explicitly, or a delivery calculated by a script. For more on this, refer to [Delivery](delivery.md).

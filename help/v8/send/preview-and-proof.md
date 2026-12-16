@@ -27,6 +27,12 @@ topic_v2:
 ---
 # Preview and test your email {#preview-test}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to preview your email content, define proof recipients, send proofs, and set proof properties so that you can detect possible errors in the message content or personalization settings.
+
+>[!ENDSHADEBOX]
+
 Once your message content has been defined, you can use test profiles to preview and test it. If you inserted [personalized content](personalize.md), you can check how this content is displayed in the message, using test profile data. In addition, to detect possible errors in the message content or personalization settings, send proofs to test profiles. A proof should be sent each time a change is made, to validate the latest content. 
 
 ## Content preview {#preview-content}

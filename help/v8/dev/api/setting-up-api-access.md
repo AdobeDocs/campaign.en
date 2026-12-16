@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Setting up API access {#setting-up-api-access}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to check that you have a digital certificate, create an integration and an OAuth Server-to-Server credential, and gather the ORGANIZATION, ACCESS_TOKEN and API_KEY values so that you can establish a secure service-to-service Adobe I/O API session.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign Standard API access is set up through the steps below. Each of these steps is detailed in the [Adobe Developer documentation](https://developer.adobe.com/developer-console/docs/guides/#!AdobeDocs/adobeio-auth/master/AuthenticationOverview/ServiceAccountIntegration.md).
 
 >[!IMPORTANT]

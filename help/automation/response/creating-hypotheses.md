@@ -30,7 +30,11 @@ topic_v2:
 ---
 # Create hypotheses{#creating-hypotheses}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a hypothesis on a delivery, reference one in a campaign delivery so that it is launched automatically once the delivery is sent, and create a hypothesis on an offer.
+
+>[!ENDSHADEBOX]
 
 There are various possibilities for creating/linking hypotheses to a campaign offer or delivery:
 

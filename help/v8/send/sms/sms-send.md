@@ -29,6 +29,12 @@ level_v2:
 ---
 # Send your SMS delivery to the audience {#sms-send-audience}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to send a validated SMS delivery to its audience, choose a send action, and run the analysis so that you can see the real volume of the audience before the delivery is confirmed.
+
+>[!ENDSHADEBOX]
+
 When your SMS is validated, you can now send it to its audience.
 
 1. Click on the **[!UICONTROL Send]** button. 

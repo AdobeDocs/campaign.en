@@ -28,6 +28,12 @@ topic_v2:
 ---
 # Change data source {#change-data-source}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to move the working table to the default Campaign Local database and switch back to the Cloud database so that you can manage data across different data sources with more flexibility.
+
+>[!ENDSHADEBOX]
+
 Use the **[!UICONTROL Change data source]** activity to change the data source of a [workflow working table](use-workflow-data.md#work-table). This activity provides more flexibility to manage data across different data sources such as Federated Data Access (FDA), Campaign Cloud database (FFDA) and Campaign Local database.
 
 The workflow **[!UICONTROL Working table]** is used to handle and share data with the workflow activities. 

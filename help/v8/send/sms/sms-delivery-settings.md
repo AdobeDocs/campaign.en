@@ -33,6 +33,12 @@ topic_v2:
 ---
 # SMS delivery settings {#sms-settings}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure the SMS tab fields, such as sender address, transmission mode, and maximum number of SMS per message, in a delivery template to avoid repeating the settings for each SMS delivery.
+
+>[!ENDSHADEBOX]
+
 The technical settings needed for an SMS delivery are:
 
 * The SMPP external account for the message routing. [Learn more](smpp-external-account.md#smpp-connection-settings)

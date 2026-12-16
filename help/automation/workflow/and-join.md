@@ -24,7 +24,11 @@ role_v2:
 ---
 # AND-join{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Understand how an AND-join triggers its outbound transition when all inbound transitions are activated and how its main set is chosen, so that you can confirm certain activities have finished before the workflow continues.
+
+>[!ENDSHADEBOX]
 
 A join triggers its outbound transition only when all inbound transitions are activated, i.e. when all prior activities are finished. This allows you to make sure that certain activities have finished before continuing to execute the workflow.
 

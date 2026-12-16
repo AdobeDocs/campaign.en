@@ -24,7 +24,11 @@ role_v2:
 ---
 # Fork{#fork}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to configure the Fork activity, join its outbound transitions with an AND-join, and segment a query result so that you can run several activities independently within the same workflow.
+
+>[!ENDSHADEBOX]
 
 You can use the **[!UICONTROL Fork]** activity to create multiple outbound transitions and to run several activities independently within the same workflow.
 

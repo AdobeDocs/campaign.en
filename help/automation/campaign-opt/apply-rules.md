@@ -29,6 +29,12 @@ topic_v2:
 ---
 # Apply typology rules{#applying-rules}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to apply a typology to a delivery, restrict the application field of a rule, and adjust the calculation frequency to avoid unnecessary daily recalculations that overload the database.
+
+>[!ENDSHADEBOX]
+
 ## Apply a typology to a delivery {#apply-a-typology-to-a-delivery}
 
 To apply the typology rules you created, associate it to a typology, and then reference this typology in your delivery. 

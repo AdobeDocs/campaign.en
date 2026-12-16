@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Collect data to analyze{#collecting-data-to-analyze}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to collect report data from a database schema, an imported list, or a cube, and filter your queries to avoid running queries on the entire database.
+
+>[!ENDSHADEBOX]
 
 The data to be used for building the report can be selected directly in the report page (for more on this, refer to [Using the context](using-the-context.md)) or collected via one or more queries.
 

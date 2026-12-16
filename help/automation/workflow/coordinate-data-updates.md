@@ -27,7 +27,11 @@ topic_v2:
 ---
 # Coordinate data updates{#coordinating-data-updates}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to build a workflow with a Scheduler, a Test activity, and an instance variable so that you can check that the update process has ended before executing another update operation.
+
+>[!ENDSHADEBOX]
 
 This use case details the creation of a workflow which lets you manage concomitant updates when using several executions of a workflow.
 

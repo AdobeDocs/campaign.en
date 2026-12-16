@@ -37,6 +37,12 @@ topic_v2:
 ---
 # Set up and manage the approval process {#approval-marketing-campaigns}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to enable approvals, select reviewers, and review and approve deliveries so that you can notify operators when an action is required.
+
+>[!ENDSHADEBOX]
+
 Methods and people involved in creating and approving marketing campaigns are specific to each organization. The campaign approval process involves coordinating multiple stakeholders: digital marketers, delivery managers, content managers, and external owners such as partners or suppliers.
 
 With Adobe Campaign, you can set up an approval flow for your campaigns and notify operators when an action is required. You can define approvals for each steps of a delivery: targeting, content, budget, extraction, and proof sending. As your campaign deliveries move through the various validation steps, Adobe Campaigns compiles an history of modifications and sign-offs, including feedback, comments, change requests, and comments.

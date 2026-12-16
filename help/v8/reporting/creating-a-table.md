@@ -39,7 +39,11 @@ topic_v2:
 ---
 # Create a table{#creating-a-table}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a List with group table, add lines and columns, define cell content and format, and create a breakdown or pivot table so that you can group data in the table and produce statistics on it.
+
+>[!ENDSHADEBOX]
 
 You can add a table to a report to display data. This can be a pivot table created based on cube measurements, a list with group, or a table containing a breakdown of values. 
 

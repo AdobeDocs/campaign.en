@@ -41,6 +41,12 @@ topic_v2:
 ---
 # Formatting{#formatting}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create JavaScript templates and XSL stylesheets, reference images, and format dates so that you can generate a preview of the output document at any time.
+
+>[!ENDSHADEBOX]
+
 ## JavaScript templates {#javascript-templates}
 
 A JavaScript template is an HTML or text document that includes JavaScript code. It is constructed in the same way as an email content in a delivery action.

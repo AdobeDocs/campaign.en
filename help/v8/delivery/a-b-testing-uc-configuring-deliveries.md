@@ -26,6 +26,12 @@ subfeature_v2:
 ---
 # AB testing: Configure the deliveries in the workflow {#step-4--configuring-the-deliveries-in-the-workflow}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to link the Split activity to the email deliveries for populations A and B, select their templates, and configure a 5-day Wait activity so that you can find out the outcome of deliveries A and B.
+
+>[!ENDSHADEBOX]
+
 Once [populations are created](a-b-testing-uc-population-samples.md), you can configure the deliveries. In this use case, the first two deliveries enable you to send different contents to population A and B. The third delivery is the fall-back delivery: it will be sent to the recipients who do not belong to A nor B. Its content will be calculated by a script and will be identical to either A or B, depending on which one scored the highest open rate. We need to configure a wait period for the third delivery, to find out the outcome of deliveries A and B. This is why the third delivery includes a **[!UICONTROL Wait]** activity.
 
 1. Go to the **[!UICONTROL Split]** activity and link the transition destined for population A to one of the email deliveries already in the workflow.

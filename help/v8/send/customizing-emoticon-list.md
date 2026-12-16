@@ -31,6 +31,12 @@ topic_v2:
 ---
 # Customize the emoticon list {#customize-emoticons}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to add a new emoticon to the Emoticon list enumeration and choose its display order so that you can make additional emoticons available in the Insert emoticon window of your deliveries.
+
+>[!ENDSHADEBOX]
+
 The emoticon list displayed in the pop-up is ruled by an enumeration which allows you to display values in a list to restrict the choices that the user has for a given field.
 The emoticon list order can be customized, you can also add other emoticons to your list.
 

@@ -29,7 +29,11 @@ topic_v2:
 ---
 # Form rendering{#form-rendering}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select a rendering template, customize layout, headers, and footers, define control settings, and import elements from an existing form to create a library of re-usable blocks.
+
+>[!ENDSHADEBOX]
 
 ## Selecting the form rendering template {#selecting-the-form-rendering-template}
 

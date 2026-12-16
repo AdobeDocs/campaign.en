@@ -28,6 +28,12 @@ role_v2:
 ---
 # Read list{#read-list}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use the Read list activity to copy the data from a list into the workflow worktable, filter it and exclude email addresses from a delivery target so that you can use the data throughout the workflow.
+
+>[!ENDSHADEBOX]
+
 Data processed in a workflow can come from lists whereby the data has been prepared or structured beforehand (after a previous segmentation or file upload).
 
 The **[!UICONTROL Read list]** activity lets you copy the data from a list in the workflow worktable, like data from a query. It is then accessible throughout the workflow.

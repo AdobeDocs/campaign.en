@@ -26,6 +26,12 @@ role_v2:
 ---
 # Send emails on Japanese mobiles {#sending-emails-on-japanese-mobiles}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to select Japanese mobile email formats, follow size and image limits, and test with the Deco-mail diagnostic, typology rule, and proofs so that you can deliver messages that recipients receive correctly.
+
+>[!ENDSHADEBOX]
+
 ## Email formats for Japanese mobiles {#email-formats-for-japanese-mobiles}
 
 Adobe Campaign manages three specific Japanese formats for email on mobiles: **Deco-mail** (DoCoMo mobiles), **Decore Mail** (Softbank mobiles) and **Decoration Mail** (KDDI AU mobiles). These formats impose particular coding, structure, and size constraints. Learn more about limitations and recommendations in [Limitations and recommendations](#limitations-and-recommendations).

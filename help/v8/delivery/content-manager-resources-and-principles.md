@@ -41,6 +41,11 @@ topic_v2:
 ---
 # Content manager resources and principles{#content-manager-resources-and-principles}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Understand how content blocks structured in an XML document are combined with XSL or JavaScript Template stylesheets, and which resources are required, so that you can generate the publication template output in HTML and text formats.
+
+>[!ENDSHADEBOX]
 
 You need to define a publication template, which contains transformation templates for each content.
 

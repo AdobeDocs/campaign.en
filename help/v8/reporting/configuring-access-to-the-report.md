@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Configure access to the report{#configuring-access-to-the-report}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to set the display context and access authorization, create a link to a report, preview it, and publish it so that you can share it with other operators and display it in the list of available reports.
+
+>[!ENDSHADEBOX]
 
 ## Report display context {#report-display-context}
 

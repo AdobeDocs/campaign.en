@@ -42,6 +42,12 @@ topic_v2:
 ---
 # Schema structure{#schema-structure}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to describe elements and attributes, set data types, labels, and default values, and use enumerations so that you can provide drop-down lists for easier input and consistent data.
+
+>[!ENDSHADEBOX]
+
 The basic structure of an `<srcschema>` is as follows:
 
 ```xml

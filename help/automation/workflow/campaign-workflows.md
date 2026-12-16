@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Campaign workflows {#campaign-workflows}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create workflows from the Targeting and workflows tab of a campaign and find them in the Campaign workflows node so that you can create and configure deliveries for all available channels.
+
+>[!ENDSHADEBOX]
+
 For each campaign, you can create workflows to be executed from the **[!UICONTROL Targeting and workflows]** tab. These workflows are specific to the campaign.
 
 ![Targeting and workflows tab of a campaign showing the workflow list and a diagram with queries, split and deliveries.](assets/wf-in-op-edit-delivery-tab.png)

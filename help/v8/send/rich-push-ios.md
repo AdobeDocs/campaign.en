@@ -28,6 +28,12 @@ level_v2:
 ---
 # Design an iOS rich push delivery {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to define iOS rich push content with the Default, Basic, Carousel, and Timer templates, and set sound, badge, and advanced options so that you can further customize your push notifications.
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
 >Before designing a Rich Push Notification, you first need to configure your V2 connector. Refer to [this page](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application) for the detailed procedure.

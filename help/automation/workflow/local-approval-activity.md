@@ -26,6 +26,12 @@ role_v2:
 ---
 # Use the local approval activity{#using-the-local-approval-activity}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a data distribution template, build the targeting workflow with Local approval and Wait activities, and track approval tasks so that you can set up a recipient approval process before the delivery is sent.
+
+>[!ENDSHADEBOX]
+
 The **[!UICONTROL Local approval]** activity integrated into a targeting workflow lets you set up a recipient approval process before the delivery is sent.
 
 >[!CAUTION]

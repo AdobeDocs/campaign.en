@@ -24,7 +24,11 @@ subfeature_v2:
 ---
 # Translate a web application{#translating-a-web-application}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to flag HTML blocks in DCE, collect the strings to translate, and translate and approve them so that you can preview the translations by selecting the desired language.
+
+>[!ENDSHADEBOX]
 
 You can translate Web application pages created with the Adobe Campaign Digital content editor (DCE).
 

@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Edit content{#editing-content}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to define visibility conditions, link form fields to database fields, and add actions and links so that you can display page elements depending on a condition.
+
+>[!ENDSHADEBOX]
 
 ## Defining a visibility condition {#defining-a-visibility-condition}
 

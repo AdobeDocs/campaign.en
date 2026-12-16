@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Inbound SMS{#inbound-sms}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to select the external account for SMS routing and set the script, schedule, and expiration tabs so that you can download and process text messages from an external account.
+
+>[!ENDSHADEBOX]
 
 The **Inbound SMS** activity lets you download and process text messages from an external account.
 

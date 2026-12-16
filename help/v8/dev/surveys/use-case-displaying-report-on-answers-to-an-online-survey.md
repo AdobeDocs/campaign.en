@@ -33,6 +33,12 @@ topic_v2:
 ---
 # Use case: display a report on answers to an online survey{#use-case-displaying-report-on-answers-to-an-online-survey}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to create a workflow that collects survey answers in a list, build a cube from the list, and create a report with a pivot table so that you can view the breakdown of answers.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
 >Surveys are not available for [Campaign FFDA deployments](../../architecture/enterprise-deployment.md).

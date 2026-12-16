@@ -45,6 +45,12 @@ topic_v2:
 ---
 # Enriching content{#enriching-content}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to use aggregators to add generic queries, link content or external tables, and enrich links with a JavaScript script, so that you can enrich the content with external data.
+
+>[!ENDSHADEBOX]
+
 Aggregators let you enrich the content with external data. This data comes from generic queries or linked tables.
 
 ## Generic queries {#generic-queries}

@@ -41,7 +41,11 @@ topic_v2:
 ---
 # Configuring events for custom implementation {#events}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to process events in JavaScript, store them in a pipeline event table, and reconcile them with recipients so that you can enable marketing campaigns to target customers and enrich emails using triggers.
+
+>[!ENDSHADEBOX]
 
 Parts of this configuration is a custom development and requires the following:
 

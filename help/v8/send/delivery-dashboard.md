@@ -36,6 +36,12 @@ topic_v2:
 ---
 # Monitor your deliveries in Campaign UI {#delivery-dashboard}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to access the delivery list, use the delivery dashboard tabs, and troubleshoot slow deliveries so that you can monitor your deliveries and the issues encountered during the sending of messages.
+
+>[!ENDSHADEBOX]
+
 Monitoring your deliveries is essential to ensure your campaigns are efficient and reach your customers. Adobe Campaign provides you with tools to access your deliveries and monitor their performance through the delivery list and the delivery dashboard.
 
 ## Access the list of deliveries {#list-of-deliveries}

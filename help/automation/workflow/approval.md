@@ -31,7 +31,11 @@ topic_v2:
 ---
 # Approval{#approval}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to assign an Approval task to operators, customize the message they receive, and define the possible answers so that you can let the workflow perform other tasks while waiting for a reply.
+
+>[!ENDSHADEBOX]
 
 An **Approval** task requires the participation of an operator. The operator is assigned a task and can respond by email, using the Web page linked in the email message, or via the console.
 

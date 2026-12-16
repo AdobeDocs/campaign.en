@@ -26,6 +26,12 @@ role_v2:
 ---
 # Workflow best practices{#workflow-best-practices}
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to organize, name, and monitor workflows, set up activities, update workflows, and plan execution, to optimize Campaign workflow performances and improve your workflow design.
+
+>[!ENDSHADEBOX]
+
 Below are listed general guidelines to optimize Campaign workflow performances, improve your workflow design and select the correct settings.
 
 ## Workflow folders {#workflow-folders}

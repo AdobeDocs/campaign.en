@@ -24,7 +24,11 @@ role_v2:
 ---
 # Scheduler {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to apply the Scheduler best practices, such as limiting the frequency to avoid degraded system performance and database congestion, and configure the activation frequency and validity period of the Scheduler activity.
+
+>[!ENDSHADEBOX]
 
 The **Scheduler** is a persistent task that activates its transition at the times specified by its schedule.
 

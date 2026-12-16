@@ -24,7 +24,11 @@ role_v2:
 ---
 # JavaScript scripts and templates{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**On this page:** Learn how to use the global objects, the instance, task and event variables, and the initialization script in workflow JavaScript so that you can calculate values and exchange data between different tasks in the process.
+
+>[!ENDSHADEBOX]
 
 Scripts make it possible to calculate values, exchange data between different tasks in the process and to execute specific operations using SOAP calls.
 

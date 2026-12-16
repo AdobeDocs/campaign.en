@@ -33,7 +33,11 @@ topic_v2:
 ---
 # Use case: configure the field substitution{#use-case-configuring-the-field-substitution}
 
- 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure random field substitution for seed addresses by editing their data schema and setting up personalization, to save time when creating the delivery.
+
+>[!ENDSHADEBOX]
 
 Random field substitution lets you attribute a value from the recipient list to the seed addresses that are empty when the user uses this value in a delivery (example: name, city, etc.).
 
