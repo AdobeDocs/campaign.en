@@ -26,7 +26,7 @@ feature_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to insert two offers into an email delivery, preview them as a selected recipient will receive them, and run an offer simulation so that you can see a detailed breakdown of propositions per offer.
+**On this page:** Learn how to insert offer propositions into an email delivery, preview them as a selected recipient will receive them, and run an offer simulation so that you can see a detailed breakdown of propositions per offer.
 
 >[!ENDSHADEBOX]
 

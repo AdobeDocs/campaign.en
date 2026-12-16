@@ -43,7 +43,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how content blocks structured in an XML document are combined with XSL or JavaScript Template stylesheets so that you can generate the projection of the publication template automatically in HTML and text formats, and which resources are required.
+**On this page:** Understand how content blocks structured in an XML document are combined with XSL or JavaScript Template stylesheets, and which resources are required, so that you can generate the publication template output in HTML and text formats.
 
 >[!ENDSHADEBOX]
 

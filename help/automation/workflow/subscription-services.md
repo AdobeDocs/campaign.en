@@ -26,7 +26,7 @@ subfeature_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to configure the Subscription Services activity and subscribe a list of recipients to a newsletter so that you can create or delete a subscription to an information service for a population.
+**On this page:** Learn how to configure the Subscription Services activity, select the Subscription or Unsubscription action, and send a confirmation message so that you can notify recipients that they are subscribed to or unsubscribed from a service.
 
 >[!ENDSHADEBOX]
 

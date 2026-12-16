@@ -28,7 +28,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to generate variable PDF documents for email attachments, build dynamic tables, and insert external images so that you can personalize a document with an image whose URL is entered in a field of the recipient.
+**On this page:** Learn how to generate variable PDF documents for email attachments, build dynamic tables, and insert external images so that you can personalize documents with the same JavaScript functionalities as for email personalization.
 
 >[!ENDSHADEBOX]
 

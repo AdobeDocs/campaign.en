@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to configure the Intersection activity, generate a complement, and combine three queries so that you can extract the population that is common to all inbound activity results.
+**On this page:** Learn how to configure the Intersection activity, generate a complement for the remaining population, and create a list from the results of several queries so that you can extract the population that is common to all inbound activity results.
 
 >[!ENDSHADEBOX]
 

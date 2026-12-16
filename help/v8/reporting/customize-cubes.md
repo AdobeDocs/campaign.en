@@ -32,7 +32,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use data binning so that you can simplify data display by grouping values according to criteria, use aggregates when manipulating large volumes of data, define and customize measures, and create filters in your cubes.
+**On this page:** Learn how to group values with data binning, use aggregates, and define and customize measures in your cubes so that you can simplify data display and manipulate large volumes of data.
 
 >[!ENDSHADEBOX]
 

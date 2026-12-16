@@ -26,7 +26,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use the global objects exposed to scripts, instance, task and event variables, and initialization scripts so that you can calculate values and exchange data between different tasks in the process.
+**On this page:** Learn how to use the global objects, the instance, task and event variables, and the initialization script in workflow JavaScript so that you can calculate values and exchange data between different tasks in the process.
 
 >[!ENDSHADEBOX]
 

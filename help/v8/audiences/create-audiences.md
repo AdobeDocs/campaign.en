@@ -31,7 +31,7 @@ level_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create a list of contacts, convert filtered contacts to a list, and create a list with a workflow so that you can create and organize your audiences.
+**On this page:** Learn how to create a list of contacts, convert filtered contacts to a list, and create a list with a workflow so that you can build a static set of contacts to target in delivery actions.
 
 >[!ENDSHADEBOX]
 

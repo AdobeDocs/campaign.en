@@ -27,7 +27,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use the survey dashboard, track responses in logs and reports, export answers, and use collected data in a targeting workflow so that you can share the link with your audience and track the responses.
+**On this page:** Learn how to use the survey dashboard, track responses in logs and reports, and export answers so that you can process them later and recover the collected data in a targeting workflow.
 
 >[!ENDSHADEBOX]
 

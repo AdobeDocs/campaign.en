@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to build a campaign workflow that targets push notification subscribers, splits recipients by mobile number or email address, and adds a Wait activity so that recipients do not receive too many deliveries at once.
+**On this page:** Learn how to build a campaign workflow that targets recipients with a Query activity, divides them with a Split activity, and selects deliveries, with a Wait activity so that recipients do not receive too many deliveries at once.
 
 >[!ENDSHADEBOX]
 

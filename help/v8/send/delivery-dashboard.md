@@ -38,7 +38,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use the delivery list, the delivery dashboard tabs, and troubleshooting for slow deliveries so that you can monitor your deliveries and eventual issues encountered during the sending of messages.
+**On this page:** Learn how to access the delivery list, use the delivery dashboard tabs, and troubleshoot slow deliveries so that you can monitor your deliveries and the issues encountered during the sending of messages.
 
 >[!ENDSHADEBOX]
 

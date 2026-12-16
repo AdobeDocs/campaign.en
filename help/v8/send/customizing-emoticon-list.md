@@ -33,7 +33,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to add a new emoticon to the Emoticon list enumeration and choose its display order so that you can customize the emoticon list order and add other emoticons to your list.
+**On this page:** Learn how to add a new emoticon to the Emoticon list enumeration and choose its display order so that you can make additional emoticons available in the Insert emoticon window of your deliveries.
 
 >[!ENDSHADEBOX]
 

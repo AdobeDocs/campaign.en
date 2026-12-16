@@ -23,7 +23,7 @@ subfeature_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to set up the NmsPipeline_Config option with trigger names or a wildcard, and set a unique consumer parameter for each environment so that you can have each instance get a copy of the message.
+**On this page:** Learn how to set up the NmsPipeline_Config option with trigger names or a wildcard and assign a unique consumer parameter to each environment so that you can deliver a copy of the message to each instance.
 
 >[!ENDSHADEBOX]
 

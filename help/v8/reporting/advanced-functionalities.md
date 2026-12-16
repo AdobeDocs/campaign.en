@@ -35,7 +35,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to reference external scripts, add a Script activity, add a URL parameter, and add variables so that you can leverage advanced capabilities to configure your reports.
+**On this page:** Learn how to reference external scripts, add a Script activity, and add a URL parameter so that you can process data, create complex queries, and make a report more accessible.
 
 >[!ENDSHADEBOX]
 

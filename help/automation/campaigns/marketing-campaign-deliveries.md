@@ -32,7 +32,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to add deliveries to your marketing campaigns, start an email or mobile delivery, and start a direct mail delivery so that you can streamline your communications.
+**On this page:** Learn how to add deliveries to a campaign, start email or mobile deliveries, and start direct mail deliveries so that you can send them once the approvals have been granted.
 
 >[!ENDSHADEBOX]
 

@@ -26,7 +26,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to associate various documents with a campaign and create a delivery outline for direct mail so that you can structure external elements to be associated with the delivery according to certain criteria.
+**On this page:** Learn how to associate documents with a campaign and create delivery outlines for direct mail so that you can group elements such as documents and promotional coupons and attach them to a delivery.
 
 >[!ENDSHADEBOX]
 

@@ -26,7 +26,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to count clicks for a specific delivery, find recipients who did or did not open a delivery, and split recipients by behavior so that you can steer those who clicked towards similar offers.
+**On this page:** Learn how to count clicks for a specific delivery, find recipients who did or did not open a delivery, and split recipients by behavior so that you can follow up a first delivery according to recipient behavior.
 
 >[!ENDSHADEBOX]
 

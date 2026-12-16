@@ -28,7 +28,7 @@ level_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to send Adobe Experience Platform audiences to Campaign, send delivery and tracking logs back, and sync profile attributes so that they are updated on a regular basis in Adobe Campaign.
+**On this page:** Learn how to send Adobe Experience Platform audiences to Campaign, send delivery and tracking logs back to Adobe Experience Platform for analysis, and sync profile attributes so that they can be updated on a regular basis.
 
 >[!ENDSHADEBOX]
 

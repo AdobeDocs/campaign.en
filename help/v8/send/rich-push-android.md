@@ -35,7 +35,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to define Android rich push content with templates such as Carousel, Input box, and Timer, and set Notification options and HTTPv1 additional options so that you can use test subscribers to preview and test the message.
+**On this page:** Learn how to define Android rich push content with templates such as Carousel, Input box, and Timer, and set Notification options and HTTPv1 additional options so that you can further personalize your push notification.
 
 >[!ENDSHADEBOX]
 

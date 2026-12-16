@@ -26,7 +26,7 @@ subfeature_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to store answers in a database field or local variable so that data not stored in the database can be reused on the page or other pages, reuse collected information, and save answers with a storage box.
+**On this page:** Learn how to store answers in a database field or local variable, reuse collected information in fields and labels, and save answers with a storage box so that you can use form data across pages.
 
 >[!ENDSHADEBOX]
 

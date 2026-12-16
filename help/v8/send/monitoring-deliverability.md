@@ -30,7 +30,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use the deliverability monitoring tools, such as Inbox rendering, broadcast statistics, and SpamAssassin testing, and apply monitoring guidelines so that you can monitor your platform's deliverability.
+**On this page:** Learn how to use the deliverability monitoring tools, such as Inbox rendering, broadcast statistics, and SpamAssassin testing, and apply monitoring guidelines so that you can track the data quality and reputation metrics that may impact your deliverability.
 
 >[!ENDSHADEBOX]
 

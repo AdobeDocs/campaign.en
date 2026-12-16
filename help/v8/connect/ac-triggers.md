@@ -33,7 +33,7 @@ level_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to review the triggers architecture, check the prerequisites, and create an OAuth project, add its credentials in Adobe Campaign, and configure the pipeline so that you can send emails in near real time after a user action.
+**On this page:** Learn how to review the triggers architecture and prerequisites, then create an OAuth project, add its credentials in Adobe Campaign, and configure the pipeline so that you can run marketing actions shortly after a user action.
 
 >[!ENDSHADEBOX]
 

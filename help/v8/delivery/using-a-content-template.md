@@ -39,7 +39,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to reference a content template in a delivery, create a content instance, and deliver it so that you can have the text and HTML contents entered automatically.
+**On this page:** Learn how to reference a content template in a delivery, create a content instance, and deliver it so that you can create the delivery automatically based on the selected content.
 
 >[!ENDSHADEBOX]
 

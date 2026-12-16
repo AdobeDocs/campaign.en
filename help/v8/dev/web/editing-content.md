@@ -33,7 +33,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to define visibility conditions so that you can make an element only visible if the condition is respected, edit forms, add actions and links, and manage images and add personalization.
+**On this page:** Learn how to define visibility conditions, link form fields to database fields, and add actions and links so that you can display page elements depending on a condition.
 
 >[!ENDSHADEBOX]
 

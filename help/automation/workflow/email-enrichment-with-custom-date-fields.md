@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to target recipients with birthdays this month, add validity dates with the Enrichment activity, and design an email so that you can send a coupon valid one week before and after their birthdays.
+**On this page:** Learn how to target recipients with a Split activity, add custom date fields with the Enrichment activity, and design an email delivery so that you can use them as validity dates in the email for a special offer.
 
 >[!ENDSHADEBOX]
 

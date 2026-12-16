@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to unify inbound flows with a Union activity, configure the deduplication method to exclude duplicates so that you can avoid sending a delivery to the same recipient several times, and merge fields into a single record.
+**On this page:** Learn how to unify inbound flows with a Union activity, configure the deduplication method to exclude duplicates, and merge fields into a single record, to avoid sending a delivery to the same recipient several times.
 
 >[!ENDSHADEBOX]
 

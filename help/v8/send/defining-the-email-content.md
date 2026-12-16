@@ -33,7 +33,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to define the sender, subject, and message content, insert emoticons and images, and add a personalized barcode so that you can check your content in the Preview tab to avoid errors.
+**On this page:** Learn how to define the sender, subject, and message content, insert emoticons and images, and add a personalized barcode, then check your content in the Preview tab to avoid errors.
 
 >[!ENDSHADEBOX]
 

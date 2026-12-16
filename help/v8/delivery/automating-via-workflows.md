@@ -42,7 +42,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to automate content creation and delivery, create content for later publishing, and create the delivery and its content with workflows so that you can automate creating, editing, and publishing Content Management content.
+**On this page:** Learn how to automate content creation and delivery, create content for later publishing, and create the delivery and its content with workflows so that you can start the delivery once target querying and content updates are complete.
 
 >[!ENDSHADEBOX]
 

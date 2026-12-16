@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to filter on a collection element with the do not exist as operator, switch last names to upper case, and add a calculated field so that you can recover recipients not contacted during the last 7 days.
+**On this page:** Learn how to filter on a collection element with the do not exist as operator, switch names to upper case, and add a calculated field so that you can extract profiles with no tracking log for a defined period.
 
 >[!ENDSHADEBOX]
 

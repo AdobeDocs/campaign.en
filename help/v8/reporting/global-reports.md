@@ -36,7 +36,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to open the global reports from the Reports tab, read reports such as Delivery throughput, and use Subscription tracking so that you can see the subscription and unsubscription trends and the loyalty rate over a period.
+**On this page:** Learn how to open the global reports from the Reports tab, read reports such as Delivery throughput and User activities, and use Subscription tracking so that you can monitor delivery activity and subscriptions.
 
 >[!ENDSHADEBOX]
 

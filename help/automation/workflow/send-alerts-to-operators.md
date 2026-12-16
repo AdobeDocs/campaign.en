@@ -22,7 +22,7 @@ subfeature_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to save the query population to an instance variable, test the population count, and set up the Alert activity so that you can send an operator the names of profiles who opened a newsletter but did not click.
+**On this page:** Learn how to save the query population to an instance variable, test the population count, and set up the Alert activity so that you can include fields of the targeted population in an alert sent to an operator.
 
 >[!ENDSHADEBOX]
 

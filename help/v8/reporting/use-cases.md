@@ -37,7 +37,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use the descriptive analysis assistant to explore a population, analyze qualitative and quantitative data, and analyze recipient tracking logs so that you can see the reactivity rate of newsletter recipients.
+**On this page:** Learn how to use the descriptive analysis assistant to explore a population, analyze qualitative and quantitative data, and analyze recipient tracking logs so that you can generate reports on other work tables.
 
 >[!ENDSHADEBOX]
 

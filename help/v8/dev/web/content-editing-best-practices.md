@@ -33,7 +33,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn what guidelines to follow for HTML templates, which formats and code pages the Digital Content Editor supports, and what status messages mean so that you can follow the recommendations for the editor's optimal operation.
+**On this page:** Learn what guidelines to follow for HTML templates, which formats and code pages the Digital Content Editor supports, and what status messages mean so that you can keep the editor operating optimally.
 
 >[!ENDSHADEBOX]
 

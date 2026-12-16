@@ -37,7 +37,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to launch the descriptive analysis assistant, filter data so that you can produce statistics on part of the data, and configure the qualitative and quantitative distribution templates.
+**On this page:** Learn how to launch the descriptive analysis assistant, define a filter so that you can produce statistics on part of the data, and configure the qualitative and quantitative distribution templates.
 
 >[!ENDSHADEBOX]
 

@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to choose output columns, sort, filter and preview a query in the generic query editor so that you can recover the names and emails of recipients whose email domain is orange.co.uk and who do not live in London.
+**On this page:** Learn how to choose output columns, sort the results, combine filtering conditions, and preview the query result in the Generic query editor so that you can recover the recipients that meet several conditions.
 
 >[!ENDSHADEBOX]
 

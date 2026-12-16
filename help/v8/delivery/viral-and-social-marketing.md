@@ -41,7 +41,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to add social network sharing links and forward to a friend so that delivery recipients or website visitors can share information with their network, and how to track the sharing.
+**On this page:** Learn how to add social network sharing links, set up forwarding of a message to a friend, and track social network sharing so that you can enable delivery recipients or website visitors to share information with their network.
 
 >[!ENDSHADEBOX]
 

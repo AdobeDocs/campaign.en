@@ -38,7 +38,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to view tracking in recipient profiles and filter and sort it so that you can analyze recipient behavior and identify engagement patterns, then view tracking in deliveries and check the Tracking technical workflow.
+**On this page:** Learn how to view tracking in recipient profiles and in deliveries, and check the Tracking technical workflow so that you can analyze recipient behavior and identify engagement patterns.
 
 >[!ENDSHADEBOX]
 

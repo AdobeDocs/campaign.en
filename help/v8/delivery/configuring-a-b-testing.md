@@ -36,7 +36,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to build a workflow with Query and Split activities, the Generate complement option, and delivery versions so that you can see which subject has been the most successful in the delivery logs.
+**On this page:** Learn how to build a workflow with Query and Split activities, the Generate complement option, and delivery versions so that you can track the behavior of the sub-sets in the delivery logs.
 
 >[!ENDSHADEBOX]
 

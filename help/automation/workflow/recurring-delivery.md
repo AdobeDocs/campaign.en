@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to configure the Recurring delivery activity from a delivery template, understand that it creates a new delivery instance each time it executes, and stop it so that you can configure a delivery template occurrence specific to a campaign.
+**On this page:** Learn how to configure the Recurring delivery activity from a delivery template, understand that it creates a new delivery instance each time it executes, and cancel the campaign or stop the workflow to avoid further instances being created.
 
 >[!ENDSHADEBOX]
 

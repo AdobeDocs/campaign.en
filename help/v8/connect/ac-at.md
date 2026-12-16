@@ -38,7 +38,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to insert a dynamic image from Adobe Target, create redirect offers and audiences, and build an Experience Targeting activity so that you can make an image in your email change according to the recipient country.
+**On this page:** Learn how to insert a dynamic image from Adobe Target, create redirect offers and audiences, and build an Experience Targeting Activity so that you can display a dynamic version of the content when a recipient opens an email.
 
 >[!ENDSHADEBOX]
 

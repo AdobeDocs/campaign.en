@@ -36,7 +36,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use the list of key reports on the Campaign home page so that you can access delivery data quickly, open built-in reports from the Reports tab, and understand data freshness and email delivery rates.
+**On this page:** Learn how to open built-in reports from the Campaign home page and the Reports tab, and understand data freshness and email delivery rates, so that you can access delivery data quickly.
 
 >[!ENDSHADEBOX]
 

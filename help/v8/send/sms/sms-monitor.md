@@ -33,7 +33,7 @@ level_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to read the Summary, Delivery, Exclusions, Tracking, and Audit tabs of the SMS delivery dashboard and understand SMS failures so that you can be sure that your marketing campaigns are efficient.
+**On this page:** Learn how to read the Summary, Delivery, Exclusions, Tracking, and Audit tabs of the SMS delivery dashboard and understand SMS failures so that you can find out what happens after you send your delivery.
 
 >[!ENDSHADEBOX]
 

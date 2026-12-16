@@ -35,7 +35,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to export a report in Excel, PDF or OpenOffice format, print it, and create report archives so that you can show the statistics for a given period of time.
+**On this page:** Learn how to export a report in Excel, PDF or OpenOffice format, print it, and create report archives so that you can keep a view of the report at various periods.
 
 >[!ENDSHADEBOX]
 

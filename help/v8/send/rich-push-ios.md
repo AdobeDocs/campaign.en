@@ -30,7 +30,7 @@ level_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to define iOS rich push content with the Default, Basic, Carousel, and Timer templates, and set sound, badge, and advanced options so that you can use test subscribers to preview and test the message.
+**On this page:** Learn how to define iOS rich push content with the Default, Basic, Carousel, and Timer templates, and set sound, badge, and advanced options so that you can further customize your push notifications.
 
 >[!ENDSHADEBOX]
 

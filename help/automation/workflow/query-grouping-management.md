@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to open the Generic query editor, select email domain and a primary key count, and apply Group by + Having so that you can find all email domains targeted over 30 times during previous deliveries.
+**On this page:** Learn how to open the Generic query editor, select output columns with a primary key count, and apply Group by + Having so that you can group data and make a selection of what was grouped.
 
 >[!ENDSHADEBOX]
 

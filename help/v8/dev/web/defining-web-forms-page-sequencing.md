@@ -26,7 +26,7 @@ subfeature_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to insert a jump, use the Test box so that you can display different pages depending on the answers provided by users, add scripts, and personalize the end page.
+**On this page:** Learn how to insert a jump to another page or form, use the Test box, and add scripts so that you can sequence a form and display different pages depending on the answers provided by users.
 
 >[!ENDSHADEBOX]
 

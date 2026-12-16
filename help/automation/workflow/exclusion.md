@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to configure the Exclusion activity, generate a complement, and exclude residents of Paris from recipients aged 18 to 30 so that you can create a target from a main target minus other targets.
+**On this page:** Learn how to configure the Exclusion activity, select the main recipient set, and generate a complement so that you can create a target from a main target after extracting one or more other targets.
 
 >[!ENDSHADEBOX]
 

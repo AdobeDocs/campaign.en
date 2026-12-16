@@ -24,7 +24,7 @@ subfeature_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to combine two queries with a Union activity, choose the Keys only reconciliation method, and limit the size of the final population so that you can update a list with the set of recipients for both queries.
+**On this page:** Learn how to combine the results of several queries with a Union activity, choose the Keys only reconciliation method, and limit the size of the final population so that you can group the results in a single target.
 
 >[!ENDSHADEBOX]
 

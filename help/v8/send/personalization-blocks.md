@@ -29,7 +29,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to insert built-in personalization blocks and create custom ones so that you can add dynamic content, such as a logo, a greeting message, or a link to a mirror page, to your deliveries.
+**On this page:** Learn how to insert built-in personalization blocks and create custom ones so that you can add dynamic content with a specific rendering to your deliveries.
 
 >[!ENDSHADEBOX]
 

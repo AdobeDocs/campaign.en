@@ -29,7 +29,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to set Priority and low-activity scheduling in campaign workflows, log SQL queries in the journal, and configure error management so that you can notify supervisors with an email address in their profile when the status changes to Failed.
+**On this page:** Learn how to schedule campaign workflows by priority or low-activity periods, log SQL queries in the journal, and configure error management so that you can notify supervisors by email when a workflow status changes to Failed.
 
 >[!ENDSHADEBOX]
 

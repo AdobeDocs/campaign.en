@@ -32,7 +32,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to write to the database, query the database, trigger a workflow, and interact with the database using JavaScript and the E4X extension so that you can combine JavaScript calls and XML primitives in the same script.
+**On this page:** Learn how to write to the database, query the database, and trigger a workflow with JavaScript code and the E4X extension so that you can combine JavaScript calls and XML primitives in the same script.
 
 >[!ENDSHADEBOX]
 

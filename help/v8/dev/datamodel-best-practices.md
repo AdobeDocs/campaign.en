@@ -54,7 +54,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to choose data, data types, fields, and keys, manage identifiers, links, and data retention, and apply performance and large table practices so that you can build strong foundations when designing your Adobe Campaign data model.
+**On this page:** Learn how to decide which data to send to Adobe Campaign, manage identifiers and links, and apply performance and large table recommendations so that you can build strong foundations when designing your Adobe Campaign data model.
 
 >[!ENDSHADEBOX]
 

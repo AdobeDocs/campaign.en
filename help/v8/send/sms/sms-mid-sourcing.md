@@ -37,7 +37,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create the SMS operator and the SMS and SMPP external accounts for a mid-sourcing infrastructure, and a delivery template that references the external account to streamline the sending process.
+**On this page:** Learn how to create the SMS operator, the SMS external account, and the SMPP external account, and configure a delivery template that references the external account to streamline the sending process in a mid-sourcing infrastructure.
 
 >[!ENDSHADEBOX]
 

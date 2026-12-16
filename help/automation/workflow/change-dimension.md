@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to select a new dimension, manage duplicates, and add a County column so that you can change the targeting dimension as you are building an audience.
+**On this page:** Learn how to select a new targeting dimension, configure how duplicates are handled, and add data in the Result tab so that you can shift the axis of the target as you build an audience.
 
 >[!ENDSHADEBOX]
 

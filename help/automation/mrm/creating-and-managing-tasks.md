@@ -28,7 +28,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create tasks, assign participants and reviewers, and use the different types of task so that you can create an open collaboration environment that includes all program participants and external participants.
+**On this page:** Learn how to create tasks, assign participants and reviewers, and use the different types of task so that you can break down program and campaign implementation into tasks assigned to operators or external service providers.
 
 >[!ENDSHADEBOX]
 

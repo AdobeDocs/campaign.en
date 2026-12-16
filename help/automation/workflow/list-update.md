@@ -30,7 +30,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to store a population in a list of recipients, create the list with a computed name, and purge it or add to it so that you can update the list every time it is launched from the workflow.
+**On this page:** Learn how to store a population in a list of recipients, create the list with a computed name, and purge it or add to it so that you can control the content of the list at each update.
 
 >[!ENDSHADEBOX]
 

@@ -26,7 +26,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to restart the workflow after changing scheduler timing, limit Scheduler frequency to avoid degraded system performance and database congestion, and configure the activation frequency and validity period of the Scheduler activity.
+**On this page:** Learn how to apply the Scheduler best practices, such as limiting the frequency to avoid degraded system performance and database congestion, and configure the activation frequency and validity period of the Scheduler activity.
 
 >[!ENDSHADEBOX]
 

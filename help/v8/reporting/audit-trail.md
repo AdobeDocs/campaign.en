@@ -37,7 +37,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to access Audit trail, check the last modifications made to your entities, and enable or disable it for a specific activity so that you can save some space on the database.
+**On this page:** Learn how to access Audit trail, check the last modifications made to your entities, and enable or disable it for a specific activity to save space on the database.
 
 >[!ENDSHADEBOX]
 

@@ -33,7 +33,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn what SMS MT, MO, and SR are, what information an SMS carries, and how text encoding and multipart SMS work so that you can distinguish acknowledgments from SR, which helps troubleshooting.
+**On this page:** Learn what SMS MT, MO, and SR are, what information an SMS carries, and how text encoding and multipart SMS work so that you can troubleshoot errors by distinguishing acknowledgments from SR.
 
 >[!ENDSHADEBOX]
 

@@ -35,7 +35,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to view subsets as data columns with the Cells activity and add a Data tab for an offer and a priority level so that you can facilitate subset manipulation with an activity designed to leverage personalization capabilities.
+**On this page:** Learn how to use the Cells activity to view subsets as data columns and customize its input form with an additional tab, so that you can facilitate subset manipulation and leverage personalization capabilities.
 
 >[!ENDSHADEBOX]
 

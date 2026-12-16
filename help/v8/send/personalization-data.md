@@ -29,7 +29,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use personalization data from the Campaign database, an external file, and an FDA source, and optimize personalization to improve delivery analysis performance when a lot of data are being processed.
+**On this page:** Learn how to use personalization data from the Campaign database, an external file, and an FDA source, and optimize personalization so that you can improve delivery analysis performance when processing large volumes of data.
 
 >[!ENDSHADEBOX]
 

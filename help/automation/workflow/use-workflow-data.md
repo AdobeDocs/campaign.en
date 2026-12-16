@@ -28,7 +28,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to display and analyze the workflow temporary work table, use targetData fields in a delivery, and update lists and the database so that you can enrich message content personalization possibilities.
+**On this page:** Learn how to display and analyze the workflow temporary work table, use targetData fields in a delivery, and update lists and the database so that you can personalize messages with workflow data.
 
 >[!ENDSHADEBOX]
 

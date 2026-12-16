@@ -35,7 +35,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to access Campaign Control Panel and use it to manage SFTP, monitor subdomains and certificates, and manage instance settings so that you can quickly make changes to settings by yourself without reaching out to Adobe.
+**On this page:** Learn how to access Campaign Control Panel and use it to manage SFTP, monitor subdomains and certificates, and manage instance settings so that you can change settings without contacting Adobe.
 
 >[!ENDSHADEBOX]
 

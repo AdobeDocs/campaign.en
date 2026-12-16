@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to group recipients by gender, filter on the city of London, and preview the data so that you can count the number of recipients living in London according to gender.
+**On this page:** Learn how to define a count and a grouping in the data to extract, filter the data on a condition, and preview the results so that you can count recipients according to a field such as gender.
 
 >[!ENDSHADEBOX]
 

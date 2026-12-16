@@ -29,7 +29,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to collect and load a Purchases file, enrich the data through a link to a reference table, and write it to a summary list so that you can create a global view of the enriched data.
+**On this page:** Learn how to load a file, enrich the data through a link to a reference table, update the database following a reconciliation, and create a summary list so that you can create a global view of the enriched data.
 
 >[!ENDSHADEBOX]
 

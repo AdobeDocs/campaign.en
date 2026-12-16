@@ -20,7 +20,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn what limitations apply to the 64-bit schemas and which schemas and attributes changed from 32 to 64 bits so that you can see the changes made to facilitate the transition from Campaign Standard to Campaign v8.
+**On this page:** Learn what limitations apply to the 64-bit schemas and which schemas and attributes changed from 32 to 64 bits so that you can identify which tables changed in the transition from Campaign Standard to Campaign v8.
 
 >[!ENDSHADEBOX]
 

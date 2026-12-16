@@ -35,7 +35,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to configure the SMS tab, including sender address, transmission mode, maximum number of SMS per message, and optional SMPP parameters, in a delivery template to avoid doing the settings for each SMS delivery creation.
+**On this page:** Learn how to configure the SMS tab fields, such as sender address, transmission mode, and maximum number of SMS per message, in a delivery template to avoid repeating the settings for each SMS delivery.
 
 >[!ENDSHADEBOX]
 

@@ -35,7 +35,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to check external accounts, run real-world and PDU tests, and troubleshoot connection, encoding, and performance issues so that you can be sure your SMPP connection is OK.
+**On this page:** Learn how to check external accounts for conflicts, run real-world and PDU tests, and troubleshoot connection, encoding, and performance issues so that you can validate your SMPP setup before you go live.
 
 >[!ENDSHADEBOX]
 

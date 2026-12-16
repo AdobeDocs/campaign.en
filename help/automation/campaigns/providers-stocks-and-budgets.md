@@ -37,7 +37,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create service providers and their cost structures, set up stock and order management so that you can alert operators in the event of insufficient supplies for a delivery to be carried out, and calculate budgets.
+**On this page:** Learn how to create service providers and their cost structures, set up stock and order management, and calculate budgets so that you can determine the costs associated with a delivery and manage the stock concerned.
 
 >[!ENDSHADEBOX]
 

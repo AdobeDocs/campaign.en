@@ -23,7 +23,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to filter packages, edit packages, cancel a package, and reinitialize a package so that you can track campaign orders in the list of campaign packages.
+**On this page:** Learn how to filter packages, edit packages, cancel a package, and reinitialize a package so that you can track campaign orders by local entity and status.
 
 >[!ENDSHADEBOX]
 

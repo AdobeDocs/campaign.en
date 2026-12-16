@@ -44,7 +44,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to follow best practices for folders, such as using built-in folders so that you can make it easier to use, maintain and troubleshoot the application, then create a folder and turn it to a view.
+**On this page:** Learn how to apply best practices for folders, create a folder, and turn a folder into a view so that you can display data that is physically stored in other folders of the same type.
 
 >[!ENDSHADEBOX]
 

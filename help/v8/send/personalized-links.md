@@ -31,7 +31,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to write pre-processing instructions, understand URL detection, encode URL parameters, and loop with foreach so that you can have Adobe Campaign track the links that contain personalization in your email content.
+**On this page:** Learn how to write pre-processing instructions, understand URL detection, encode URL parameters, and loop with foreach so that you can track the links that contain personalization in your email content.
 
 >[!ENDSHADEBOX]
 

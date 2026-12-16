@@ -43,7 +43,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to process events in JavaScript, store them in a pipeline event table, and reconcile them with recipients so that you can let marketing campaigns target customers and enrich emails using triggers.
+**On this page:** Learn how to process events in JavaScript, store them in a pipeline event table, and reconcile them with recipients so that you can enable marketing campaigns to target customers and enrich emails using triggers.
 
 >[!ENDSHADEBOX]
 

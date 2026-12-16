@@ -30,7 +30,7 @@ level_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create offer spaces, set the proposition status on creation depending on the information you want to display in the offer reports, set the status on acceptance, and preview offers per space.
+**On this page:** Learn how to create offer spaces, configure the proposition status on creation and on acceptance, and preview offers per space so that the offer reports show the information you want to display.
 
 >[!ENDSHADEBOX]
 

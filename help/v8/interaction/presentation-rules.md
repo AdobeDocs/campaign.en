@@ -29,7 +29,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create an Offer presentation type rule and apply it so that recipients that have already rejected a trip to Canada will not receive another similar offer.
+**On this page:** Learn how to create an Offer presentation type rule and apply it so that an offer rejected by a recipient is not offered again to that recipient.
 
 >[!ENDSHADEBOX]
 

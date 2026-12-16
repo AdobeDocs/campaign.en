@@ -38,7 +38,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create iOS and Android push notifications from delivery templates, set up Application variables, and preview, test, and monitor them so that you can send notifications to iOS and Android devices.
+**On this page:** Learn how to create iOS and Android push notifications from delivery templates and enter Application variable values so that you can define notification behavior, then test, send, and monitor your deliveries.
 
 >[!ENDSHADEBOX]
 

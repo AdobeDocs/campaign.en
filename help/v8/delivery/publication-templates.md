@@ -43,7 +43,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to identify, create, and configure a publication template and use multi-file generation so that you can generate mini-sites from a content block.
+**On this page:** Learn how to identify a publication template, create and configure it, and use multi-file generation so that you can produce a file for each partitioning tag in the output document.
 
 >[!ENDSHADEBOX]
 

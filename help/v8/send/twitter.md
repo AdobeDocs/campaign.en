@@ -29,7 +29,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create and publish an X post and send direct messages to followers, with proofs, so that you can get an exact rendering on a private X test page before posting.
+**On this page:** Learn how to create and publish an X post, check it with a proof, send direct messages to followers, and access tracking data so that you can get an exact rendering on a private X test page before posting.
 
 >[!ENDSHADEBOX]
 

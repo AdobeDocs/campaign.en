@@ -27,7 +27,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to create subsets, limit the number of subset records by random sampling, data grouping or, with the Distributed Marketing add-on, data distribution, and generate a complement if you wish to exploit the remaining population.
+**On this page:** Learn how to create subsets, limit the number of subset records by random sampling, data grouping or, with the Distributed Marketing add-on, data distribution, and generate a complement so that you can use the remaining population.
 
 >[!ENDSHADEBOX]
 

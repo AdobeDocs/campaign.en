@@ -39,7 +39,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to open the Data schemas node, use the Edit, Preview and Documentation tabs, and create a contract table schema so that you can store first and last names and email addresses of holders and co-holders.
+**On this page:** Learn how to open the Data schemas node, review a schema in the Edit, Preview, and Documentation tabs, and create a schema for a new table so that you can generate the corresponding table by updating the database structure.
 
 >[!ENDSHADEBOX]
 

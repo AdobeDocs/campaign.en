@@ -27,7 +27,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to choose an operation type, identify records, select the fields to update, and merge collections so that duplicates can then be deleted without creating orphan attached elements.
+**On this page:** Learn how to choose an operation type, identify records in the database, and select the fields to update so that you can perform a mass update of database fields.
 
 >[!ENDSHADEBOX]
 

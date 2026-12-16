@@ -27,7 +27,7 @@ level_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how Campaign Standard APIs support sign-up landing pages and profile preference management, and how to import a JSON collection of pre-designed API requests into Postman so that you can familiarize yourself with Campaign Standard APIs requests.
+**On this page:** Learn how Campaign Standard APIs let existing systems integrate with the Campaign platform so that you can solve real-world problems in real-time, and how to import pre-designed API requests into Postman.
 
 >[!ENDSHADEBOX]
 

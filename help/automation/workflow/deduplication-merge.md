@@ -28,7 +28,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to activate the Merge functionality, configure rules for name, mobile phone, and phone fields, and review the merged record so that you can keep the oldest phone number or most recent name.
+**On this page:** Learn how to activate the Merge functionality, configure the rules for the fields to merge, and review the merged record so that you can define a group of fields to merge into a single resulting data record.
 
 >[!ENDSHADEBOX]
 

@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to select Japanese mobile email formats, follow size and image limits, and test with the Deco-mail diagnostic, typology rule, and proofs so that you can have the recipient correctly receive messages.
+**On this page:** Learn how to select Japanese mobile email formats, follow size and image limits, and test with the Deco-mail diagnostic, typology rule, and proofs so that you can deliver messages that recipients receive correctly.
 
 >[!ENDSHADEBOX]
 

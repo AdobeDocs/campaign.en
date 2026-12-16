@@ -28,7 +28,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to set a 270-day history on an incremental query, schedule it for March, June, September and December, and update the list so that you can space out the eligibility frequency of recipients.
+**On this page:** Learn how to set a history on an incremental query, schedule its recurring execution, and update a list so that you can space out the eligibility frequency of recipients.
 
 >[!ENDSHADEBOX]
 

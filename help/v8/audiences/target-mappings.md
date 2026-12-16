@@ -42,7 +42,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to review the built-in target mappings and create a custom target mapping so that you can use the creation wizard, which helps you create all schemas required to use it.
+**On this page:** Learn how to review the built-in target mappings and create a custom target mapping so that you can target deliveries on a custom recipient table or on a different filtering dimension.
 
 >[!ENDSHADEBOX]
 

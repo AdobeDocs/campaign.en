@@ -35,7 +35,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to build a competition Web form with a referral block, link the referrer to the referee in a script, and deliver a message so that you can offer a competition to the recipients in the database.
+**On this page:** Learn how to create a Web form with a referral block, link the referrer to the referee in a script, and deliver a message to the referee so that you can let recipients refer a friend by email address.
 
 >[!ENDSHADEBOX]
 

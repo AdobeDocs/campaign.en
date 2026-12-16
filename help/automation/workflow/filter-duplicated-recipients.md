@@ -26,7 +26,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to build a query on the delivery log with exist such as conditions for each delivery so that you can filter recipients who appear twice or more in a delivery and recover duplicated profiles.
+**On this page:** Learn how to query the Recipient delivery log with the exist such as operator and combine one condition per delivery with AND so that you can recover recipients who appear twice or more in a delivery.
 
 >[!ENDSHADEBOX]
 

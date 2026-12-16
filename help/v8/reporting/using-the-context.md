@@ -33,7 +33,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to filter data directly in tables and charts so that you can select the data to display in a report without using another query beforehand, and use data from the report context.
+**On this page:** Learn how to filter data directly in tables and charts and use data from the report context so that you can select the data to display in a report without using another query beforehand.
 
 >[!ENDSHADEBOX]
 

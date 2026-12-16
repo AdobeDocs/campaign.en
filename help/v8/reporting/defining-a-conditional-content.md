@@ -33,7 +33,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to set visibility conditions for report items and use a Test activity to change the sequence of pages so that you can condition the display of specific report items or pages.
+**On this page:** Learn how to set visibility conditions for report items and use a Test activity to change the sequence of pages so that you can control which items and pages are displayed depending on conditions.
 
 >[!ENDSHADEBOX]
 

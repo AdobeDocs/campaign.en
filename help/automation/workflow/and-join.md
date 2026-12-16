@@ -26,7 +26,7 @@ role_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use an AND-join activity to trigger the outbound transition once all inbound transitions are activated, so that you can make sure that a delivery is started only once target querying and content updates steps are complete.
+**On this page:** Understand how an AND-join triggers its outbound transition when all inbound transitions are activated and how its main set is chosen, so that you can confirm certain activities have finished before the workflow continues.
 
 >[!ENDSHADEBOX]
 
