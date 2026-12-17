@@ -43,6 +43,13 @@ The latest version of Adobe Campaign is now live. Read the release notes for mor
 [![image](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
 
 
+>[!TAB Coworker in Campaign v8]
+
+You can now use **Adobe Coworker** with Campaign v8. Ask in everyday language to find campaigns, workflows and deliveries, build and monitor workflows, create and update deliveries, and explore your data model, with your approval before any change.
+
+[![image](assets/do-not-localize/learn-more-button.svg)](start/coworker.md)
+
+
 >[!TAB New Campaign Web User Interface] 
 
 Experience the new Adobe Campaign User Interface. More modern, intuitive and dynamic!
