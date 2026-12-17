@@ -1,5 +1,5 @@
 ---
-title: Work with AI
+title: Coworker
 description: Learn how Adobe Coworker and the Campaign MCP server let you explore, build and monitor your Adobe Campaign v8 instance with natural language
 feature: Overview
 role: User
@@ -40,7 +40,7 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 ---
-# Work with AI {#ai-features}
+# Coworker {#ai-features}
 
 >[!BEGINSHADEBOX]
 
@@ -80,10 +80,10 @@ Coworker is available for Adobe Campaign v8 from the Campaign Web user interface
 * **Directly in Campaign Web:** Click the **[!UICONTROL Ask Coworker]** icon in the top bar of Campaign Web. Coworker opens in a panel on the right side of the interface, so you can ask questions without leaving the page you are working on.
 * **In the Coworker application:** Open Coworker from the **[!UICONTROL Quick access]** section of Adobe CX Enterprise, or from the application menu. Coworker opens as a full-page experience, with your conversation history, artifacts and customizations.
 
-Both options give you access to the same Campaign v8 skills. See [Work with AI in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"} for step-by-step instructions, screenshots and a comparison of the two options.
+Both options give you access to the same Campaign v8 skills. See [Coworker in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker-access){target="_blank"} for step-by-step instructions, screenshots and a comparison of the two options.
 
 ## Learn more {#learn-more}
 
-* [Work with AI in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} — how to access Coworker, the skills in detail, suggested prompts, guardrails and FAQ.
+* [Coworker in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"} — how to access Coworker, the skills in detail, suggested prompts, guardrails and FAQ.
 * [Coworker Chat use cases: Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — all Campaign v8 skills, the tools behind them and sample prompts.
 * [Get started with Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — how to access and navigate Coworker Chat, and where each experience is available.
